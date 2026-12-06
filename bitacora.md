@@ -62,3 +62,11 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
 - Manual del laboratorio: 28 diagramas en total (VLAN/IP, orden de trabajo, LVM, troncal/acceso/MTU, stack vs OVS, NAT,
   hookscript, puertos MSA, ruta por origen, target iSCSI, VM nodo, instalador, consola serie, red del nodo, .link, IQN,
   4 caminos + multipath, tiempos iSCSI, timer de reconexión, quórum, LVM compartido, HA y gráfico de resultados).
+
+## 2026-12-06 — Manual a mano: reestructura para producción (inicio)
+- El manual "construir todo desde cero" pasa a dos partes: **Parte 1 — Producción** (HP reales + MSA,
+  línea por línea con "qué cambiar en tu entorno") y **Parte 2 — Laboratorio** (simulación en prox01).
+- Escritos: P1 hoja de datos (H-01…H-19) e identificación de puertos físicos (`ethtool -i/-p`, MAC);
+  P5 red de cada nodo (`.link` por MAC, bond LACP, vmbr0, VLAN 42/44, SAN MTU 9000) en tres etapas con
+  prueba después de cada una.
+- Pendientes P2 switches, P3 MSA real, P4 servidores HP, P6–P9; pasar la Parte 2 al mismo formato.
