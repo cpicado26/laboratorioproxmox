@@ -1,0 +1,23 @@
+[global]
+keyboard = "es"
+country = "cr"
+fqdn = "pve-lab1.lab.local"
+mailto = "root@localhost"
+timezone = "America/Costa_Rica"
+root-password-hashed = "__PW_HASH__"
+root-ssh-keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIUHBV10THBcxPL4NwXZmuITMsg9taCRK8pd2yXuhaAf root@prox01"]
+reboot-mode = "power-off"
+
+[network]
+source = "from-answer"
+cidr = "192.168.10.171/24"
+gateway = "192.168.10.1"
+dns = "192.168.10.1"
+# nic0 = primera tarjeta, conectada a SW1 (MAC fija asignada en la VM)
+filter.ID_NET_NAME_MAC = "*bc24111a0100"
+
+[disk-setup]
+filesystem = "ext4"
+disk-list = ["sda"]
+lvm.swapsize = 2
+lvm.maxroot = 20

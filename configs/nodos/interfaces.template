@@ -1,0 +1,51 @@
+# /etc/network/interfaces de pve-labN  (N = 1,2,3; generado desde configs/nodos/interfaces.template)
+# nic0 -> SW1, nic1 -> SW2 : bond0 active-backup (gestión VLAN 10 nativa, clúster VLAN 20, VMs VLAN 30)
+# nic2 -> SW1 : SAN-A (VLAN 101, iSCSI)    nic3 -> SW2 : SAN-B (VLAN 102, iSCSI)
+
+auto lo
+iface lo inet loopback
+
+auto nic0
+iface nic0 inet manual
+#SW1 - troncal
+
+auto nic1
+iface nic1 inet manual
+#SW2 - troncal
+
+auto bond0
+iface bond0 inet manual
+	bond-slaves nic0 nic1
+	bond-miimon 100
+	bond-mode active-backup
+	bond-primary nic0
+#Bond redundante SW1/SW2
+
+auto vmbr0
+iface vmbr0 inet static
+	address 192.168.10.17@N@/24
+	gateway 192.168.10.1
+	bridge-ports bond0
+	bridge-stp off
+	bridge-fd 0
+	bridge-vlan-aware yes
+	bridge-vids 2-4094
+#Gestión (VLAN 10 nativa) + VLANs de VMs
+
+auto vlan20
+iface vlan20 inet static
+	address 10.20.20.1@N@/24
+	vlan-raw-device vmbr0
+#Clúster - corosync link0
+
+auto nic2
+iface nic2 inet static
+	address 10.101.0.1@N@/24
+#SAN-A (SW1)
+
+auto nic3
+iface nic3 inet static
+	address 10.102.0.1@N@/24
+#SAN-B (SW2)
+
+source /etc/network/interfaces.d/*

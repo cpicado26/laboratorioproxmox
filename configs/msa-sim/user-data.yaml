@@ -1,0 +1,21 @@
+#cloud-config
+hostname: msa-sim
+fqdn: msa-sim.lab.local
+timezone: America/Costa_Rica
+disable_root: false
+users:
+  - name: root
+    ssh_authorized_keys: ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIUHBV10THBcxPL4NwXZmuITMsg9taCRK8pd2yXuhaAf root@prox01"]
+package_update: true
+packages: [targetcli-fb, lvm2, qemu-guest-agent, tcpdump]
+write_files:
+  - path: /etc/sysctl.d/90-msa-sim.conf
+    content: |
+      # Varias IPs en la misma subred: cada puerto responde solo por sus propias IPs
+      net.ipv4.conf.all.arp_ignore = 1
+      net.ipv4.conf.all.arp_announce = 2
+      net.ipv4.conf.all.rp_filter = 2
+      net.ipv4.conf.default.rp_filter = 2
+runcmd:
+  - sysctl --system
+  - systemctl enable --now qemu-guest-agent
