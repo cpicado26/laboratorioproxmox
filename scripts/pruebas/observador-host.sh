@@ -11,7 +11,7 @@ case $1 in
     done
     nohup bash -c 'while true; do
       for n in 1 2 3; do
-        r=$(timeout 4 ssh -o ConnectTimeout=3 -o BatchMode=yes root@192.168.10.17$n \
+        r=$(timeout 4 ssh -o ConnectTimeout=3 -o BatchMode=yes root@172.24.42.1$n \
           "q=\$(pvecm status 2>/dev/null | awk \"/Quorate:/{print \\\$2}\"); v=\$(pvecm status 2>/dev/null | awk \"/Total votes/{print \\\$3}\"); \
            h=\$(ha-manager status 2>/dev/null | awk \"/service vm:100/{print \\\$3,\\\$4}\"); \
            c=\$(multipath -ll 2>/dev/null | grep -c \"active ready\"); echo quorum=\${q:-?} votos=\${v:-?} caminos=\$c ha=\$h up=\$(cut -d. -f1 /proc/uptime)s" 2>/dev/null)
