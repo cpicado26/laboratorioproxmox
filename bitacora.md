@@ -24,3 +24,8 @@
   - Simulador: bajar también el puerto `tap` del switch al desconectar un cable.
   - Bond sin `bond-primary` (evita corte de 15 s al reconectar).
   - iSCSI: `replacement_timeout 5`, NOP-out 2/2 s (pausa de disco 15 s → 9 s).
+- 22:55–23:21 pruebas 07 (quórum), 08 (nodo aislado), 09a y 09b (MSA caída). Observador nuevo en el
+  host (`scripts/pruebas/observador-host.sh`), porque en estas pruebas se caen nodos. Todas se
+  comportaron como se esperaba; tras 09b hubo que reiniciar la VM de prueba (`qm reset 100`).
+- Problema: esperar con `pgrep -f <nombre>` se encontraba a sí mismo (su propia línea de comando
+  contiene el nombre) → esperar por la salida del proceso o por un archivo.

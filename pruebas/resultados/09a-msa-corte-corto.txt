@@ -1,0 +1,16 @@
+# Prueba 09a-msa-corte-corto (2026-12-05 23:14:04)
+--- 23:14:14 se apaga la MSA de golpe y se vuelve a encender
+generating cloud-init ISO
+--- 23:14:36 MSA respondiendo en iSCSI
+--- 23:15:36 fin
+192.168.10.171   perdidos=0     corte_aprox=    0s  (sin cortes)
+192.168.10.172   perdidos=0     corte_aprox=    0s  (sin cortes)
+192.168.10.173   perdidos=0     corte_aprox=    0s  (sin cortes)
+192.168.10.180   perdidos=0     corte_aprox=    0s  (sin cortes)
+--- VM:
+peor escritura: 43698 ms a las 05:14:58
+escrituras: 231
+rw,relatime,discard,errors=remount-ro
+pve-lab1 caminos: 8
+pve-lab2 caminos: 8
+pve-lab3 caminos: 8

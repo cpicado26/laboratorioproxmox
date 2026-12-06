@@ -1,0 +1,12 @@
+# Prueba 07-perdida-quorum (2026-12-05 22:54:59)
+--- 22:55:09 se apagan pve-lab2 y pve-lab3
+pve-lab2 apagado de golpe
+pve-lab3 apagado de golpe
+--- 22:59:13 se encienden pve-lab2 y pve-lab3
+pve-lab2 encendido
+pve-lab3 encendido
+--- 23:03:19 fin
+192.168.10.171   perdidos=98    corte_aprox= 19.6s  (22:56:16 22:56:36)
+192.168.10.172   perdidos=1270  corte_aprox=254.0s  (22:55:10 22:59:38)
+192.168.10.173   perdidos=1298  corte_aprox=259.6s  (22:55:12 22:59:47)
+192.168.10.180   perdidos=1081  corte_aprox=216.2s  (22:56:16 23:00:05)

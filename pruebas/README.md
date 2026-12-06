@@ -21,6 +21,10 @@ Fecha: 2026-12-05. Herramientas: `scripts/host/simular-falla.sh` (provoca la fal
 | 04 | **Switch SW1 completo** (todos los puertos + ISL + uplink) | 0 s | 0 s | pausa 9 s | ✅ quórum se mantiene |
 | 05 | Migración en vivo pve-lab1 → pve-lab2 | 0 s | 0.2 s (45 ms de pausa) | sin efecto | ✅ 8 s en total |
 | 06 | **Corte de energía de pve-lab2** (con la VM) | — | ~2 min 30 s | VM reiniciada en pve-lab1 | ✅ HA con fencing |
+| 07 | **Pérdida de quórum**: pve-lab2 y pve-lab3 apagados | pve-lab1 se reinicia solo | caída hasta volver el quórum + 19 s | VM no arranca sin quórum | ✅ |
+| 08 | **Nodo aislado**: pve-lab1 sin sus 2 redes de clúster (SAN conectada) | pve-lab1 se reinicia solo a los 64 s | ~2 min 34 s | VM arranca en pve-lab2; nunca en dos nodos | ✅ |
+| 09a | **MSA completa caída 22 s** (apagado brusco y encendido) | 0 s | 0 s | pausa 43.7 s, sin errores | ✅ |
+| 09b | **MSA completa caída 3 min** | 0 s | VM viva pero inutilizable | errores de I/O a los 60 s → reiniciar la VM | ⚠️ esperado |
 
 ## Hallazgos (aplicables a producción)
 
@@ -57,8 +61,34 @@ Fecha: 2026-12-05. Herramientas: `scripts/host/simular-falla.sh` (provoca la fal
   dentro del laboratorio todo siguió funcionando. **Producción:** ambos switches deben tener uplink al
   core (con STP o MLAG) para que la gestión siga accesible si cae un switch.
 
+### 6. Pérdida de quórum (prueba 07)
+- 22:55:09 se apagan pve-lab2 y pve-lab3 · 22:55:22 pve-lab1 sin quórum (1 de 3 votos) · ~22:56:16 su
+  watchdog lo reinicia (tenía un recurso HA activo) · arranca y sigue sin quórum: **no arranca la VM** ·
+  22:59:46 vuelve el quórum (pve-lab2 a los ~20 s de encender) · 23:00:05 la VM responde (19 s después).
+- `ha-manager status` en un nodo sin quórum muestra el último estado conocido ("started"): no es real.
+- **Producción:** con 3 nodos, nunca tener 2 fuera a la vez (mantenimiento de a uno). Un nodo solo, con
+  VMs en HA, se reinicia a sí mismo: es la protección contra corrupción, no una falla.
+
+### 7. Nodo aislado (prueba 08) — el caso peligroso, resuelto por el watchdog
+- 23:03:46 pve-lab1 pierde las 2 redes de clúster, pero **sigue viendo la MSA** · 23:04:03 pierde el
+  bloqueo de HA · 23:04:48 los otros dos marcan la VM `fence` · 23:04:49 en pve-lab1:
+  `watchdog-mux: watchdog expired` → reinicio (64 s) · 23:06:12 la VM arranca en pve-lab2 (82 s después
+  del reinicio de pve-lab1: nunca corrió en dos nodos) · ext4 de la VM: solo recuperación normal del journal.
+
+### 8. MSA completa caída (pruebas 09a y 09b)
+- Sin caminos, multipath encola el I/O `no_path_retry` × 5 s (laboratorio 12 → 60 s; HPE MSA trae 18 → 90 s).
+- **Corte corto (09a):** la MSA volvió en 22 s; los caminos tardaron ~30 s más en reconectarse; la VM
+  tuvo una pausa de disco de 43.7 s **sin errores**.
+- **Corte largo (09b, 3 min):** a los 60 s el I/O devuelve error; la VM sigue respondiendo ping pero no
+  funciona (SSH no entra); los storages de la MSA aparecen `inactive` en Proxmox. Al volver la MSA, los
+  caminos y los storages se recuperan solos, pero **las VMs hay que reiniciarlas**; tras el reinicio,
+  ext4 se recuperó sin pérdida.
+- HA no ayuda aquí: todos los nodos dependen de la misma MSA.
+- **Producción:** una MSA real tarda minutos en reiniciar → una caída completa = reiniciar todas las VMs.
+  Por eso las tareas de la MSA (firmware) se hacen controladora por controladora, que no corta el
+  servicio (prueba 03). Opción a decidir: `no_path_retry queue` (espera indefinida: las VMs se congelan
+  en vez de recibir errores y siguen solas al volver la MSA, pero los nodos pueden quedar con procesos
+  bloqueados). Recomendación: mantener el valor de HPE y tener un procedimiento de reinicio de VMs.
+
 ## Pendientes
-- 07: pérdida de quórum (2 nodos caídos) → comprobar que el nodo restante no arranca VMs.
-- 08: caída de los dos links de corosync de un nodo (aislamiento de red) → fencing del nodo aislado.
-- 09: MSA completa caída → comportamiento con `no_path_retry 12` (60 s) y recuperación.
 - 10: snapshots en LVM compartido (función de Proxmox 9) y respaldos.

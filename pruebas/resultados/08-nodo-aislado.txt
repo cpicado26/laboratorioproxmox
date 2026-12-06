@@ -1,0 +1,15 @@
+# Prueba 08-nodo-aislado (2026-12-05 23:03:36)
+--- 23:03:46 se desconectan net0 y net1 de pve-lab1 (corosync link0 y link1); SAN sigue conectada
+VM 201 net0 -> down
+VM 201 net1 -> down
+--- 23:08:19 estado HA visto desde pve-lab2:
+lrm pve-lab1 (old timestamp - dead?, watchdog standby, Sat Dec  5 23:03:48 2026)
+service vm:100 (pve-lab2, started)
+--- 23:08:19 se reconectan los cables de pve-lab1
+VM 201 net0 -> up
+VM 201 net1 -> up
+--- 23:09:51 fin
+192.168.10.171   perdidos=1282  corte_aprox=256.4s  (23:03:49 23:08:21)
+192.168.10.172   perdidos=0     corte_aprox=    0s  (sin cortes)
+192.168.10.173   perdidos=0     corte_aprox=    0s  (sin cortes)
+192.168.10.180   perdidos=727   corte_aprox=145.4s  (23:03:48 23:06:22)
