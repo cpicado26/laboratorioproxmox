@@ -29,3 +29,25 @@
   comportaron como se esperaba; tras 09b hubo que reiniciar la VM de prueba (`qm reset 100`).
 - Problema: esperar con `pgrep -f <nombre>` se encontraba a sí mismo (su propia línea de comando
   contiene el nombre) → esperar por la salida del proceso o por un archivo.
+
+## 2026-12-06
+
+**Diseño de producción aprobado** (manual en Claude Docs): 5 switches, LACP en el stack de datos,
+red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_path_retry` 90 s, hpwdt.
+
+**Laboratorio v2** (reconstruido desde cero con el procedimiento del manual)
+- Se destruyó el v1 (VMs 200–203) y el servicio `lab-switch-links`.
+- Host: `openvswitch-switch`; bridge OVS `swdatos` = stack (un Linux bridge no negocia LACP);
+  puertos `core40/41/42/45/50` con la `.1`; `lab-core.service` (forwarding + NAT a la LAN).
+- Hookscript `lab-lacp-hook.sh`: convierte los dos `tap` de datos de cada nodo en un bond LACP de OVS.
+- ISO automática con `[first-boot]`: el nodo queda con la red definitiva en el primer arranque.
+- Problema: el bond 802.3ad del nodo dejaba sus puertos en `MII Status: down` y no negociaba LACP →
+  la NIC `virtio` no informa velocidad/dúplex y el bond 802.3ad no usa un puerto sin esos datos.
+  Solución (solo laboratorio): `link-speed 25000` / `link-duplex full` en nic0/nic1. Diagnóstico por
+  consola con `scripts/host/consola-teclear.py` (nodo sin red; teclado español).
+- Problema: verificar justo después de `systemd-run ... reboot` midió el sistema **antes** del reinicio
+  → esperar a que `uptime` sea bajo.
+- Problema: `pvecm add` falló la primera vez porque justo después de `pvecm create` `/etc/pve` no
+  aceptaba escrituras → el script espera a que se pueda escribir.
+- LACP negociado en los 3 nodos, MTU 9000 de punta a punta, 4 caminos por volumen, corosync con los
+  dos links (VLAN 44 y SAN-A), HA con la VM de prueba en VLAN 50.

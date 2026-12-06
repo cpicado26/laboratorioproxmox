@@ -1,0 +1,8 @@
+=== 01:24:16 laboratorio sano
+=== VM en pve-lab1
+=== 01:24:17 prueba 1
+# Prueba: 01-cable-datos-nodo1   (2026-12-06 01:24:17)
+Falla:      /root/prox01/scripts/host/simular-falla.sh cable 201 net0 down
+Restaurar:  /root/prox01/scripts/host/simular-falla.sh cable 201 net0 up
+--- 01:24:22 se provoca la falla
+VM 201 net0 -> down
