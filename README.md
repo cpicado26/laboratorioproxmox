@@ -8,6 +8,9 @@ Proxmox VE en clúster con HA, HPE MSA por iSCSI (25 GbE), 5 switches** (stack d
 https://claude.ai/artifact/NLvRWSVp1wxEMyjTpearq9 (capítulos 1–11). Este repositorio tiene los scripts
 y configuraciones con los que se construyó y probó el laboratorio siguiendo ese manual.
 
+**Manual del laboratorio paso a paso, a mano y para principiantes** (construir todo desde cero sin
+los scripts): https://claude.ai/artifact/S1AabCsDUb6zpmDZ31mgBs (capítulos 1–10).
+
 ## Estado actual (2026-12-06) — laboratorio v2
 
 | Componente | Estado |

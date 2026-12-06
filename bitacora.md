@@ -54,3 +54,8 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
 - 01:24–02:21 pruebas 1–11 del capítulo 10 (`pruebas/README.md`). Todas con el resultado esperado.
 - Hallazgo (prueba 10): un nodo que arranca con un switch SAN caído no recupera esos caminos solo
   (open-iscsi deja de intentar tras 8 fallos) → `iscsi-reconectar.timer` en los nodos. Prueba repetida: OK.
+
+## 2026-12-06 — Manual del laboratorio a mano
+- Nuevo Claude Doc para construir el laboratorio desde cero sin scripts, para principiantes:
+  https://claude.ai/artifact/S1AabCsDUb6zpmDZ31mgBs (host, switches, msa-sim, nodos, red, iSCSI/multipath,
+  clúster, HA, verificación y pruebas de falla a mano, diagrama).
