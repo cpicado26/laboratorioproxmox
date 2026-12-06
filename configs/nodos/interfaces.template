@@ -18,7 +18,8 @@ iface bond0 inet manual
 	bond-slaves nic0 nic1
 	bond-miimon 100
 	bond-mode active-backup
-	bond-primary nic0
+# Sin bond-primary a propósito: al volver un cable NO se regresa a él (evita un segundo corte;
+# ver pruebas/01-cable-bond.md)
 #Bond redundante SW1/SW2
 
 auto vmbr0

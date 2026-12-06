@@ -1,0 +1,173 @@
+# Prueba: 02-camino-san-a-nodo1   (2026-12-05 22:02:10)
+Falla:      simular-falla cable 201 net2 down; sleep 25; echo '[pve-lab1 a los 25 s]'; ssh root@192.168.10.171 'multipath -ll msa-vol01'
+Restaurar:  simular-falla cable 201 net2 up
+--- 22:02:15 se provoca la falla
+VM 201 net2 -> down
+[pve-lab1 a los 25 s]
+msa-vol01 (36001405164c1f4b4817418fa5aa5b1fb) dm-5 LIO-ORG,msa-vol01
+size=500G features='1 queue_if_no_path' hwhandler='1 alua' wp=rw
+`-+- policy='service-time 0' prio=50 status=active
+  |- 10:0:0:0 sdg 8:96 active ready  running
+  |- 7:0:0:0  sdb 8:16 active ready  running
+  |- 8:0:0:0  sdc 8:32 failed faulty offline
+  `- 9:0:0:0  sde 8:64 failed faulty offline
+--- 22:03:12 se restaura
+VM 201 net2 -> up
+--- Resultados de red (pings cada 0.2 s desde pve-lab3)
+192.168.10.171   enviados=399   perdidos=0    corte_aprox=0s
+192.168.10.172   enviados=399   perdidos=0    corte_aprox=0s
+192.168.10.180   enviados=399   perdidos=0    corte_aprox=0s
+--- Disco de la VM (escritura directa cada 0.2 s)
+peor escritura: 15269 ms a las 04:02:32
+escrituras: 318
+--- Estado registrado durante la prueba (cada 5 s)
+=== 22:02:10
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:02:16
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:02:22
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:02:27
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:02:33
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:02:39
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:02:45
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:02:51
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:02:56
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:03:02
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:03:08
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:03:14
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:03:20
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:03:26
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
+=== 22:03:31
+Quorate:          Yes
+Total votes:      3
+Flags:            Quorate 
+   LINK: 0 udp (10.20.20.13->10.20.20.11) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.171) enabled connected mtu: 1397
+   LINK: 0 udp (10.20.20.13->10.20.20.12) enabled connected mtu: 1397
+   LINK: 1 udp (192.168.10.173->192.168.10.172) enabled connected mtu: 1397
+caminos activos: 8
+service vm:100 (pve-lab1, started)
