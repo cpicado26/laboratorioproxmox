@@ -2,7 +2,10 @@
 # Simula fallos físicos en el laboratorio (se ejecuta en el host prox01).
 #
 #  simular-falla.sh cable <vmid> <netN> down|up     desconecta/conecta un cable (ej: cable 201 net0 down)
-#  simular-falla.sh switch sw1|sw2 down|up          apaga/enciende un switch completo (todos sus puertos)
+#  simular-falla.sh switch <sw> down|up              apaga/enciende un switch completo (todos sus puertos)
+#      <sw> = datos1 | datos2  (un miembro del stack: puertos net0 / net1 de cada VM en swdatos)
+#             stack           (los dos miembros a la vez; el core = prox01 sigue vivo)
+#             iscsi-a | iscsi-b (SW-iSCSI-A = vmbr1, SW-iSCSI-B = vmbr2)
 #  simular-falla.sh controladora a|b down|up        apaga/enciende una controladora de la MSA
 #  simular-falla.sh nodo <1|2|3> apagar|encender    corte de energía brusco de un nodo / encendido
 #  simular-falla.sh estado                          muestra qué cables están desconectados
@@ -34,13 +37,14 @@ puertos_de() {  # lista "vmid netN" conectados al bridge $1 (VMs del laboratorio
 case "${1:-}" in
   cable) cable "$2" "$3" "$4" ;;
   switch)
-    br=$([ "$2" = sw1 ] && echo vmbr1 || echo vmbr2)
-    isl=$([ "$2" = sw1 ] && echo vethisl1 || echo vethisl2)
-    puertos_de $br | while read -r id net; do cable "$id" "$net" "$3"; done
-    if [ "$3" = down ]; then ip link set $isl down; else ip link set $isl up; fi
-    if [ "$2" = sw1 ]; then
-      if [ "$3" = down ]; then ip link set vethup-sw1 down; else ip link set vethup-sw1 up; fi
-    fi
+    case "$2" in
+      datos1) puertos_de swdatos | awk '$2=="net0"' ;;
+      datos2) puertos_de swdatos | awk '$2=="net1"' ;;
+      stack)  puertos_de swdatos ;;
+      iscsi-a) puertos_de vmbr1 ;;
+      iscsi-b) puertos_de vmbr2 ;;
+      *) echo "Switch desconocido: $2"; exit 1 ;;
+    esac | while read -r id net; do cable "$id" "$net" "$3"; done
     echo "Switch $2 -> $3" ;;
   controladora)
     if [ "$2" = a ]; then nets="net2 net3"; else nets="net4 net5"; fi
@@ -51,6 +55,6 @@ case "${1:-}" in
     else qm start 20$2; echo "pve-lab$2 encendido"; fi ;;
   estado)
     for id in 200 201 202 203; do { qm config $id | grep -E "^net[0-9]+:.*link_down=1" | sed "s/^/VM $id /"; } || true; done
-    ip -br link show | grep -E "vethisl|vethup" ;;
+    ovs-appctl bond/show | grep -E "^----|lacp_status|^member" ;;
   *) sed -n '2,10p' "$0"; exit 1 ;;
 esac

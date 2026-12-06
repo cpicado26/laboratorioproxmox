@@ -10,10 +10,10 @@ reboot-mode = "power-off"
 
 [network]
 source = "from-answer"
-cidr = "192.168.10.173/24"
-gateway = "192.168.10.1"
+cidr = "172.24.42.13/24"
+gateway = "172.24.42.1"
 dns = "192.168.10.1"
-# nic0 = primera tarjeta, conectada a SW1 (MAC fija asignada en la VM)
+# nic0 (MAC fija de la VM). El script de primer arranque reemplaza esta red simple por la definitiva.
 filter.ID_NET_NAME_MAC = "*bc24111a0300"
 
 [disk-setup]
@@ -21,3 +21,7 @@ filesystem = "ext4"
 disk-list = ["sda"]
 lvm.swapsize = 2
 lvm.maxroot = 20
+
+[first-boot]
+source = "from-iso"
+ordering = "before-network"

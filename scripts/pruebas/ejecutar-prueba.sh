@@ -4,7 +4,7 @@
 # Resultado en /root/prox01/pruebas/resultados/<nombre>.txt
 set -u
 N=$1; T=$2; FALLA=$3; RESTAURAR=$4
-OBS=root@192.168.10.173; VM=root@192.168.10.180
+OBS=root@172.24.42.13; VM=root@172.24.50.100
 OUT=/root/prox01/pruebas/resultados/$N.txt; mkdir -p "${OUT%/*}"
 {
 echo "# Prueba: $N   ($(date '+%F %T'))"

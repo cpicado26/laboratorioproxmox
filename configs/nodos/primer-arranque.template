@@ -1,0 +1,32 @@
+#!/bin/bash
+# Primer arranque de pve-lab@N@ (lo ejecuta el instalador automático de Proxmox una sola vez).
+# Deja el nodo como indica el manual (cap. 5 y 6) y reinicia:
+#  1) Nombres fijos de NIC por MAC (nic0..nic3)  2) Red: LACP, VLANs 42/44, SAN con MTU 9000
+#  3) /etc/hosts del laboratorio  4) Repositorios sin suscripción
+set -e
+for P in 0 1 2 3; do
+  printf '[Match]\nMACAddress=bc:24:11:1a:0@N@:0%s\nType=ether\n\n[Link]\nName=nic%s\n' $P $P \
+    > /etc/systemd/network/10-nic$P.link
+done
+cp /etc/network/interfaces /root/interfaces.instalador
+cat > /etc/network/interfaces <<'RED'
+@INTERFACES@
+RED
+sed -i '/172\.24\./d;/pve-lab/d' /etc/hosts
+cat >> /etc/hosts <<'H'
+172.24.42.11 pve-lab1.lab.local pve-lab1
+172.24.42.12 pve-lab2.lab.local pve-lab2
+172.24.42.13 pve-lab3.lab.local pve-lab3
+172.24.45.21 msa-sim.lab.local msa-sim msa-a
+172.24.45.22 msa-b
+H
+rm -f /etc/apt/sources.list.d/pve-enterprise.sources /etc/apt/sources.list.d/ceph.sources
+cat > /etc/apt/sources.list.d/proxmox.sources <<'SRC'
+Types: deb
+URIs: http://download.proxmox.com/debian/pve
+Suites: trixie
+Components: pve-no-subscription
+Signed-By: /usr/share/keyrings/proxmox-archive-keyring.gpg
+SRC
+update-initramfs -u -k all
+systemd-run --on-active=5 systemctl reboot

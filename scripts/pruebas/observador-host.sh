@@ -6,7 +6,7 @@ D=/root/prox01/pruebas/resultados/$2.d
 case $1 in
   start)
     rm -rf "$D"; mkdir -p "$D"
-    for ip in 192.168.10.171 192.168.10.172 192.168.10.173 192.168.10.180; do
+    for ip in 172.24.42.11 172.24.42.12 172.24.42.13 172.24.50.100; do
       nohup ping -D -O -i 0.2 -W 1 $ip > "$D/ping-$ip.log" 2>&1 & echo $! >> "$D/pids"
     done
     nohup bash -c 'while true; do

@@ -1,52 +1,64 @@
-# /etc/network/interfaces de pve-labN  (N = 1,2,3; generado desde configs/nodos/interfaces.template)
-# nic0 -> SW1, nic1 -> SW2 : bond0 active-backup (gestión VLAN 10 nativa, clúster VLAN 20, VMs VLAN 30)
-# nic2 -> SW1 : SAN-A (VLAN 101, iSCSI)    nic3 -> SW2 : SAN-B (VLAN 102, iSCSI)
+# /etc/network/interfaces de pve-lab@N@  (generado desde configs/nodos/interfaces.template)
+# Manual, capítulo 6. nic0 -> SW-DATOS-1, nic1 -> SW-DATOS-2 : bond0 LACP (port-channel en el stack)
+# nic2 -> SW-iSCSI-A (VLAN 101)   nic3 -> SW-iSCSI-B (VLAN 102)
 
 auto lo
 iface lo inet loopback
 
 auto nic0
 iface nic0 inet manual
-#SW1 - troncal
+	link-speed 25000
+	link-duplex full
+#SW-DATOS-1 (miembro del LACP). link-speed/duplex: SOLO laboratorio (virtio no informa velocidad
+# y el bond 802.3ad no usa un puerto sin velocidad/dúplex). En los HP reales no va.
 
 auto nic1
 iface nic1 inet manual
-#SW2 - troncal
+	link-speed 25000
+	link-duplex full
+#SW-DATOS-2 (miembro del LACP). link-speed/duplex: SOLO laboratorio (virtio no informa velocidad
+# y el bond 802.3ad no usa un puerto sin velocidad/dúplex). En los HP reales no va.
 
 auto bond0
 iface bond0 inet manual
 	bond-slaves nic0 nic1
 	bond-miimon 100
-	bond-mode active-backup
-# Sin bond-primary a propósito: al volver un cable NO se regresa a él (evita un segundo corte;
-# ver pruebas/01-cable-bond.md)
-#Bond redundante SW1/SW2
+	bond-mode 802.3ad
+	bond-xmit-hash-policy layer3+4
+	bond-lacp-rate fast
+#LACP hacia el stack de datos
 
 auto vmbr0
-iface vmbr0 inet static
-	address 192.168.10.17@N@/24
-	gateway 192.168.10.1
+iface vmbr0 inet manual
 	bridge-ports bond0
 	bridge-stp off
 	bridge-fd 0
 	bridge-vlan-aware yes
-	bridge-vids 2-4094
-#Gestión (VLAN 10 nativa) + VLANs de VMs
+	bridge-vids 42 44 50
+#Troncal: 42 servidores, 44 corosync, 50 VMs
 
-auto vlan20
-iface vlan20 inet static
-	address 10.20.20.1@N@/24
+auto vmbr0.42
+iface vmbr0.42 inet static
+	address 172.24.42.1@N@/24
+	gateway 172.24.42.1
+#Gestión del nodo (VLAN 42)
+
+auto vlan44
+iface vlan44 inet static
+	address 172.24.44.1@N@/24
 	vlan-raw-device vmbr0
-#Clúster - corosync link0
+#Corosync link0 (VLAN 44, sin gateway)
 
 auto nic2
 iface nic2 inet static
-	address 10.101.0.1@N@/24
-#SAN-A (SW1)
+	address 172.24.101.1@N@/24
+	mtu 9000
+#SAN-A (SW-iSCSI-A) + corosync link1
 
 auto nic3
 iface nic3 inet static
-	address 10.102.0.1@N@/24
-#SAN-B (SW2)
+	address 172.24.102.1@N@/24
+	mtu 9000
+#SAN-B (SW-iSCSI-B)
 
 source /etc/network/interfaces.d/*

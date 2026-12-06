@@ -1,0 +1,13 @@
+[Unit]
+Description=Laboratorio: prox01 como core/firewall (forwarding + NAT de 172.24.0.0/16)
+After=network-online.target openvswitch-switch.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/root/prox01/scripts/host/lab-core.sh up
+ExecStop=/root/prox01/scripts/host/lab-core.sh down
+
+[Install]
+WantedBy=multi-user.target

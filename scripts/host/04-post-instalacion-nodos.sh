@@ -1,8 +1,10 @@
 #!/bin/bash
-# Post-instalación de pve-lab1..3 (se ejecuta desde el host prox01).
+# Post-instalación de pve-lab1..3 (manual, capítulo 5). Se ejecuta desde el host prox01.
+# El script de primer arranque (incluido en la ISO) ya dejó: nombres nic0..3, red LACP/VLAN/SAN,
+# /etc/hosts y repositorios no-subscription. Aquí:
 #  1) Saca el ISO, activa arranque automático y enciende la VM.
-#  2) Repositorios no-subscription, actualización completa.
-#  3) Paquetes para SAN (open-iscsi, multipath-tools), IQN fijo y /etc/hosts.
+#  2) Verifica la red (LACP con el stack, MTU 9000 hasta la MSA).
+#  3) Actualización completa, paquetes para SAN (open-iscsi, multipath-tools) e IQN fijo.
 set -euo pipefail
 SSH="ssh -o StrictHostKeyChecking=accept-new -o ConnectTimeout=5"
 
@@ -12,37 +14,25 @@ for N in 1 2 3; do
   [ "$(qm status $ID | awk '{print $2}')" = running ] || qm start $ID
 done
 for N in 1 2 3; do
-  until $SSH root@192.168.10.17$N true 2>/dev/null; do sleep 5; done
-  echo "== pve-lab$N accesible por SSH"
+  ssh-keygen -q -R 172.24.42.1$N 2>/dev/null || true
+  until $SSH root@172.24.42.1$N true 2>/dev/null; do sleep 5; done
+  echo "== pve-lab$N accesible por SSH (172.24.42.1$N)"
 done
 
 for N in 1 2 3; do
-  $SSH root@192.168.10.17$N bash -s <<REMOTE
+  $SSH root@172.24.42.1$N bash -s <<REMOTE
 set -e
-# Repositorios: quitar enterprise (requiere suscripción), usar no-subscription
-rm -f /etc/apt/sources.list.d/pve-enterprise.sources /etc/apt/sources.list.d/ceph.sources
-cat > /etc/apt/sources.list.d/proxmox.sources <<'SRC'
-Types: deb
-URIs: http://download.proxmox.com/debian/pve
-Suites: trixie
-Components: pve-no-subscription
-Signed-By: /usr/share/keyrings/proxmox-archive-keyring.gpg
-SRC
+echo "pve-lab$N: NICs \$(ls /sys/class/net | grep -E '^nic' | xargs) | bond: \$(grep -m1 'Aggregator ID' /proc/net/bonding/bond0) \
+| partner \$(grep -m1 'Partner Mac' /proc/net/bonding/bond0 | awk '{print \$NF}')"
+ping -c1 -W2 -M do -s 8972 172.24.101.1 >/dev/null && ping -c1 -W2 -M do -s 8972 172.24.102.1 >/dev/null \
+  && echo "pve-lab$N: MTU 9000 OK en SAN-A y SAN-B"
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -q >/dev/null
 apt-get full-upgrade -y -q >/dev/null
 apt-get install -y -q open-iscsi multipath-tools >/dev/null
-# IQN fijo y legible (se usa en las ACL de la MSA)
+# IQN fijo y legible (se usa en el host group de la MSA)
 echo "InitiatorName=iqn.2026-12.local.lab:pve-lab$N" > /etc/iscsi/initiatorname.iscsi
 systemctl restart iscsid
-# Nombres de los nodos
-sed -i '/pve-lab[123]\|msa-sim/d' /etc/hosts
-cat >> /etc/hosts <<'H'
-192.168.10.171 pve-lab1.lab.local pve-lab1
-192.168.10.172 pve-lab2.lab.local pve-lab2
-192.168.10.173 pve-lab3.lab.local pve-lab3
-192.168.10.174 msa-sim.lab.local msa-sim
-H
-echo "pve-lab$N: \$(pveversion) | NICs: \$(ls /sys/class/net | tr '\n' ' ')"
+echo "pve-lab$N: \$(pveversion)"
 REMOTE
 done
