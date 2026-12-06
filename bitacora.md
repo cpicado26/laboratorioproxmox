@@ -59,6 +59,6 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
 - Nuevo Claude Doc para construir el laboratorio desde cero sin scripts, para principiantes:
   https://claude.ai/artifact/S1AabCsDUb6zpmDZ31mgBs (host, switches, msa-sim, nodos, red, iSCSI/multipath,
   clúster, HA, verificación y pruebas de falla a mano, diagrama).
-- Manual del laboratorio: 30 diagramas en total (VLAN/IP, orden de trabajo, LVM, troncal/acceso/MTU, stack vs OVS, NAT,
+- Manual del laboratorio: 28 diagramas en total (VLAN/IP, orden de trabajo, LVM, troncal/acceso/MTU, stack vs OVS, NAT,
   hookscript, puertos MSA, ruta por origen, target iSCSI, VM nodo, instalador, consola serie, red del nodo, .link, IQN,
   4 caminos + multipath, tiempos iSCSI, timer de reconexión, quórum, LVM compartido, HA y gráfico de resultados).
