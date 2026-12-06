@@ -1,0 +1,25 @@
+# Prueba: 09-perdida-quorum   (2026-12-06 01:38:55)
+Falla:      /root/prox01/scripts/host/simular-falla.sh nodo 2 apagar; /root/prox01/scripts/host/simular-falla.sh nodo 3 apagar
+Restaurar:  /root/prox01/scripts/host/simular-falla.sh nodo 2 encender; /root/prox01/scripts/host/simular-falla.sh nodo 3 encender; sleep 150
+--- 01:39:00 se provoca la falla
+pve-lab2 apagado de golpe
+pve-lab3 apagado de golpe
+--- 01:42:05 se restaura
+VM 202: bond LACP lag-vm202 (tap202i0 + tap202i1) en swdatos, VLANs 42,44,50
+pve-lab2 encendido
+VM 203: bond LACP lag-vm203 (tap203i0 + tap203i1) en swdatos, VLANs 42,44,50
+pve-lab3 encendido
+--- Resultados de red (pings cada 0.2 s desde el host prox01 = core)
+172.24.42.11     perdidos=109   corte_aprox= 21.8s  (01:40:13 01:40:35)
+172.24.42.12     perdidos=1001  corte_aprox=200.2s  (01:39:01 01:42:33)
+172.24.42.13     perdidos=1031  corte_aprox=206.2s  (01:39:03 01:42:41)
+172.24.50.100    perdidos=762   corte_aprox=152.4s  (01:40:13 01:42:54)
+--- Resultados de red (pings cada 0.2 s desde pve-lab3)
+172.24.42.11     enviados=0     perdidos=0    corte_aprox=0s
+172.24.42.12     enviados=0     perdidos=0    corte_aprox=0s
+172.24.50.100    enviados=0     perdidos=0    corte_aprox=0s
+--- Disco de la VM (escritura directa cada 0.2 s)
+/usr/local/bin/sonda-io: line 7: kill: (705) - No such process
+peor escritura: 218 ms a las 07:39:07
+escrituras: 339
+--- Estado registrado durante la prueba (cada 5 s)

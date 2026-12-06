@@ -51,3 +51,6 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   aceptaba escrituras → el script espera a que se pueda escribir.
 - LACP negociado en los 3 nodos, MTU 9000 de punta a punta, 4 caminos por volumen, corosync con los
   dos links (VLAN 44 y SAN-A), HA con la VM de prueba en VLAN 50.
+- 01:24–02:21 pruebas 1–11 del capítulo 10 (`pruebas/README.md`). Todas con el resultado esperado.
+- Hallazgo (prueba 10): un nodo que arranca con un switch SAN caído no recupera esos caminos solo
+  (open-iscsi deja de intentar tras 8 fallos) → `iscsi-reconectar.timer` en los nodos. Prueba repetida: OK.

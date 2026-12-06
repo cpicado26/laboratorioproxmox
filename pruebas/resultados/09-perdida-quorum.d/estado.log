@@ -1,0 +1,120 @@
+01:38:56 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=1124s
+01:38:57 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=18s
+01:38:58 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=1125s
+01:39:04 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=1133s
+01:39:07 pve-lab2 SIN RESPUESTA
+01:39:10 pve-lab3 SIN RESPUESTA
+01:39:17 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=1145s
+01:39:20 pve-lab2 SIN RESPUESTA
+01:39:23 pve-lab3 SIN RESPUESTA
+01:39:29 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=1157s
+01:39:32 pve-lab2 SIN RESPUESTA
+01:39:35 pve-lab3 SIN RESPUESTA
+01:39:41 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=1169s
+01:39:43 pve-lab2 SIN RESPUESTA
+01:39:44 pve-lab3 SIN RESPUESTA
+01:39:50 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=1178s
+01:39:52 pve-lab2 SIN RESPUESTA
+01:39:53 pve-lab3 SIN RESPUESTA
+01:39:59 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=1187s
+01:40:01 pve-lab2 SIN RESPUESTA
+01:40:02 pve-lab3 SIN RESPUESTA
+01:40:08 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=1196s
+01:40:11 pve-lab2 SIN RESPUESTA
+01:40:12 pve-lab3 SIN RESPUESTA
+01:40:20 pve-lab1 SIN RESPUESTA
+01:40:20 pve-lab2 SIN RESPUESTA
+01:40:21 pve-lab3 SIN RESPUESTA
+01:40:29 pve-lab1 SIN RESPUESTA
+01:40:30 pve-lab2 SIN RESPUESTA
+01:40:30 pve-lab3 SIN RESPUESTA
+01:40:37 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=13s
+01:40:39 pve-lab2 SIN RESPUESTA
+01:40:40 pve-lab3 SIN RESPUESTA
+01:40:46 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=22s
+01:40:48 pve-lab2 SIN RESPUESTA
+01:40:49 pve-lab3 SIN RESPUESTA
+01:40:55 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=31s
+01:40:58 pve-lab2 SIN RESPUESTA
+01:40:58 pve-lab3 SIN RESPUESTA
+01:41:04 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=41s
+01:41:07 pve-lab2 SIN RESPUESTA
+01:41:08 pve-lab3 SIN RESPUESTA
+01:41:14 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=50s
+01:41:17 pve-lab2 SIN RESPUESTA
+01:41:17 pve-lab3 SIN RESPUESTA
+01:41:24 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=60s
+01:41:26 pve-lab2 SIN RESPUESTA
+01:41:27 pve-lab3 SIN RESPUESTA
+01:41:33 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=69s
+01:41:36 pve-lab2 SIN RESPUESTA
+01:41:36 pve-lab3 SIN RESPUESTA
+01:41:42 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=78s
+01:41:45 pve-lab2 SIN RESPUESTA
+01:41:45 pve-lab3 SIN RESPUESTA
+01:41:52 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=88s
+01:41:55 pve-lab2 SIN RESPUESTA
+01:41:55 pve-lab3 SIN RESPUESTA
+01:42:01 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=97s
+01:42:04 pve-lab2 SIN RESPUESTA
+01:42:05 pve-lab3 SIN RESPUESTA
+01:42:11 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=107s
+01:42:13 pve-lab2 SIN RESPUESTA
+01:42:14 pve-lab3 SIN RESPUESTA
+01:42:20 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=116s
+01:42:23 pve-lab2 SIN RESPUESTA
+01:42:23 pve-lab3 SIN RESPUESTA
+01:42:30 pve-lab1 quorum=No votos=1 caminos=8 ha=(pve-lab1, started) up=126s
+01:42:32 pve-lab2 SIN RESPUESTA
+01:42:33 pve-lab3 SIN RESPUESTA
+01:42:39 pve-lab1 quorum=Yes votos=2 caminos=8 ha=(pve-lab1, started) up=135s
+01:42:42 pve-lab2 quorum=Yes votos=2 caminos=8 ha=(pve-lab1, started) up=23s
+01:42:44 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=20s
+01:42:51 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=147s
+01:42:52 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=32s
+01:42:53 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=29s
+01:42:59 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=155s
+01:43:00 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=41s
+01:43:01 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=37s
+01:43:07 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=163s
+01:43:08 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=49s
+01:43:09 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=45s
+01:43:16 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=172s
+01:43:17 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=57s
+01:43:18 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=54s
+01:43:24 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=180s
+01:43:25 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=65s
+01:43:26 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=62s
+01:43:32 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=188s
+01:43:33 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=74s
+01:43:34 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=70s
+01:43:40 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=197s
+01:43:41 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=82s
+01:43:43 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=79s
+01:43:49 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=205s
+01:43:50 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=90s
+01:43:51 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=87s
+01:43:57 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=213s
+01:43:58 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=99s
+01:43:59 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=95s
+01:44:05 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=221s
+01:44:06 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=107s
+01:44:07 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=103s
+01:44:13 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=230s
+01:44:15 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=115s
+01:44:16 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=112s
+01:44:22 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=238s
+01:44:23 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=123s
+01:44:24 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=120s
+01:44:30 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=246s
+01:44:31 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=132s
+01:44:32 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=128s
+01:44:38 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=255s
+01:44:39 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=140s
+01:44:41 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=137s
+01:44:47 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=263s
+01:44:48 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=148s
+01:44:49 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=145s
+01:44:55 pve-lab1 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=271s
+01:44:56 pve-lab2 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=157s
+01:44:57 pve-lab3 quorum=Yes votos=3 caminos=8 ha=(pve-lab1, started) up=153s

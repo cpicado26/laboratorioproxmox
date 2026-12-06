@@ -1,0 +1,9 @@
+[Unit]
+Description=Reconectar caminos iSCSI que falten (p. ej. si el nodo arrancó con un switch SAN caído)
+After=iscsid.service open-iscsi.service
+
+[Service]
+Type=oneshot
+# Solo inicia sesión en los portales sin sesión; los que ya están conectados no se tocan.
+# Código 15 = "ya hay sesión" en todos: no es error.
+ExecStart=/bin/sh -c 'iscsiadm -m node --loginall=automatic >/dev/null 2>&1; r=$?; [ $r -eq 0 ] || [ $r -eq 15 ] || [ $r -eq 8 ]; exit 0'

@@ -33,6 +33,10 @@ BLOQUE="    multipath {\n        wwid  $W1\n        alias msa-vms01\n    }\n    
 TMP=$(mktemp); sed "s|@MULTIPATHS@|$BLOQUE|" $REPO/configs/nodos/multipath.conf > $TMP
 
 for N in 1 2 3; do
+  # Reintento periódico de login (hallazgo de la prueba 10 v2): si el nodo arranca con un switch SAN caído,
+  # open-iscsi se rinde tras 8 intentos y esos caminos no vuelven solos.
+  scp -q $REPO/configs/nodos/iscsi-reconectar.service $REPO/configs/nodos/iscsi-reconectar.timer root@172.24.42.1$N:/etc/systemd/system/
+  $SSH root@172.24.42.1$N "systemctl daemon-reload; systemctl enable --now iscsi-reconectar.timer >/dev/null 2>&1"
   scp -q $TMP root@172.24.42.1$N:/etc/multipath.conf
   $SSH root@172.24.42.1$N "multipath -a $W1 >/dev/null; multipath -a $W2 >/dev/null; systemctl enable --now multipathd >/dev/null; systemctl restart multipathd; sleep 3; multipath -r >/dev/null; echo '== pve-lab$N'; multipath -ll"
 done

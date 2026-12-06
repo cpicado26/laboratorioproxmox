@@ -1,0 +1,2069 @@
+PING 172.24.42.13 (172.24.42.13) 56(84) bytes of data.
+[1796542735.331183] 64 bytes from 172.24.42.13: icmp_seq=1 ttl=64 time=0.087 ms
+[1796542735.538968] 64 bytes from 172.24.42.13: icmp_seq=2 ttl=64 time=0.093 ms
+[1796542735.746963] 64 bytes from 172.24.42.13: icmp_seq=3 ttl=64 time=0.093 ms
+[1796542735.954967] 64 bytes from 172.24.42.13: icmp_seq=4 ttl=64 time=0.091 ms
+[1796542736.162993] 64 bytes from 172.24.42.13: icmp_seq=5 ttl=64 time=0.134 ms
+[1796542736.370969] 64 bytes from 172.24.42.13: icmp_seq=6 ttl=64 time=0.107 ms
+[1796542736.578994] 64 bytes from 172.24.42.13: icmp_seq=7 ttl=64 time=0.106 ms
+[1796542736.786939] 64 bytes from 172.24.42.13: icmp_seq=8 ttl=64 time=0.078 ms
+[1796542736.994945] 64 bytes from 172.24.42.13: icmp_seq=9 ttl=64 time=0.075 ms
+[1796542737.202960] 64 bytes from 172.24.42.13: icmp_seq=10 ttl=64 time=0.089 ms
+[1796542737.410964] 64 bytes from 172.24.42.13: icmp_seq=11 ttl=64 time=0.093 ms
+[1796542737.618952] 64 bytes from 172.24.42.13: icmp_seq=12 ttl=64 time=0.080 ms
+[1796542737.826962] 64 bytes from 172.24.42.13: icmp_seq=13 ttl=64 time=0.093 ms
+[1796542738.034962] 64 bytes from 172.24.42.13: icmp_seq=14 ttl=64 time=0.094 ms
+[1796542738.242973] 64 bytes from 172.24.42.13: icmp_seq=15 ttl=64 time=0.099 ms
+[1796542738.450944] 64 bytes from 172.24.42.13: icmp_seq=16 ttl=64 time=0.078 ms
+[1796542738.658973] 64 bytes from 172.24.42.13: icmp_seq=17 ttl=64 time=0.089 ms
+[1796542738.866987] 64 bytes from 172.24.42.13: icmp_seq=18 ttl=64 time=0.092 ms
+[1796542739.074958] 64 bytes from 172.24.42.13: icmp_seq=19 ttl=64 time=0.082 ms
+[1796542739.282900] 64 bytes from 172.24.42.13: icmp_seq=20 ttl=64 time=0.052 ms
+[1796542739.490955] 64 bytes from 172.24.42.13: icmp_seq=21 ttl=64 time=0.082 ms
+[1796542739.698939] 64 bytes from 172.24.42.13: icmp_seq=22 ttl=64 time=0.063 ms
+[1796542739.906946] 64 bytes from 172.24.42.13: icmp_seq=23 ttl=64 time=0.084 ms
+[1796542740.114948] 64 bytes from 172.24.42.13: icmp_seq=24 ttl=64 time=0.083 ms
+[1796542740.322968] 64 bytes from 172.24.42.13: icmp_seq=25 ttl=64 time=0.092 ms
+[1796542740.530935] 64 bytes from 172.24.42.13: icmp_seq=26 ttl=64 time=0.073 ms
+[1796542740.738983] 64 bytes from 172.24.42.13: icmp_seq=27 ttl=64 time=0.109 ms
+[1796542740.946965] 64 bytes from 172.24.42.13: icmp_seq=28 ttl=64 time=0.084 ms
+[1796542741.154991] 64 bytes from 172.24.42.13: icmp_seq=29 ttl=64 time=0.125 ms
+[1796542741.363004] 64 bytes from 172.24.42.13: icmp_seq=30 ttl=64 time=0.138 ms
+[1796542741.570957] 64 bytes from 172.24.42.13: icmp_seq=31 ttl=64 time=0.092 ms
+[1796542741.779001] 64 bytes from 172.24.42.13: icmp_seq=32 ttl=64 time=0.134 ms
+[1796542741.987012] 64 bytes from 172.24.42.13: icmp_seq=33 ttl=64 time=0.128 ms
+[1796542742.194980] 64 bytes from 172.24.42.13: icmp_seq=34 ttl=64 time=0.098 ms
+[1796542742.403128] 64 bytes from 172.24.42.13: icmp_seq=35 ttl=64 time=0.094 ms
+[1796542742.611137] 64 bytes from 172.24.42.13: icmp_seq=36 ttl=64 time=0.090 ms
+[1796542742.819010] 64 bytes from 172.24.42.13: icmp_seq=37 ttl=64 time=0.146 ms
+[1796542743.026968] 64 bytes from 172.24.42.13: icmp_seq=38 ttl=64 time=0.081 ms
+[1796542743.235239] 64 bytes from 172.24.42.13: icmp_seq=39 ttl=64 time=0.359 ms
+[1796542743.650849] no answer yet for icmp_seq=40
+[1796542743.858859] no answer yet for icmp_seq=41
+[1796542744.066844] no answer yet for icmp_seq=42
+[1796542744.274854] no answer yet for icmp_seq=43
+[1796542744.482858] no answer yet for icmp_seq=44
+[1796542744.690854] no answer yet for icmp_seq=45
+[1796542744.898838] no answer yet for icmp_seq=46
+[1796542745.106858] no answer yet for icmp_seq=47
+[1796542745.315024] no answer yet for icmp_seq=48
+[1796542745.522854] no answer yet for icmp_seq=49
+[1796542745.731026] no answer yet for icmp_seq=50
+[1796542745.939027] no answer yet for icmp_seq=51
+[1796542746.147026] no answer yet for icmp_seq=52
+[1796542746.354853] no answer yet for icmp_seq=53
+[1796542746.562853] no answer yet for icmp_seq=54
+[1796542746.770853] no answer yet for icmp_seq=55
+[1796542746.978853] no answer yet for icmp_seq=56
+[1796542747.187024] no answer yet for icmp_seq=57
+[1796542747.394851] no answer yet for icmp_seq=58
+[1796542747.602854] no answer yet for icmp_seq=59
+[1796542747.810855] no answer yet for icmp_seq=60
+[1796542748.018859] no answer yet for icmp_seq=61
+[1796542748.226853] no answer yet for icmp_seq=62
+[1796542748.434853] no answer yet for icmp_seq=63
+[1796542748.642856] no answer yet for icmp_seq=64
+[1796542748.850857] no answer yet for icmp_seq=65
+[1796542749.058853] no answer yet for icmp_seq=66
+[1796542749.266854] no answer yet for icmp_seq=67
+[1796542749.474852] no answer yet for icmp_seq=68
+[1796542749.682852] no answer yet for icmp_seq=69
+[1796542749.891026] no answer yet for icmp_seq=70
+[1796542750.098853] no answer yet for icmp_seq=71
+[1796542750.307029] no answer yet for icmp_seq=72
+[1796542750.514855] no answer yet for icmp_seq=73
+[1796542750.722853] no answer yet for icmp_seq=74
+[1796542750.930853] no answer yet for icmp_seq=75
+[1796542751.138841] no answer yet for icmp_seq=76
+[1796542751.347019] no answer yet for icmp_seq=77
+[1796542751.554853] no answer yet for icmp_seq=78
+[1796542751.762853] no answer yet for icmp_seq=79
+[1796542751.970852] no answer yet for icmp_seq=80
+[1796542752.178852] no answer yet for icmp_seq=81
+[1796542752.386852] no answer yet for icmp_seq=82
+[1796542752.594846] no answer yet for icmp_seq=83
+[1796542752.802854] no answer yet for icmp_seq=84
+[1796542753.010853] no answer yet for icmp_seq=85
+[1796542753.218853] no answer yet for icmp_seq=86
+[1796542753.426853] no answer yet for icmp_seq=87
+[1796542753.634853] no answer yet for icmp_seq=88
+[1796542753.842852] no answer yet for icmp_seq=89
+[1796542754.050906] no answer yet for icmp_seq=90
+[1796542754.258844] no answer yet for icmp_seq=91
+[1796542754.467029] no answer yet for icmp_seq=92
+[1796542754.675025] no answer yet for icmp_seq=93
+[1796542754.882860] no answer yet for icmp_seq=94
+[1796542755.090860] no answer yet for icmp_seq=95
+[1796542755.299025] no answer yet for icmp_seq=96
+[1796542755.506853] no answer yet for icmp_seq=97
+[1796542755.714852] no answer yet for icmp_seq=98
+[1796542755.922863] no answer yet for icmp_seq=99
+[1796542756.130842] no answer yet for icmp_seq=100
+[1796542756.339099] no answer yet for icmp_seq=101
+[1796542756.547099] no answer yet for icmp_seq=102
+[1796542756.754856] no answer yet for icmp_seq=103
+[1796542756.963104] no answer yet for icmp_seq=104
+[1796542757.170842] no answer yet for icmp_seq=105
+[1796542757.378853] no answer yet for icmp_seq=106
+[1796542757.586852] no answer yet for icmp_seq=107
+[1796542757.794852] no answer yet for icmp_seq=108
+[1796542758.002852] no answer yet for icmp_seq=109
+[1796542758.211028] no answer yet for icmp_seq=110
+[1796542758.418852] no answer yet for icmp_seq=111
+[1796542758.626851] no answer yet for icmp_seq=112
+[1796542758.834852] no answer yet for icmp_seq=113
+[1796542759.042852] no answer yet for icmp_seq=114
+[1796542759.250852] no answer yet for icmp_seq=115
+[1796542759.458852] no answer yet for icmp_seq=116
+[1796542759.666857] no answer yet for icmp_seq=117
+[1796542759.874852] no answer yet for icmp_seq=118
+[1796542760.082856] no answer yet for icmp_seq=119
+[1796542760.290854] no answer yet for icmp_seq=120
+[1796542760.498854] no answer yet for icmp_seq=121
+[1796542760.706852] no answer yet for icmp_seq=122
+[1796542760.914854] no answer yet for icmp_seq=123
+[1796542761.122852] no answer yet for icmp_seq=124
+[1796542761.330841] no answer yet for icmp_seq=125
+[1796542761.538852] no answer yet for icmp_seq=126
+[1796542761.746852] no answer yet for icmp_seq=127
+[1796542761.954839] no answer yet for icmp_seq=128
+[1796542762.162853] no answer yet for icmp_seq=129
+[1796542762.370852] no answer yet for icmp_seq=130
+[1796542762.578864] no answer yet for icmp_seq=131
+[1796542762.786856] no answer yet for icmp_seq=132
+[1796542762.994853] no answer yet for icmp_seq=133
+[1796542763.202854] no answer yet for icmp_seq=134
+[1796542763.410853] no answer yet for icmp_seq=135
+[1796542763.618853] no answer yet for icmp_seq=136
+[1796542763.826854] no answer yet for icmp_seq=137
+[1796542764.035133] no answer yet for icmp_seq=138
+[1796542764.242853] no answer yet for icmp_seq=139
+[1796542764.450854] no answer yet for icmp_seq=140
+[1796542764.658853] no answer yet for icmp_seq=141
+[1796542764.866854] no answer yet for icmp_seq=142
+[1796542765.074863] no answer yet for icmp_seq=143
+[1796542765.282853] no answer yet for icmp_seq=144
+[1796542765.490853] no answer yet for icmp_seq=145
+[1796542765.698842] no answer yet for icmp_seq=146
+[1796542765.907034] no answer yet for icmp_seq=147
+[1796542766.114841] no answer yet for icmp_seq=148
+[1796542766.322842] no answer yet for icmp_seq=149
+[1796542766.530840] no answer yet for icmp_seq=150
+[1796542766.738854] no answer yet for icmp_seq=151
+[1796542766.946853] no answer yet for icmp_seq=152
+[1796542767.154853] no answer yet for icmp_seq=153
+[1796542767.362860] no answer yet for icmp_seq=154
+[1796542767.571039] no answer yet for icmp_seq=155
+[1796542767.778842] no answer yet for icmp_seq=156
+[1796542767.986854] no answer yet for icmp_seq=157
+[1796542768.194853] no answer yet for icmp_seq=158
+[1796542768.402854] no answer yet for icmp_seq=159
+[1796542768.610856] no answer yet for icmp_seq=160
+[1796542768.819168] no answer yet for icmp_seq=161
+[1796542769.026853] no answer yet for icmp_seq=162
+[1796542769.234855] no answer yet for icmp_seq=163
+[1796542769.442856] no answer yet for icmp_seq=164
+[1796542769.650854] no answer yet for icmp_seq=165
+[1796542769.858855] no answer yet for icmp_seq=166
+[1796542770.067057] no answer yet for icmp_seq=167
+[1796542770.275058] no answer yet for icmp_seq=168
+[1796542770.482853] no answer yet for icmp_seq=169
+[1796542770.691066] no answer yet for icmp_seq=170
+[1796542770.899076] no answer yet for icmp_seq=171
+[1796542771.107081] no answer yet for icmp_seq=172
+[1796542771.314855] no answer yet for icmp_seq=173
+[1796542771.522932] no answer yet for icmp_seq=174
+[1796542771.730857] no answer yet for icmp_seq=175
+[1796542771.939027] no answer yet for icmp_seq=176
+[1796542772.146853] no answer yet for icmp_seq=177
+[1796542772.355038] no answer yet for icmp_seq=178
+[1796542772.562838] no answer yet for icmp_seq=179
+[1796542772.770856] no answer yet for icmp_seq=180
+[1796542772.978854] no answer yet for icmp_seq=181
+[1796542773.187028] no answer yet for icmp_seq=182
+[1796542773.394853] no answer yet for icmp_seq=183
+[1796542773.602854] no answer yet for icmp_seq=184
+[1796542773.810853] no answer yet for icmp_seq=185
+[1796542774.018853] no answer yet for icmp_seq=186
+[1796542774.227033] no answer yet for icmp_seq=187
+[1796542774.434853] no answer yet for icmp_seq=188
+[1796542774.642854] no answer yet for icmp_seq=189
+[1796542774.850864] no answer yet for icmp_seq=190
+[1796542775.058856] no answer yet for icmp_seq=191
+[1796542775.267033] no answer yet for icmp_seq=192
+[1796542775.474853] no answer yet for icmp_seq=193
+[1796542775.682853] no answer yet for icmp_seq=194
+[1796542775.890857] no answer yet for icmp_seq=195
+[1796542776.098851] no answer yet for icmp_seq=196
+[1796542776.307035] no answer yet for icmp_seq=197
+[1796542776.515026] no answer yet for icmp_seq=198
+[1796542776.722855] no answer yet for icmp_seq=199
+[1796542776.931026] no answer yet for icmp_seq=200
+[1796542777.138855] no answer yet for icmp_seq=201
+[1796542777.346853] no answer yet for icmp_seq=202
+[1796542777.554857] no answer yet for icmp_seq=203
+[1796542777.762854] no answer yet for icmp_seq=204
+[1796542777.971024] no answer yet for icmp_seq=205
+[1796542778.178853] no answer yet for icmp_seq=206
+[1796542778.386855] no answer yet for icmp_seq=207
+[1796542778.594853] no answer yet for icmp_seq=208
+[1796542778.802852] no answer yet for icmp_seq=209
+[1796542779.010855] no answer yet for icmp_seq=210
+[1796542779.228926] no answer yet for icmp_seq=210
+[1796542779.444922] no answer yet for icmp_seq=210
+[1796542779.660921] no answer yet for icmp_seq=210
+[1796542779.877099] no answer yet for icmp_seq=210
+[1796542780.093030] no answer yet for icmp_seq=210
+[1796542780.308920] no answer yet for icmp_seq=210
+[1796542780.524922] no answer yet for icmp_seq=210
+[1796542780.740924] no answer yet for icmp_seq=210
+[1796542780.956913] no answer yet for icmp_seq=210
+[1796542781.074915] From 172.24.42.1 icmp_seq=206 Destination Host Unreachable
+[1796542781.074948] From 172.24.42.1 icmp_seq=207 Destination Host Unreachable
+[1796542781.074957] From 172.24.42.1 icmp_seq=208 Destination Host Unreachable
+[1796542781.074964] From 172.24.42.1 icmp_seq=209 Destination Host Unreachable
+[1796542781.074969] From 172.24.42.1 icmp_seq=210 Destination Host Unreachable
+[1796542781.157067] no answer yet for icmp_seq=211
+[1796542781.362842] no answer yet for icmp_seq=212
+[1796542781.571091] no answer yet for icmp_seq=213
+[1796542781.778854] no answer yet for icmp_seq=214
+[1796542781.986850] no answer yet for icmp_seq=215
+[1796542782.204915] no answer yet for icmp_seq=215
+[1796542782.420906] no answer yet for icmp_seq=215
+[1796542782.636916] no answer yet for icmp_seq=215
+[1796542782.852894] no answer yet for icmp_seq=215
+[1796542783.068909] no answer yet for icmp_seq=215
+[1796542783.284915] no answer yet for icmp_seq=215
+[1796542783.500911] no answer yet for icmp_seq=215
+[1796542783.716909] no answer yet for icmp_seq=215
+[1796542783.932917] no answer yet for icmp_seq=215
+[1796542784.146869] From 172.24.42.1 icmp_seq=211 Destination Host Unreachable
+[1796542784.146881] From 172.24.42.1 icmp_seq=212 Destination Host Unreachable
+[1796542784.146886] From 172.24.42.1 icmp_seq=213 Destination Host Unreachable
+[1796542784.146891] From 172.24.42.1 icmp_seq=214 Destination Host Unreachable
+[1796542784.146895] From 172.24.42.1 icmp_seq=215 Destination Host Unreachable
+[1796542784.146897] no answer yet for icmp_seq=215
+[1796542784.354841] no answer yet for icmp_seq=216
+[1796542784.562845] no answer yet for icmp_seq=217
+[1796542784.770999] no answer yet for icmp_seq=218
+[1796542784.978850] no answer yet for icmp_seq=219
+[1796542785.186851] no answer yet for icmp_seq=220
+[1796542785.405086] no answer yet for icmp_seq=220
+[1796542785.620916] no answer yet for icmp_seq=220
+[1796542785.836915] no answer yet for icmp_seq=220
+[1796542786.053019] no answer yet for icmp_seq=220
+[1796542786.268983] no answer yet for icmp_seq=220
+[1796542786.484917] no answer yet for icmp_seq=220
+[1796542786.700916] no answer yet for icmp_seq=220
+[1796542786.916917] no answer yet for icmp_seq=220
+[1796542787.132916] no answer yet for icmp_seq=220
+[1796542787.218865] From 172.24.42.1 icmp_seq=216 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542787.218939] From 172.24.42.1 icmp_seq=217 Destination Host Unreachable
+[1796542787.218944] From 172.24.42.1 icmp_seq=218 Destination Host Unreachable
+[1796542787.218949] From 172.24.42.1 icmp_seq=219 Destination Host Unreachable
+[1796542787.218953] From 172.24.42.1 icmp_seq=220 Destination Host Unreachable
+[1796542787.333087] no answer yet for icmp_seq=221
+[1796542787.538855] no answer yet for icmp_seq=222
+[1796542787.746852] no answer yet for icmp_seq=223
+[1796542787.955021] no answer yet for icmp_seq=224
+[1796542788.162931] no answer yet for icmp_seq=225
+[1796542788.371032] no answer yet for icmp_seq=226
+[1796542788.589094] no answer yet for icmp_seq=226
+[1796542788.804915] no answer yet for icmp_seq=226
+[1796542789.020913] no answer yet for icmp_seq=226
+[1796542789.236898] no answer yet for icmp_seq=226
+[1796542789.452912] no answer yet for icmp_seq=226
+[1796542789.668912] no answer yet for icmp_seq=226
+[1796542789.884919] no answer yet for icmp_seq=226
+[1796542790.101223] no answer yet for icmp_seq=226
+[1796542790.316910] no answer yet for icmp_seq=226
+[1796542790.418900] From 172.24.42.1 icmp_seq=222 Destination Host Unreachable
+[1796542790.418914] From 172.24.42.1 icmp_seq=223 Destination Host Unreachable
+[1796542790.418919] From 172.24.42.1 icmp_seq=224 Destination Host Unreachable
+[1796542790.418924] From 172.24.42.1 icmp_seq=225 Destination Host Unreachable
+[1796542790.418928] From 172.24.42.1 icmp_seq=226 Destination Host Unreachable
+[1796542790.517046] no answer yet for icmp_seq=227
+[1796542790.722847] no answer yet for icmp_seq=228
+[1796542790.930851] no answer yet for icmp_seq=229
+[1796542791.138849] no answer yet for icmp_seq=230
+[1796542791.346850] no answer yet for icmp_seq=231
+[1796542791.564916] no answer yet for icmp_seq=231
+[1796542791.780894] no answer yet for icmp_seq=231
+[1796542791.996916] no answer yet for icmp_seq=231
+[1796542792.212917] no answer yet for icmp_seq=231
+[1796542792.428915] no answer yet for icmp_seq=231
+[1796542792.645079] no answer yet for icmp_seq=231
+[1796542792.860917] no answer yet for icmp_seq=231
+[1796542793.077092] no answer yet for icmp_seq=231
+[1796542793.292906] no answer yet for icmp_seq=231
+[1796542793.490872] From 172.24.42.1 icmp_seq=227 Destination Host Unreachable
+[1796542793.490884] From 172.24.42.1 icmp_seq=228 Destination Host Unreachable
+[1796542793.490890] From 172.24.42.1 icmp_seq=229 Destination Host Unreachable
+[1796542793.490895] From 172.24.42.1 icmp_seq=230 Destination Host Unreachable
+[1796542793.490899] From 172.24.42.1 icmp_seq=231 Destination Host Unreachable
+[1796542793.500959] no answer yet for icmp_seq=232
+[1796542793.706841] no answer yet for icmp_seq=233
+[1796542793.914839] no answer yet for icmp_seq=234
+[1796542794.122839] no answer yet for icmp_seq=235
+[1796542794.330848] no answer yet for icmp_seq=236
+[1796542794.548896] no answer yet for icmp_seq=236
+[1796542794.764902] no answer yet for icmp_seq=236
+[1796542794.981026] no answer yet for icmp_seq=236
+[1796542795.196917] no answer yet for icmp_seq=236
+[1796542795.412920] no answer yet for icmp_seq=236
+[1796542795.628915] no answer yet for icmp_seq=236
+[1796542795.844918] no answer yet for icmp_seq=236
+[1796542796.060917] no answer yet for icmp_seq=236
+[1796542796.276916] no answer yet for icmp_seq=236
+[1796542796.492902] no answer yet for icmp_seq=236
+[1796542796.562878] From 172.24.42.1 icmp_seq=232 Destination Host Unreachable
+[1796542796.562889] From 172.24.42.1 icmp_seq=233 Destination Host Unreachable
+[1796542796.562894] From 172.24.42.1 icmp_seq=234 Destination Host Unreachable
+[1796542796.562899] From 172.24.42.1 icmp_seq=235 Destination Host Unreachable
+[1796542796.562903] From 172.24.42.1 icmp_seq=236 Destination Host Unreachable
+[1796542796.692043] no answer yet for icmp_seq=237
+[1796542796.898849] no answer yet for icmp_seq=238
+[1796542797.106850] no answer yet for icmp_seq=239
+[1796542797.314846] no answer yet for icmp_seq=240
+[1796542797.522849] no answer yet for icmp_seq=241
+[1796542797.740917] no answer yet for icmp_seq=241
+[1796542797.956917] no answer yet for icmp_seq=241
+[1796542798.172989] no answer yet for icmp_seq=241
+[1796542798.388915] no answer yet for icmp_seq=241
+[1796542798.604902] no answer yet for icmp_seq=241
+[1796542798.820922] no answer yet for icmp_seq=241
+[1796542799.036907] no answer yet for icmp_seq=241
+[1796542799.252919] no answer yet for icmp_seq=241
+[1796542799.468919] no answer yet for icmp_seq=241
+[1796542799.634878] From 172.24.42.1 icmp_seq=237 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542799.634907] From 172.24.42.1 icmp_seq=238 Destination Host Unreachable
+[1796542799.634912] From 172.24.42.1 icmp_seq=239 Destination Host Unreachable
+[1796542799.634916] From 172.24.42.1 icmp_seq=240 Destination Host Unreachable
+[1796542799.634921] From 172.24.42.1 icmp_seq=241 Destination Host Unreachable
+[1796542799.667991] no answer yet for icmp_seq=242
+[1796542799.874849] no answer yet for icmp_seq=243
+[1796542800.082849] no answer yet for icmp_seq=244
+[1796542800.290849] no answer yet for icmp_seq=245
+[1796542800.498850] no answer yet for icmp_seq=246
+[1796542800.706850] no answer yet for icmp_seq=247
+[1796542800.924916] no answer yet for icmp_seq=247
+[1796542801.140915] no answer yet for icmp_seq=247
+[1796542801.356958] no answer yet for icmp_seq=247
+[1796542801.572915] no answer yet for icmp_seq=247
+[1796542801.788915] no answer yet for icmp_seq=247
+[1796542802.004915] no answer yet for icmp_seq=247
+[1796542802.220916] no answer yet for icmp_seq=247
+[1796542802.436915] no answer yet for icmp_seq=247
+[1796542802.652917] no answer yet for icmp_seq=247
+[1796542802.771052] From 172.24.42.1 icmp_seq=243 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542802.771081] From 172.24.42.1 icmp_seq=244 Destination Host Unreachable
+[1796542802.771092] From 172.24.42.1 icmp_seq=245 Destination Host Unreachable
+[1796542802.771097] From 172.24.42.1 icmp_seq=246 Destination Host Unreachable
+[1796542802.771101] From 172.24.42.1 icmp_seq=247 Destination Host Unreachable
+[1796542802.853198] no answer yet for icmp_seq=248
+[1796542803.058850] no answer yet for icmp_seq=249
+[1796542803.266853] no answer yet for icmp_seq=250
+[1796542803.474850] no answer yet for icmp_seq=251
+[1796542803.682849] no answer yet for icmp_seq=252
+[1796542803.890849] no answer yet for icmp_seq=253
+[1796542804.108930] no answer yet for icmp_seq=253
+[1796542804.324990] no answer yet for icmp_seq=253
+[1796542804.540916] no answer yet for icmp_seq=253
+[1796542804.756917] no answer yet for icmp_seq=253
+[1796542804.973331] no answer yet for icmp_seq=253
+[1796542805.188917] no answer yet for icmp_seq=253
+[1796542805.404915] no answer yet for icmp_seq=253
+[1796542805.620915] no answer yet for icmp_seq=253
+[1796542805.837257] no answer yet for icmp_seq=253
+[1796542805.906869] From 172.24.42.1 icmp_seq=249 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542805.906904] From 172.24.42.1 icmp_seq=250 Destination Host Unreachable
+[1796542805.906910] From 172.24.42.1 icmp_seq=251 Destination Host Unreachable
+[1796542805.906916] From 172.24.42.1 icmp_seq=252 Destination Host Unreachable
+[1796542805.906923] From 172.24.42.1 icmp_seq=253 Destination Host Unreachable
+[1796542806.038062] no answer yet for icmp_seq=254
+[1796542806.243202] no answer yet for icmp_seq=255
+[1796542806.450850] no answer yet for icmp_seq=256
+[1796542806.658850] no answer yet for icmp_seq=257
+[1796542806.866985] no answer yet for icmp_seq=258
+[1796542807.074839] no answer yet for icmp_seq=259
+[1796542807.292915] no answer yet for icmp_seq=259
+[1796542807.508895] no answer yet for icmp_seq=259
+[1796542807.724907] no answer yet for icmp_seq=259
+[1796542807.940897] no answer yet for icmp_seq=259
+[1796542808.156922] no answer yet for icmp_seq=259
+[1796542808.372920] no answer yet for icmp_seq=259
+[1796542808.588922] no answer yet for icmp_seq=259
+[1796542808.804902] no answer yet for icmp_seq=259
+[1796542809.020901] no answer yet for icmp_seq=259
+[1796542809.106899] From 172.24.42.1 icmp_seq=255 Destination Host Unreachable
+[1796542809.106911] From 172.24.42.1 icmp_seq=256 Destination Host Unreachable
+[1796542809.106917] From 172.24.42.1 icmp_seq=257 Destination Host Unreachable
+[1796542809.106921] From 172.24.42.1 icmp_seq=258 Destination Host Unreachable
+[1796542809.106925] From 172.24.42.1 icmp_seq=259 Destination Host Unreachable
+[1796542809.221060] no answer yet for icmp_seq=260
+[1796542809.426849] no answer yet for icmp_seq=261
+[1796542809.634858] no answer yet for icmp_seq=262
+[1796542809.842838] no answer yet for icmp_seq=263
+[1796542810.050850] no answer yet for icmp_seq=264
+[1796542810.268919] no answer yet for icmp_seq=264
+[1796542810.484917] no answer yet for icmp_seq=264
+[1796542810.700910] no answer yet for icmp_seq=264
+[1796542810.916915] no answer yet for icmp_seq=264
+[1796542811.132917] no answer yet for icmp_seq=264
+[1796542811.348916] no answer yet for icmp_seq=264
+[1796542811.564918] no answer yet for icmp_seq=264
+[1796542811.780918] no answer yet for icmp_seq=264
+[1796542811.996917] no answer yet for icmp_seq=264
+[1796542812.179179] From 172.24.42.1 icmp_seq=260 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542812.179204] From 172.24.42.1 icmp_seq=261 Destination Host Unreachable
+[1796542812.179209] From 172.24.42.1 icmp_seq=262 Destination Host Unreachable
+[1796542812.179215] From 172.24.42.1 icmp_seq=263 Destination Host Unreachable
+[1796542812.179220] From 172.24.42.1 icmp_seq=264 Destination Host Unreachable
+[1796542812.197280] no answer yet for icmp_seq=265
+[1796542812.402850] no answer yet for icmp_seq=266
+[1796542812.610849] no answer yet for icmp_seq=267
+[1796542812.818907] no answer yet for icmp_seq=268
+[1796542813.026850] no answer yet for icmp_seq=269
+[1796542813.234849] no answer yet for icmp_seq=270
+[1796542813.452918] no answer yet for icmp_seq=270
+[1796542813.668911] no answer yet for icmp_seq=270
+[1796542813.884909] no answer yet for icmp_seq=270
+[1796542814.100898] no answer yet for icmp_seq=270
+[1796542814.316918] no answer yet for icmp_seq=270
+[1796542814.532898] no answer yet for icmp_seq=270
+[1796542814.748897] no answer yet for icmp_seq=270
+[1796542814.964893] no answer yet for icmp_seq=270
+[1796542815.180892] no answer yet for icmp_seq=270
+[1796542815.250867] From 172.24.42.1 icmp_seq=266 Destination Host Unreachable
+[1796542815.250880] From 172.24.42.1 icmp_seq=267 Destination Host Unreachable
+[1796542815.250885] From 172.24.42.1 icmp_seq=268 Destination Host Unreachable
+[1796542815.250890] From 172.24.42.1 icmp_seq=269 Destination Host Unreachable
+[1796542815.250894] From 172.24.42.1 icmp_seq=270 Destination Host Unreachable
+[1796542815.381033] no answer yet for icmp_seq=271
+[1796542815.586837] no answer yet for icmp_seq=272
+[1796542815.794839] no answer yet for icmp_seq=273
+[1796542816.002849] no answer yet for icmp_seq=274
+[1796542816.210842] no answer yet for icmp_seq=275
+[1796542816.428894] no answer yet for icmp_seq=275
+[1796542816.644897] no answer yet for icmp_seq=275
+[1796542816.860906] no answer yet for icmp_seq=275
+[1796542817.076892] no answer yet for icmp_seq=275
+[1796542817.292895] no answer yet for icmp_seq=275
+[1796542817.508914] no answer yet for icmp_seq=275
+[1796542817.724899] no answer yet for icmp_seq=275
+[1796542817.940905] no answer yet for icmp_seq=275
+[1796542818.156895] no answer yet for icmp_seq=275
+[1796542818.322870] From 172.24.42.1 icmp_seq=271 Destination Host Unreachable
+[1796542818.322881] From 172.24.42.1 icmp_seq=272 Destination Host Unreachable
+[1796542818.322887] From 172.24.42.1 icmp_seq=273 Destination Host Unreachable
+[1796542818.322892] From 172.24.42.1 icmp_seq=274 Destination Host Unreachable
+[1796542818.322899] From 172.24.42.1 icmp_seq=275 Destination Host Unreachable
+[1796542818.356957] no answer yet for icmp_seq=276
+[1796542818.562843] no answer yet for icmp_seq=277
+[1796542818.770843] no answer yet for icmp_seq=278
+[1796542818.978840] no answer yet for icmp_seq=279
+[1796542819.186860] no answer yet for icmp_seq=280
+[1796542819.404917] no answer yet for icmp_seq=280
+[1796542819.620919] no answer yet for icmp_seq=280
+[1796542819.836917] no answer yet for icmp_seq=280
+[1796542820.052931] no answer yet for icmp_seq=280
+[1796542820.268919] no answer yet for icmp_seq=280
+[1796542820.484916] no answer yet for icmp_seq=280
+[1796542820.701217] no answer yet for icmp_seq=280
+[1796542820.916891] no answer yet for icmp_seq=280
+[1796542821.132894] no answer yet for icmp_seq=280
+[1796542821.348894] no answer yet for icmp_seq=280
+[1796542821.394869] From 172.24.42.1 icmp_seq=276 Destination Host Unreachable
+[1796542821.394879] From 172.24.42.1 icmp_seq=277 Destination Host Unreachable
+[1796542821.394884] From 172.24.42.1 icmp_seq=278 Destination Host Unreachable
+[1796542821.394891] From 172.24.42.1 icmp_seq=279 Destination Host Unreachable
+[1796542821.394895] From 172.24.42.1 icmp_seq=280 Destination Host Unreachable
+[1796542821.549066] no answer yet for icmp_seq=281
+[1796542821.754848] no answer yet for icmp_seq=282
+[1796542821.962848] no answer yet for icmp_seq=283
+[1796542822.170848] no answer yet for icmp_seq=284
+[1796542822.378848] no answer yet for icmp_seq=285
+[1796542822.586849] no answer yet for icmp_seq=286
+[1796542822.804916] no answer yet for icmp_seq=286
+[1796542823.020895] no answer yet for icmp_seq=286
+[1796542823.237211] no answer yet for icmp_seq=286
+[1796542823.453167] no answer yet for icmp_seq=286
+[1796542823.669155] no answer yet for icmp_seq=286
+[1796542823.884939] no answer yet for icmp_seq=286
+[1796542824.100922] no answer yet for icmp_seq=286
+[1796542824.316897] no answer yet for icmp_seq=286
+[1796542824.467130] From 172.24.42.1 icmp_seq=282 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542824.467170] From 172.24.42.1 icmp_seq=283 Destination Host Unreachable
+[1796542824.467175] From 172.24.42.1 icmp_seq=284 Destination Host Unreachable
+[1796542824.467189] From 172.24.42.1 icmp_seq=285 Destination Host Unreachable
+[1796542824.467194] From 172.24.42.1 icmp_seq=286 Destination Host Unreachable
+[1796542824.517265] no answer yet for icmp_seq=287
+[1796542824.722843] no answer yet for icmp_seq=288
+[1796542824.930853] no answer yet for icmp_seq=289
+[1796542825.138843] no answer yet for icmp_seq=290
+[1796542825.346856] no answer yet for icmp_seq=291
+[1796542825.554857] no answer yet for icmp_seq=292
+[1796542825.772921] no answer yet for icmp_seq=292
+[1796542825.988917] no answer yet for icmp_seq=292
+[1796542826.204918] no answer yet for icmp_seq=292
+[1796542826.420927] no answer yet for icmp_seq=292
+[1796542826.636918] no answer yet for icmp_seq=292
+[1796542826.852898] no answer yet for icmp_seq=292
+[1796542827.068897] no answer yet for icmp_seq=292
+[1796542827.284918] no answer yet for icmp_seq=292
+[1796542827.501162] no answer yet for icmp_seq=292
+[1796542827.602867] From 172.24.42.1 icmp_seq=288 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542827.602895] From 172.24.42.1 icmp_seq=289 Destination Host Unreachable
+[1796542827.602900] From 172.24.42.1 icmp_seq=290 Destination Host Unreachable
+[1796542827.602905] From 172.24.42.1 icmp_seq=291 Destination Host Unreachable
+[1796542827.602909] From 172.24.42.1 icmp_seq=292 Destination Host Unreachable
+[1796542827.701028] no answer yet for icmp_seq=293
+[1796542827.906850] no answer yet for icmp_seq=294
+[1796542828.114853] no answer yet for icmp_seq=295
+[1796542828.322848] no answer yet for icmp_seq=296
+[1796542828.530848] no answer yet for icmp_seq=297
+[1796542828.738860] no answer yet for icmp_seq=298
+[1796542828.956905] no answer yet for icmp_seq=298
+[1796542829.172919] no answer yet for icmp_seq=298
+[1796542829.389072] no answer yet for icmp_seq=298
+[1796542829.604902] no answer yet for icmp_seq=298
+[1796542829.820897] no answer yet for icmp_seq=298
+[1796542830.036912] no answer yet for icmp_seq=298
+[1796542830.252925] no answer yet for icmp_seq=298
+[1796542830.468902] no answer yet for icmp_seq=298
+[1796542830.684910] no answer yet for icmp_seq=298
+[1796542830.802893] From 172.24.42.1 icmp_seq=294 Destination Host Unreachable
+[1796542830.802914] From 172.24.42.1 icmp_seq=295 Destination Host Unreachable
+[1796542830.802923] From 172.24.42.1 icmp_seq=296 Destination Host Unreachable
+[1796542830.802932] From 172.24.42.1 icmp_seq=297 Destination Host Unreachable
+[1796542830.802939] From 172.24.42.1 icmp_seq=298 Destination Host Unreachable
+[1796542830.885035] no answer yet for icmp_seq=299
+[1796542831.090844] no answer yet for icmp_seq=300
+[1796542831.298854] no answer yet for icmp_seq=301
+[1796542831.506844] no answer yet for icmp_seq=302
+[1796542831.714840] no answer yet for icmp_seq=303
+[1796542831.932897] no answer yet for icmp_seq=303
+[1796542832.148900] no answer yet for icmp_seq=303
+[1796542832.364904] no answer yet for icmp_seq=303
+[1796542832.580895] no answer yet for icmp_seq=303
+[1796542832.796899] no answer yet for icmp_seq=303
+[1796542833.012905] no answer yet for icmp_seq=303
+[1796542833.228911] no answer yet for icmp_seq=303
+[1796542833.444904] no answer yet for icmp_seq=303
+[1796542833.660898] no answer yet for icmp_seq=303
+[1796542833.874878] From 172.24.42.1 icmp_seq=299 Destination Host Unreachable
+[1796542833.874894] From 172.24.42.1 icmp_seq=300 Destination Host Unreachable
+[1796542833.874900] From 172.24.42.1 icmp_seq=301 Destination Host Unreachable
+[1796542833.874906] From 172.24.42.1 icmp_seq=302 Destination Host Unreachable
+[1796542833.874912] From 172.24.42.1 icmp_seq=303 Destination Host Unreachable
+[1796542833.874916] no answer yet for icmp_seq=303
+[1796542834.082861] no answer yet for icmp_seq=304
+[1796542834.290841] no answer yet for icmp_seq=305
+[1796542834.498867] no answer yet for icmp_seq=306
+[1796542834.706839] no answer yet for icmp_seq=307
+[1796542834.914848] no answer yet for icmp_seq=308
+[1796542835.132905] no answer yet for icmp_seq=308
+[1796542835.348918] no answer yet for icmp_seq=308
+[1796542835.564903] no answer yet for icmp_seq=308
+[1796542835.780897] no answer yet for icmp_seq=308
+[1796542835.996901] no answer yet for icmp_seq=308
+[1796542836.212901] no answer yet for icmp_seq=308
+[1796542836.428904] no answer yet for icmp_seq=308
+[1796542836.644897] no answer yet for icmp_seq=308
+[1796542836.860912] no answer yet for icmp_seq=308
+[1796542836.946900] From 172.24.42.1 icmp_seq=304 Destination Host Unreachable
+[1796542836.946918] From 172.24.42.1 icmp_seq=305 Destination Host Unreachable
+[1796542836.946925] From 172.24.42.1 icmp_seq=306 Destination Host Unreachable
+[1796542836.946931] From 172.24.42.1 icmp_seq=307 Destination Host Unreachable
+[1796542836.946938] From 172.24.42.1 icmp_seq=308 Destination Host Unreachable
+[1796542837.061070] no answer yet for icmp_seq=309
+[1796542837.266859] no answer yet for icmp_seq=310
+[1796542837.474845] no answer yet for icmp_seq=311
+[1796542837.682847] no answer yet for icmp_seq=312
+[1796542837.890838] no answer yet for icmp_seq=313
+[1796542838.108914] no answer yet for icmp_seq=313
+[1796542838.324916] no answer yet for icmp_seq=313
+[1796542838.540917] no answer yet for icmp_seq=313
+[1796542838.756906] no answer yet for icmp_seq=313
+[1796542838.972917] no answer yet for icmp_seq=313
+[1796542839.188917] no answer yet for icmp_seq=313
+[1796542839.404895] no answer yet for icmp_seq=313
+[1796542839.620916] no answer yet for icmp_seq=313
+[1796542839.837097] no answer yet for icmp_seq=313
+[1796542840.018876] From 172.24.42.1 icmp_seq=309 Destination Host Unreachable
+[1796542840.018890] From 172.24.42.1 icmp_seq=310 Destination Host Unreachable
+[1796542840.018895] From 172.24.42.1 icmp_seq=311 Destination Host Unreachable
+[1796542840.018900] From 172.24.42.1 icmp_seq=312 Destination Host Unreachable
+[1796542840.018904] From 172.24.42.1 icmp_seq=313 Destination Host Unreachable
+[1796542840.037964] no answer yet for icmp_seq=314
+[1796542840.242850] no answer yet for icmp_seq=315
+[1796542840.450850] no answer yet for icmp_seq=316
+[1796542840.658942] no answer yet for icmp_seq=317
+[1796542840.866911] no answer yet for icmp_seq=318
+[1796542841.084915] no answer yet for icmp_seq=318
+[1796542841.300913] no answer yet for icmp_seq=318
+[1796542841.516972] no answer yet for icmp_seq=318
+[1796542841.732895] no answer yet for icmp_seq=318
+[1796542841.948915] no answer yet for icmp_seq=318
+[1796542842.164894] no answer yet for icmp_seq=318
+[1796542842.380916] no answer yet for icmp_seq=318
+[1796542842.596915] no answer yet for icmp_seq=318
+[1796542842.812925] no answer yet for icmp_seq=318
+[1796542843.028917] no answer yet for icmp_seq=318
+[1796542843.090868] From 172.24.42.1 icmp_seq=314 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542843.090893] From 172.24.42.1 icmp_seq=315 Destination Host Unreachable
+[1796542843.090898] From 172.24.42.1 icmp_seq=316 Destination Host Unreachable
+[1796542843.090902] From 172.24.42.1 icmp_seq=317 Destination Host Unreachable
+[1796542843.090907] From 172.24.42.1 icmp_seq=318 Destination Host Unreachable
+[1796542843.230066] no answer yet for icmp_seq=319
+[1796542843.434849] no answer yet for icmp_seq=320
+[1796542843.643010] no answer yet for icmp_seq=321
+[1796542843.850849] no answer yet for icmp_seq=322
+[1796542844.058849] no answer yet for icmp_seq=323
+[1796542844.267023] no answer yet for icmp_seq=324
+[1796542844.484894] no answer yet for icmp_seq=324
+[1796542844.700918] no answer yet for icmp_seq=324
+[1796542844.916926] no answer yet for icmp_seq=324
+[1796542845.132899] no answer yet for icmp_seq=324
+[1796542845.349902] no answer yet for icmp_seq=324
+[1796542845.564899] no answer yet for icmp_seq=324
+[1796542845.780900] no answer yet for icmp_seq=324
+[1796542845.996898] no answer yet for icmp_seq=324
+[1796542846.212896] no answer yet for icmp_seq=324
+[1796542846.290896] From 172.24.42.1 icmp_seq=320 Destination Host Unreachable
+[1796542846.290909] From 172.24.42.1 icmp_seq=321 Destination Host Unreachable
+[1796542846.290915] From 172.24.42.1 icmp_seq=322 Destination Host Unreachable
+[1796542846.290919] From 172.24.42.1 icmp_seq=323 Destination Host Unreachable
+[1796542846.290923] From 172.24.42.1 icmp_seq=324 Destination Host Unreachable
+[1796542846.413073] no answer yet for icmp_seq=325
+[1796542846.618840] no answer yet for icmp_seq=326
+[1796542846.826851] no answer yet for icmp_seq=327
+[1796542847.034841] no answer yet for icmp_seq=328
+[1796542847.242849] no answer yet for icmp_seq=329
+[1796542847.460920] no answer yet for icmp_seq=329
+[1796542847.677114] no answer yet for icmp_seq=329
+[1796542847.892915] no answer yet for icmp_seq=329
+[1796542848.108904] no answer yet for icmp_seq=329
+[1796542848.324915] no answer yet for icmp_seq=329
+[1796542848.540910] no answer yet for icmp_seq=329
+[1796542848.756896] no answer yet for icmp_seq=329
+[1796542848.972894] no answer yet for icmp_seq=329
+[1796542849.188916] no answer yet for icmp_seq=329
+[1796542849.362867] From 172.24.42.1 icmp_seq=325 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542849.362892] From 172.24.42.1 icmp_seq=326 Destination Host Unreachable
+[1796542849.362896] From 172.24.42.1 icmp_seq=327 Destination Host Unreachable
+[1796542849.362901] From 172.24.42.1 icmp_seq=328 Destination Host Unreachable
+[1796542849.362905] From 172.24.42.1 icmp_seq=329 Destination Host Unreachable
+[1796542849.389964] no answer yet for icmp_seq=330
+[1796542849.594836] no answer yet for icmp_seq=331
+[1796542849.802849] no answer yet for icmp_seq=332
+[1796542850.010849] no answer yet for icmp_seq=333
+[1796542850.218838] no answer yet for icmp_seq=334
+[1796542850.426841] no answer yet for icmp_seq=335
+[1796542850.644895] no answer yet for icmp_seq=335
+[1796542850.860915] no answer yet for icmp_seq=335
+[1796542851.076896] no answer yet for icmp_seq=335
+[1796542851.292896] no answer yet for icmp_seq=335
+[1796542851.508916] no answer yet for icmp_seq=335
+[1796542851.724918] no answer yet for icmp_seq=335
+[1796542851.940906] no answer yet for icmp_seq=335
+[1796542852.156896] no answer yet for icmp_seq=335
+[1796542852.372923] no answer yet for icmp_seq=335
+[1796542852.498863] From 172.24.42.1 icmp_seq=331 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542852.498886] From 172.24.42.1 icmp_seq=332 Destination Host Unreachable
+[1796542852.498891] From 172.24.42.1 icmp_seq=333 Destination Host Unreachable
+[1796542852.498896] From 172.24.42.1 icmp_seq=334 Destination Host Unreachable
+[1796542852.498900] From 172.24.42.1 icmp_seq=335 Destination Host Unreachable
+[1796542852.573996] no answer yet for icmp_seq=336
+[1796542852.778849] no answer yet for icmp_seq=337
+[1796542852.986849] no answer yet for icmp_seq=338
+[1796542853.194848] no answer yet for icmp_seq=339
+[1796542853.402848] no answer yet for icmp_seq=340
+[1796542853.610849] no answer yet for icmp_seq=341
+[1796542853.828919] no answer yet for icmp_seq=341
+[1796542854.044904] no answer yet for icmp_seq=341
+[1796542854.260894] no answer yet for icmp_seq=341
+[1796542854.476897] no answer yet for icmp_seq=341
+[1796542854.692906] no answer yet for icmp_seq=341
+[1796542854.908919] no answer yet for icmp_seq=341
+[1796542855.124924] no answer yet for icmp_seq=341
+[1796542855.340904] no answer yet for icmp_seq=341
+[1796542855.556919] no answer yet for icmp_seq=341
+[1796542855.635068] From 172.24.42.1 icmp_seq=337 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542855.635099] From 172.24.42.1 icmp_seq=338 Destination Host Unreachable
+[1796542855.635106] From 172.24.42.1 icmp_seq=339 Destination Host Unreachable
+[1796542855.635113] From 172.24.42.1 icmp_seq=340 Destination Host Unreachable
+[1796542855.635120] From 172.24.42.1 icmp_seq=341 Destination Host Unreachable
+[1796542855.757255] no answer yet for icmp_seq=342
+[1796542855.962849] no answer yet for icmp_seq=343
+[1796542856.170851] no answer yet for icmp_seq=344
+[1796542856.378850] no answer yet for icmp_seq=345
+[1796542856.586900] no answer yet for icmp_seq=346
+[1796542856.795027] no answer yet for icmp_seq=347
+[1796542857.012916] no answer yet for icmp_seq=347
+[1796542857.228917] no answer yet for icmp_seq=347
+[1796542857.444915] no answer yet for icmp_seq=347
+[1796542857.660915] no answer yet for icmp_seq=347
+[1796542857.876918] no answer yet for icmp_seq=347
+[1796542858.092917] no answer yet for icmp_seq=347
+[1796542858.308916] no answer yet for icmp_seq=347
+[1796542858.525088] no answer yet for icmp_seq=347
+[1796542858.740905] no answer yet for icmp_seq=347
+[1796542858.834862] From 172.24.42.1 icmp_seq=343 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542858.834891] From 172.24.42.1 icmp_seq=344 Destination Host Unreachable
+[1796542858.834898] From 172.24.42.1 icmp_seq=345 Destination Host Unreachable
+[1796542858.834905] From 172.24.42.1 icmp_seq=346 Destination Host Unreachable
+[1796542858.834911] From 172.24.42.1 icmp_seq=347 Destination Host Unreachable
+[1796542858.941041] no answer yet for icmp_seq=348
+[1796542859.146848] no answer yet for icmp_seq=349
+[1796542859.354849] no answer yet for icmp_seq=350
+[1796542859.562848] no answer yet for icmp_seq=351
+[1796542859.770839] no answer yet for icmp_seq=352
+[1796542859.978849] no answer yet for icmp_seq=353
+[1796542860.197096] no answer yet for icmp_seq=353
+[1796542860.412904] no answer yet for icmp_seq=353
+[1796542860.628917] no answer yet for icmp_seq=353
+[1796542860.844975] no answer yet for icmp_seq=353
+[1796542861.060917] no answer yet for icmp_seq=353
+[1796542861.276897] no answer yet for icmp_seq=353
+[1796542861.492917] no answer yet for icmp_seq=353
+[1796542861.708918] no answer yet for icmp_seq=353
+[1796542861.924917] no answer yet for icmp_seq=353
+[1796542862.034867] From 172.24.42.1 icmp_seq=349 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542862.034896] From 172.24.42.1 icmp_seq=350 Destination Host Unreachable
+[1796542862.034903] From 172.24.42.1 icmp_seq=351 Destination Host Unreachable
+[1796542862.034909] From 172.24.42.1 icmp_seq=352 Destination Host Unreachable
+[1796542862.034915] From 172.24.42.1 icmp_seq=353 Destination Host Unreachable
+[1796542862.125029] no answer yet for icmp_seq=354
+[1796542862.330850] no answer yet for icmp_seq=355
+[1796542862.538849] no answer yet for icmp_seq=356
+[1796542862.746849] no answer yet for icmp_seq=357
+[1796542862.954840] no answer yet for icmp_seq=358
+[1796542863.162848] no answer yet for icmp_seq=359
+[1796542863.380898] no answer yet for icmp_seq=359
+[1796542863.596916] no answer yet for icmp_seq=359
+[1796542863.812916] no answer yet for icmp_seq=359
+[1796542864.028922] no answer yet for icmp_seq=359
+[1796542864.244924] no answer yet for icmp_seq=359
+[1796542864.461402] no answer yet for icmp_seq=359
+[1796542864.677221] no answer yet for icmp_seq=359
+[1796542864.892899] no answer yet for icmp_seq=359
+[1796542865.108896] no answer yet for icmp_seq=359
+[1796542865.234873] From 172.24.42.1 icmp_seq=355 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542865.234907] From 172.24.42.1 icmp_seq=356 Destination Host Unreachable
+[1796542865.234912] From 172.24.42.1 icmp_seq=357 Destination Host Unreachable
+[1796542865.234919] From 172.24.42.1 icmp_seq=358 Destination Host Unreachable
+[1796542865.234924] From 172.24.42.1 icmp_seq=359 Destination Host Unreachable
+[1796542865.309062] no answer yet for icmp_seq=360
+[1796542865.514841] no answer yet for icmp_seq=361
+[1796542865.722849] no answer yet for icmp_seq=362
+[1796542865.930850] no answer yet for icmp_seq=363
+[1796542866.139022] no answer yet for icmp_seq=364
+[1796542866.346851] no answer yet for icmp_seq=365
+[1796542866.564918] no answer yet for icmp_seq=365
+[1796542866.780917] no answer yet for icmp_seq=365
+[1796542866.997088] no answer yet for icmp_seq=365
+[1796542867.212916] no answer yet for icmp_seq=365
+[1796542867.428915] no answer yet for icmp_seq=365
+[1796542867.644915] no answer yet for icmp_seq=365
+[1796542867.860917] no answer yet for icmp_seq=365
+[1796542868.076916] no answer yet for icmp_seq=365
+[1796542868.292925] no answer yet for icmp_seq=365
+[1796542868.370867] From 172.24.42.1 icmp_seq=361 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542868.370898] From 172.24.42.1 icmp_seq=362 Destination Host Unreachable
+[1796542868.370904] From 172.24.42.1 icmp_seq=363 Destination Host Unreachable
+[1796542868.370915] From 172.24.42.1 icmp_seq=364 Destination Host Unreachable
+[1796542868.370919] From 172.24.42.1 icmp_seq=365 Destination Host Unreachable
+[1796542868.494063] no answer yet for icmp_seq=366
+[1796542868.698849] no answer yet for icmp_seq=367
+[1796542868.906852] no answer yet for icmp_seq=368
+[1796542869.114852] no answer yet for icmp_seq=369
+[1796542869.322837] no answer yet for icmp_seq=370
+[1796542869.530850] no answer yet for icmp_seq=371
+[1796542869.748915] no answer yet for icmp_seq=371
+[1796542869.964917] no answer yet for icmp_seq=371
+[1796542870.180905] no answer yet for icmp_seq=371
+[1796542870.396917] no answer yet for icmp_seq=371
+[1796542870.612896] no answer yet for icmp_seq=371
+[1796542870.828917] no answer yet for icmp_seq=371
+[1796542871.044916] no answer yet for icmp_seq=371
+[1796542871.261089] no answer yet for icmp_seq=371
+[1796542871.476915] no answer yet for icmp_seq=371
+[1796542871.570864] From 172.24.42.1 icmp_seq=367 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542871.570888] From 172.24.42.1 icmp_seq=368 Destination Host Unreachable
+[1796542871.570893] From 172.24.42.1 icmp_seq=369 Destination Host Unreachable
+[1796542871.570897] From 172.24.42.1 icmp_seq=370 Destination Host Unreachable
+[1796542871.570902] From 172.24.42.1 icmp_seq=371 Destination Host Unreachable
+[1796542871.677028] no answer yet for icmp_seq=372
+[1796542871.882849] no answer yet for icmp_seq=373
+[1796542872.090849] no answer yet for icmp_seq=374
+[1796542872.298850] no answer yet for icmp_seq=375
+[1796542872.506850] no answer yet for icmp_seq=376
+[1796542872.714849] no answer yet for icmp_seq=377
+[1796542872.933085] no answer yet for icmp_seq=377
+[1796542873.149093] no answer yet for icmp_seq=377
+[1796542873.364916] no answer yet for icmp_seq=377
+[1796542873.581219] no answer yet for icmp_seq=377
+[1796542873.796898] no answer yet for icmp_seq=377
+[1796542874.012921] no answer yet for icmp_seq=377
+[1796542874.228898] no answer yet for icmp_seq=377
+[1796542874.444898] no answer yet for icmp_seq=377
+[1796542874.660915] no answer yet for icmp_seq=377
+[1796542874.770870] From 172.24.42.1 icmp_seq=373 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542874.770896] From 172.24.42.1 icmp_seq=374 Destination Host Unreachable
+[1796542874.770900] From 172.24.42.1 icmp_seq=375 Destination Host Unreachable
+[1796542874.770905] From 172.24.42.1 icmp_seq=376 Destination Host Unreachable
+[1796542874.770909] From 172.24.42.1 icmp_seq=377 Destination Host Unreachable
+[1796542874.862018] no answer yet for icmp_seq=378
+[1796542875.066848] no answer yet for icmp_seq=379
+[1796542875.274851] no answer yet for icmp_seq=380
+[1796542875.482843] no answer yet for icmp_seq=381
+[1796542875.690851] no answer yet for icmp_seq=382
+[1796542875.898852] no answer yet for icmp_seq=383
+[1796542876.116917] no answer yet for icmp_seq=383
+[1796542876.332905] no answer yet for icmp_seq=383
+[1796542876.548915] no answer yet for icmp_seq=383
+[1796542876.764905] no answer yet for icmp_seq=383
+[1796542876.980915] no answer yet for icmp_seq=383
+[1796542877.196916] no answer yet for icmp_seq=383
+[1796542877.412915] no answer yet for icmp_seq=383
+[1796542877.628908] no answer yet for icmp_seq=383
+[1796542877.844917] no answer yet for icmp_seq=383
+[1796542877.971029] From 172.24.42.1 icmp_seq=379 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542877.971053] From 172.24.42.1 icmp_seq=380 Destination Host Unreachable
+[1796542877.971057] From 172.24.42.1 icmp_seq=381 Destination Host Unreachable
+[1796542877.971062] From 172.24.42.1 icmp_seq=382 Destination Host Unreachable
+[1796542877.971066] From 172.24.42.1 icmp_seq=383 Destination Host Unreachable
+[1796542878.045159] no answer yet for icmp_seq=384
+[1796542878.250838] no answer yet for icmp_seq=385
+[1796542878.458849] no answer yet for icmp_seq=386
+[1796542878.666842] no answer yet for icmp_seq=387
+[1796542878.874849] no answer yet for icmp_seq=388
+[1796542879.082849] no answer yet for icmp_seq=389
+[1796542879.300916] no answer yet for icmp_seq=389
+[1796542879.516992] no answer yet for icmp_seq=389
+[1796542879.732905] no answer yet for icmp_seq=389
+[1796542879.948925] no answer yet for icmp_seq=389
+[1796542880.164916] no answer yet for icmp_seq=389
+[1796542880.380924] no answer yet for icmp_seq=389
+[1796542880.596897] no answer yet for icmp_seq=389
+[1796542880.812917] no answer yet for icmp_seq=389
+[1796542881.028917] no answer yet for icmp_seq=389
+[1796542881.106867] From 172.24.42.1 icmp_seq=385 Destination Host Unreachable
+[1796542881.106880] From 172.24.42.1 icmp_seq=386 Destination Host Unreachable
+[1796542881.106886] From 172.24.42.1 icmp_seq=387 Destination Host Unreachable
+[1796542881.106890] From 172.24.42.1 icmp_seq=388 Destination Host Unreachable
+[1796542881.106894] From 172.24.42.1 icmp_seq=389 Destination Host Unreachable
+[1796542881.230039] no answer yet for icmp_seq=390
+[1796542881.434838] no answer yet for icmp_seq=391
+[1796542881.642843] no answer yet for icmp_seq=392
+[1796542881.850848] no answer yet for icmp_seq=393
+[1796542882.058848] no answer yet for icmp_seq=394
+[1796542882.276905] no answer yet for icmp_seq=394
+[1796542882.492916] no answer yet for icmp_seq=394
+[1796542882.708915] no answer yet for icmp_seq=394
+[1796542882.924893] no answer yet for icmp_seq=394
+[1796542883.140922] no answer yet for icmp_seq=394
+[1796542883.357168] no answer yet for icmp_seq=394
+[1796542883.572956] no answer yet for icmp_seq=394
+[1796542883.789184] no answer yet for icmp_seq=394
+[1796542884.004902] no answer yet for icmp_seq=394
+[1796542884.178884] From 172.24.42.1 icmp_seq=390 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542884.178922] From 172.24.42.1 icmp_seq=391 Destination Host Unreachable
+[1796542884.178927] From 172.24.42.1 icmp_seq=392 Destination Host Unreachable
+[1796542884.178933] From 172.24.42.1 icmp_seq=393 Destination Host Unreachable
+[1796542884.178938] From 172.24.42.1 icmp_seq=394 Destination Host Unreachable
+[1796542884.205010] no answer yet for icmp_seq=395
+[1796542884.411028] no answer yet for icmp_seq=396
+[1796542884.618894] no answer yet for icmp_seq=397
+[1796542884.826852] no answer yet for icmp_seq=398
+[1796542885.034856] no answer yet for icmp_seq=399
+[1796542885.242853] no answer yet for icmp_seq=400
+[1796542885.460967] no answer yet for icmp_seq=400
+[1796542885.677094] no answer yet for icmp_seq=400
+[1796542885.892921] no answer yet for icmp_seq=400
+[1796542886.108948] no answer yet for icmp_seq=400
+[1796542886.324904] no answer yet for icmp_seq=400
+[1796542886.540925] no answer yet for icmp_seq=400
+[1796542886.756922] no answer yet for icmp_seq=400
+[1796542886.972921] no answer yet for icmp_seq=400
+[1796542887.188924] no answer yet for icmp_seq=400
+[1796542887.314905] From 172.24.42.1 icmp_seq=396 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542887.314936] From 172.24.42.1 icmp_seq=397 Destination Host Unreachable
+[1796542887.314942] From 172.24.42.1 icmp_seq=398 Destination Host Unreachable
+[1796542887.314947] From 172.24.42.1 icmp_seq=399 Destination Host Unreachable
+[1796542887.314952] From 172.24.42.1 icmp_seq=400 Destination Host Unreachable
+[1796542887.389050] no answer yet for icmp_seq=401
+[1796542887.594852] no answer yet for icmp_seq=402
+[1796542887.802852] no answer yet for icmp_seq=403
+[1796542888.010855] no answer yet for icmp_seq=404
+[1796542888.218853] no answer yet for icmp_seq=405
+[1796542888.426853] no answer yet for icmp_seq=406
+[1796542888.644921] no answer yet for icmp_seq=406
+[1796542888.860924] no answer yet for icmp_seq=406
+[1796542889.076921] no answer yet for icmp_seq=406
+[1796542889.292921] no answer yet for icmp_seq=406
+[1796542889.508922] no answer yet for icmp_seq=406
+[1796542889.724982] no answer yet for icmp_seq=406
+[1796542889.941104] no answer yet for icmp_seq=406
+[1796542890.156921] no answer yet for icmp_seq=406
+[1796542890.372921] no answer yet for icmp_seq=406
+[1796542890.450877] From 172.24.42.1 icmp_seq=402 Destination Host Unreachable
+[1796542890.450894] From 172.24.42.1 icmp_seq=403 Destination Host Unreachable
+[1796542890.450902] From 172.24.42.1 icmp_seq=404 Destination Host Unreachable
+[1796542890.450920] From 172.24.42.1 icmp_seq=405 Destination Host Unreachable
+[1796542890.450926] From 172.24.42.1 icmp_seq=406 Destination Host Unreachable
+[1796542890.573070] no answer yet for icmp_seq=407
+[1796542890.778839] no answer yet for icmp_seq=408
+[1796542890.986840] no answer yet for icmp_seq=409
+[1796542891.194849] no answer yet for icmp_seq=410
+[1796542891.402839] no answer yet for icmp_seq=411
+[1796542891.620910] no answer yet for icmp_seq=411
+[1796542891.836919] no answer yet for icmp_seq=411
+[1796542892.052917] no answer yet for icmp_seq=411
+[1796542892.268917] no answer yet for icmp_seq=411
+[1796542892.484898] no answer yet for icmp_seq=411
+[1796542892.700924] no answer yet for icmp_seq=411
+[1796542892.916912] no answer yet for icmp_seq=411
+[1796542893.133293] no answer yet for icmp_seq=411
+[1796542893.348902] no answer yet for icmp_seq=411
+[1796542893.522894] From 172.24.42.1 icmp_seq=407 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542893.522926] From 172.24.42.1 icmp_seq=408 Destination Host Unreachable
+[1796542893.522931] From 172.24.42.1 icmp_seq=409 Destination Host Unreachable
+[1796542893.522936] From 172.24.42.1 icmp_seq=410 Destination Host Unreachable
+[1796542893.522941] From 172.24.42.1 icmp_seq=411 Destination Host Unreachable
+[1796542893.549013] no answer yet for icmp_seq=412
+[1796542893.754849] no answer yet for icmp_seq=413
+[1796542893.962849] no answer yet for icmp_seq=414
+[1796542894.170849] no answer yet for icmp_seq=415
+[1796542894.378852] no answer yet for icmp_seq=416
+[1796542894.586850] no answer yet for icmp_seq=417
+[1796542894.804914] no answer yet for icmp_seq=417
+[1796542895.020914] no answer yet for icmp_seq=417
+[1796542895.236914] no answer yet for icmp_seq=417
+[1796542895.452896] no answer yet for icmp_seq=417
+[1796542895.668896] no answer yet for icmp_seq=417
+[1796542895.884916] no answer yet for icmp_seq=417
+[1796542896.100932] no answer yet for icmp_seq=417
+[1796542896.316916] no answer yet for icmp_seq=417
+[1796542896.532919] no answer yet for icmp_seq=417
+[1796542896.658865] From 172.24.42.1 icmp_seq=413 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542896.658892] From 172.24.42.1 icmp_seq=414 Destination Host Unreachable
+[1796542896.658898] From 172.24.42.1 icmp_seq=415 Destination Host Unreachable
+[1796542896.658903] From 172.24.42.1 icmp_seq=416 Destination Host Unreachable
+[1796542896.658908] From 172.24.42.1 icmp_seq=417 Destination Host Unreachable
+[1796542896.733004] no answer yet for icmp_seq=418
+[1796542896.938927] no answer yet for icmp_seq=419
+[1796542897.146839] no answer yet for icmp_seq=420
+[1796542897.354839] no answer yet for icmp_seq=421
+[1796542897.562851] no answer yet for icmp_seq=422
+[1796542897.770851] no answer yet for icmp_seq=423
+[1796542897.988917] no answer yet for icmp_seq=423
+[1796542898.204915] no answer yet for icmp_seq=423
+[1796542898.420916] no answer yet for icmp_seq=423
+[1796542898.636917] no answer yet for icmp_seq=423
+[1796542898.852904] no answer yet for icmp_seq=423
+[1796542899.068914] no answer yet for icmp_seq=423
+[1796542899.284905] no answer yet for icmp_seq=423
+[1796542899.500915] no answer yet for icmp_seq=423
+[1796542899.716916] no answer yet for icmp_seq=423
+[1796542899.794869] From 172.24.42.1 icmp_seq=419 Destination Host Unreachable
+[1796542899.794886] From 172.24.42.1 icmp_seq=420 Destination Host Unreachable
+[1796542899.794898] From 172.24.42.1 icmp_seq=421 Destination Host Unreachable
+[1796542899.794909] From 172.24.42.1 icmp_seq=422 Destination Host Unreachable
+[1796542899.794916] From 172.24.42.1 icmp_seq=423 Destination Host Unreachable
+[1796542899.917048] no answer yet for icmp_seq=424
+[1796542900.122850] no answer yet for icmp_seq=425
+[1796542900.330841] no answer yet for icmp_seq=426
+[1796542900.538849] no answer yet for icmp_seq=427
+[1796542900.746857] no answer yet for icmp_seq=428
+[1796542900.964916] no answer yet for icmp_seq=428
+[1796542901.180917] no answer yet for icmp_seq=428
+[1796542901.397143] no answer yet for icmp_seq=428
+[1796542901.613020] no answer yet for icmp_seq=428
+[1796542901.828895] no answer yet for icmp_seq=428
+[1796542902.044917] no answer yet for icmp_seq=428
+[1796542902.261220] no answer yet for icmp_seq=428
+[1796542902.476924] no answer yet for icmp_seq=428
+[1796542902.692905] no answer yet for icmp_seq=428
+[1796542902.866875] From 172.24.42.1 icmp_seq=424 Destination Host Unreachable
+[1796542902.866889] From 172.24.42.1 icmp_seq=425 Destination Host Unreachable
+[1796542902.866894] From 172.24.42.1 icmp_seq=426 Destination Host Unreachable
+[1796542902.866898] From 172.24.42.1 icmp_seq=427 Destination Host Unreachable
+[1796542902.866902] From 172.24.42.1 icmp_seq=428 Destination Host Unreachable
+[1796542902.893963] no answer yet for icmp_seq=429
+[1796542903.098839] no answer yet for icmp_seq=430
+[1796542903.306849] no answer yet for icmp_seq=431
+[1796542903.514842] no answer yet for icmp_seq=432
+[1796542903.722849] no answer yet for icmp_seq=433
+[1796542903.940904] no answer yet for icmp_seq=433
+[1796542904.156923] no answer yet for icmp_seq=433
+[1796542904.372915] no answer yet for icmp_seq=433
+[1796542904.588916] no answer yet for icmp_seq=433
+[1796542904.805896] no answer yet for icmp_seq=433
+[1796542905.020913] no answer yet for icmp_seq=433
+[1796542905.236906] no answer yet for icmp_seq=433
+[1796542905.452905] no answer yet for icmp_seq=433
+[1796542905.668910] no answer yet for icmp_seq=433
+[1796542905.884918] no answer yet for icmp_seq=433
+[1796542905.938866] From 172.24.42.1 icmp_seq=429 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542905.938892] From 172.24.42.1 icmp_seq=430 Destination Host Unreachable
+[1796542905.938896] From 172.24.42.1 icmp_seq=431 Destination Host Unreachable
+[1796542905.938900] From 172.24.42.1 icmp_seq=432 Destination Host Unreachable
+[1796542905.938905] From 172.24.42.1 icmp_seq=433 Destination Host Unreachable
+[1796542906.086063] no answer yet for icmp_seq=434
+[1796542906.290848] no answer yet for icmp_seq=435
+[1796542906.498849] no answer yet for icmp_seq=436
+[1796542906.706851] no answer yet for icmp_seq=437
+[1796542906.914849] no answer yet for icmp_seq=438
+[1796542907.122849] no answer yet for icmp_seq=439
+[1796542907.340915] no answer yet for icmp_seq=439
+[1796542907.556905] no answer yet for icmp_seq=439
+[1796542907.772916] no answer yet for icmp_seq=439
+[1796542907.988915] no answer yet for icmp_seq=439
+[1796542908.204913] no answer yet for icmp_seq=439
+[1796542908.420915] no answer yet for icmp_seq=439
+[1796542908.636917] no answer yet for icmp_seq=439
+[1796542908.852973] no answer yet for icmp_seq=439
+[1796542909.068917] no answer yet for icmp_seq=439
+[1796542909.138863] From 172.24.42.1 icmp_seq=435 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542909.138887] From 172.24.42.1 icmp_seq=436 Destination Host Unreachable
+[1796542909.138892] From 172.24.42.1 icmp_seq=437 Destination Host Unreachable
+[1796542909.138896] From 172.24.42.1 icmp_seq=438 Destination Host Unreachable
+[1796542909.138901] From 172.24.42.1 icmp_seq=439 Destination Host Unreachable
+[1796542909.270054] no answer yet for icmp_seq=440
+[1796542909.474835] no answer yet for icmp_seq=441
+[1796542909.682848] no answer yet for icmp_seq=442
+[1796542909.890848] no answer yet for icmp_seq=443
+[1796542910.098848] no answer yet for icmp_seq=444
+[1796542910.306849] no answer yet for icmp_seq=445
+[1796542910.524907] no answer yet for icmp_seq=445
+[1796542910.740915] no answer yet for icmp_seq=445
+[1796542910.956916] no answer yet for icmp_seq=445
+[1796542911.172921] no answer yet for icmp_seq=445
+[1796542911.389390] no answer yet for icmp_seq=445
+[1796542911.604909] no answer yet for icmp_seq=445
+[1796542911.821162] no answer yet for icmp_seq=445
+[1796542912.036905] no answer yet for icmp_seq=445
+[1796542912.252916] no answer yet for icmp_seq=445
+[1796542912.338892] From 172.24.42.1 icmp_seq=441 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542912.338916] From 172.24.42.1 icmp_seq=442 Destination Host Unreachable
+[1796542912.338921] From 172.24.42.1 icmp_seq=443 Destination Host Unreachable
+[1796542912.338931] From 172.24.42.1 icmp_seq=444 Destination Host Unreachable
+[1796542912.338936] From 172.24.42.1 icmp_seq=445 Destination Host Unreachable
+[1796542912.453070] no answer yet for icmp_seq=446
+[1796542912.658858] no answer yet for icmp_seq=447
+[1796542912.866849] no answer yet for icmp_seq=448
+[1796542913.074851] no answer yet for icmp_seq=449
+[1796542913.282849] no answer yet for icmp_seq=450
+[1796542913.491002] no answer yet for icmp_seq=451
+[1796542913.708978] no answer yet for icmp_seq=451
+[1796542913.924912] no answer yet for icmp_seq=451
+[1796542914.141018] no answer yet for icmp_seq=451
+[1796542914.356914] no answer yet for icmp_seq=451
+[1796542914.572916] no answer yet for icmp_seq=451
+[1796542914.788917] no answer yet for icmp_seq=451
+[1796542915.004914] no answer yet for icmp_seq=451
+[1796542915.220916] no answer yet for icmp_seq=451
+[1796542915.436916] no answer yet for icmp_seq=451
+[1796542915.538864] From 172.24.42.1 icmp_seq=447 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542915.538889] From 172.24.42.1 icmp_seq=448 Destination Host Unreachable
+[1796542915.538894] From 172.24.42.1 icmp_seq=449 Destination Host Unreachable
+[1796542915.538898] From 172.24.42.1 icmp_seq=450 Destination Host Unreachable
+[1796542915.538903] From 172.24.42.1 icmp_seq=451 Destination Host Unreachable
+[1796542915.638014] no answer yet for icmp_seq=452
+[1796542915.842851] no answer yet for icmp_seq=453
+[1796542916.050924] no answer yet for icmp_seq=454
+[1796542916.258849] no answer yet for icmp_seq=455
+[1796542916.466848] no answer yet for icmp_seq=456
+[1796542916.675022] no answer yet for icmp_seq=457
+[1796542916.892902] no answer yet for icmp_seq=457
+[1796542917.109219] no answer yet for icmp_seq=457
+[1796542917.324913] no answer yet for icmp_seq=457
+[1796542917.541164] no answer yet for icmp_seq=457
+[1796542917.756898] no answer yet for icmp_seq=457
+[1796542917.972958] no answer yet for icmp_seq=457
+[1796542918.189172] no answer yet for icmp_seq=457
+[1796542918.404916] no answer yet for icmp_seq=457
+[1796542918.620918] no answer yet for icmp_seq=457
+[1796542918.738872] From 172.24.42.1 icmp_seq=453 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542918.738897] From 172.24.42.1 icmp_seq=454 Destination Host Unreachable
+[1796542918.738901] From 172.24.42.1 icmp_seq=455 Destination Host Unreachable
+[1796542918.738906] From 172.24.42.1 icmp_seq=456 Destination Host Unreachable
+[1796542918.738910] From 172.24.42.1 icmp_seq=457 Destination Host Unreachable
+[1796542918.822014] no answer yet for icmp_seq=458
+[1796542919.026849] no answer yet for icmp_seq=459
+[1796542919.234849] no answer yet for icmp_seq=460
+[1796542919.442850] no answer yet for icmp_seq=461
+[1796542919.650848] no answer yet for icmp_seq=462
+[1796542919.858848] no answer yet for icmp_seq=463
+[1796542920.076916] no answer yet for icmp_seq=463
+[1796542920.292914] no answer yet for icmp_seq=463
+[1796542920.508916] no answer yet for icmp_seq=463
+[1796542920.724908] no answer yet for icmp_seq=463
+[1796542920.940897] no answer yet for icmp_seq=463
+[1796542921.156920] no answer yet for icmp_seq=463
+[1796542921.372922] no answer yet for icmp_seq=463
+[1796542921.588904] no answer yet for icmp_seq=463
+[1796542921.804917] no answer yet for icmp_seq=463
+[1796542921.874867] From 172.24.42.1 icmp_seq=459 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542921.874893] From 172.24.42.1 icmp_seq=460 Destination Host Unreachable
+[1796542921.874898] From 172.24.42.1 icmp_seq=461 Destination Host Unreachable
+[1796542921.874902] From 172.24.42.1 icmp_seq=462 Destination Host Unreachable
+[1796542921.874907] From 172.24.42.1 icmp_seq=463 Destination Host Unreachable
+[1796542922.006058] no answer yet for icmp_seq=464
+[1796542922.210849] no answer yet for icmp_seq=465
+[1796542922.418848] no answer yet for icmp_seq=466
+[1796542922.626849] no answer yet for icmp_seq=467
+[1796542922.834999] no answer yet for icmp_seq=468
+[1796542923.042849] no answer yet for icmp_seq=469
+[1796542923.261086] no answer yet for icmp_seq=469
+[1796542923.476921] no answer yet for icmp_seq=469
+[1796542923.692917] no answer yet for icmp_seq=469
+[1796542923.908915] no answer yet for icmp_seq=469
+[1796542924.124917] no answer yet for icmp_seq=469
+[1796542924.340915] no answer yet for icmp_seq=469
+[1796542924.556914] no answer yet for icmp_seq=469
+[1796542924.772915] no answer yet for icmp_seq=469
+[1796542924.988915] no answer yet for icmp_seq=469
+[1796542925.074865] From 172.24.42.1 icmp_seq=465 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542925.074896] From 172.24.42.1 icmp_seq=466 Destination Host Unreachable
+[1796542925.074902] From 172.24.42.1 icmp_seq=467 Destination Host Unreachable
+[1796542925.074908] From 172.24.42.1 icmp_seq=468 Destination Host Unreachable
+[1796542925.074913] From 172.24.42.1 icmp_seq=469 Destination Host Unreachable
+[1796542925.189044] no answer yet for icmp_seq=470
+[1796542925.394856] no answer yet for icmp_seq=471
+[1796542925.602854] no answer yet for icmp_seq=472
+[1796542925.810840] no answer yet for icmp_seq=473
+[1796542926.019121] no answer yet for icmp_seq=474
+[1796542926.226876] no answer yet for icmp_seq=475
+[1796542926.444920] no answer yet for icmp_seq=475
+[1796542926.660922] no answer yet for icmp_seq=475
+[1796542926.876900] no answer yet for icmp_seq=475
+[1796542927.092921] no answer yet for icmp_seq=475
+[1796542927.308896] no answer yet for icmp_seq=475
+[1796542927.525177] no answer yet for icmp_seq=475
+[1796542927.740908] no answer yet for icmp_seq=475
+[1796542927.956895] no answer yet for icmp_seq=475
+[1796542928.172902] no answer yet for icmp_seq=475
+[1796542928.274898] From 172.24.42.1 icmp_seq=471 Destination Host Unreachable
+[1796542928.274922] From 172.24.42.1 icmp_seq=472 Destination Host Unreachable
+[1796542928.274929] From 172.24.42.1 icmp_seq=473 Destination Host Unreachable
+[1796542928.274934] From 172.24.42.1 icmp_seq=474 Destination Host Unreachable
+[1796542928.274940] From 172.24.42.1 icmp_seq=475 Destination Host Unreachable
+[1796542928.373053] no answer yet for icmp_seq=476
+[1796542928.578843] no answer yet for icmp_seq=477
+[1796542928.786842] no answer yet for icmp_seq=478
+[1796542928.994845] no answer yet for icmp_seq=479
+[1796542929.202843] no answer yet for icmp_seq=480
+[1796542929.420903] no answer yet for icmp_seq=480
+[1796542929.636897] no answer yet for icmp_seq=480
+[1796542929.852898] no answer yet for icmp_seq=480
+[1796542930.068894] no answer yet for icmp_seq=480
+[1796542930.284895] no answer yet for icmp_seq=480
+[1796542930.500896] no answer yet for icmp_seq=480
+[1796542930.716896] no answer yet for icmp_seq=480
+[1796542930.932897] no answer yet for icmp_seq=480
+[1796542931.148899] no answer yet for icmp_seq=480
+[1796542931.346888] From 172.24.42.1 icmp_seq=476 Destination Host Unreachable
+[1796542931.346902] From 172.24.42.1 icmp_seq=477 Destination Host Unreachable
+[1796542931.346908] From 172.24.42.1 icmp_seq=478 Destination Host Unreachable
+[1796542931.346914] From 172.24.42.1 icmp_seq=479 Destination Host Unreachable
+[1796542931.346921] From 172.24.42.1 icmp_seq=480 Destination Host Unreachable
+[1796542931.356982] no answer yet for icmp_seq=481
+[1796542931.562841] no answer yet for icmp_seq=482
+[1796542931.770841] no answer yet for icmp_seq=483
+[1796542931.978854] no answer yet for icmp_seq=484
+[1796542932.186840] no answer yet for icmp_seq=485
+[1796542932.404901] no answer yet for icmp_seq=485
+[1796542932.620905] no answer yet for icmp_seq=485
+[1796542932.836892] no answer yet for icmp_seq=485
+[1796542933.052891] no answer yet for icmp_seq=485
+[1796542933.268890] no answer yet for icmp_seq=485
+[1796542933.484919] no answer yet for icmp_seq=485
+[1796542933.702227] no answer yet for icmp_seq=485
+[1796542933.917272] no answer yet for icmp_seq=485
+[1796542934.132907] no answer yet for icmp_seq=485
+[1796542934.348895] no answer yet for icmp_seq=485
+[1796542934.419222] From 172.24.42.1 icmp_seq=481 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542934.419251] From 172.24.42.1 icmp_seq=482 Destination Host Unreachable
+[1796542934.419257] From 172.24.42.1 icmp_seq=483 Destination Host Unreachable
+[1796542934.419268] From 172.24.42.1 icmp_seq=484 Destination Host Unreachable
+[1796542934.419273] From 172.24.42.1 icmp_seq=485 Destination Host Unreachable
+[1796542934.549423] no answer yet for icmp_seq=486
+[1796542934.754851] no answer yet for icmp_seq=487
+[1796542934.962856] no answer yet for icmp_seq=488
+[1796542935.170849] no answer yet for icmp_seq=489
+[1796542935.379144] no answer yet for icmp_seq=490
+[1796542935.586835] no answer yet for icmp_seq=491
+[1796542935.804901] no answer yet for icmp_seq=491
+[1796542936.020899] no answer yet for icmp_seq=491
+[1796542936.236918] no answer yet for icmp_seq=491
+[1796542936.452917] no answer yet for icmp_seq=491
+[1796542936.668918] no answer yet for icmp_seq=491
+[1796542936.884918] no answer yet for icmp_seq=491
+[1796542937.100920] no answer yet for icmp_seq=491
+[1796542937.316917] no answer yet for icmp_seq=491
+[1796542937.532917] no answer yet for icmp_seq=491
+[1796542937.618878] From 172.24.42.1 icmp_seq=487 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542937.618904] From 172.24.42.1 icmp_seq=488 Destination Host Unreachable
+[1796542937.618909] From 172.24.42.1 icmp_seq=489 Destination Host Unreachable
+[1796542937.618917] From 172.24.42.1 icmp_seq=490 Destination Host Unreachable
+[1796542937.618922] From 172.24.42.1 icmp_seq=491 Destination Host Unreachable
+[1796542937.732054] no answer yet for icmp_seq=492
+[1796542937.938850] no answer yet for icmp_seq=493
+[1796542938.146850] no answer yet for icmp_seq=494
+[1796542938.354848] no answer yet for icmp_seq=495
+[1796542938.562850] no answer yet for icmp_seq=496
+[1796542938.770870] no answer yet for icmp_seq=497
+[1796542938.988903] no answer yet for icmp_seq=497
+[1796542939.204924] no answer yet for icmp_seq=497
+[1796542939.420904] no answer yet for icmp_seq=497
+[1796542939.636904] no answer yet for icmp_seq=497
+[1796542939.852900] no answer yet for icmp_seq=497
+[1796542940.068904] no answer yet for icmp_seq=497
+[1796542940.284903] no answer yet for icmp_seq=497
+[1796542940.500898] no answer yet for icmp_seq=497
+[1796542940.716900] no answer yet for icmp_seq=497
+[1796542940.818884] From 172.24.42.1 icmp_seq=493 Destination Host Unreachable
+[1796542940.818900] From 172.24.42.1 icmp_seq=494 Destination Host Unreachable
+[1796542940.818905] From 172.24.42.1 icmp_seq=495 Destination Host Unreachable
+[1796542940.818911] From 172.24.42.1 icmp_seq=496 Destination Host Unreachable
+[1796542940.818923] From 172.24.42.1 icmp_seq=497 Destination Host Unreachable
+[1796542940.917034] no answer yet for icmp_seq=498
+[1796542941.122852] no answer yet for icmp_seq=499
+[1796542941.330850] no answer yet for icmp_seq=500
+[1796542941.538851] no answer yet for icmp_seq=501
+[1796542941.746852] no answer yet for icmp_seq=502
+[1796542941.964901] no answer yet for icmp_seq=502
+[1796542942.180917] no answer yet for icmp_seq=502
+[1796542942.396898] no answer yet for icmp_seq=502
+[1796542942.612899] no answer yet for icmp_seq=502
+[1796542942.828922] no answer yet for icmp_seq=502
+[1796542943.044932] no answer yet for icmp_seq=502
+[1796542943.260907] no answer yet for icmp_seq=502
+[1796542943.476917] no answer yet for icmp_seq=502
+[1796542943.692895] no answer yet for icmp_seq=502
+[1796542943.890909] From 172.24.42.1 icmp_seq=498 Destination Host Unreachable
+[1796542943.890924] From 172.24.42.1 icmp_seq=499 Destination Host Unreachable
+[1796542943.890933] From 172.24.42.1 icmp_seq=500 Destination Host Unreachable
+[1796542943.890943] From 172.24.42.1 icmp_seq=501 Destination Host Unreachable
+[1796542943.890949] From 172.24.42.1 icmp_seq=502 Destination Host Unreachable
+[1796542943.901011] no answer yet for icmp_seq=503
+[1796542944.106841] no answer yet for icmp_seq=504
+[1796542944.314854] no answer yet for icmp_seq=505
+[1796542944.522856] no answer yet for icmp_seq=506
+[1796542944.730857] no answer yet for icmp_seq=507
+[1796542944.938846] no answer yet for icmp_seq=508
+[1796542945.156907] no answer yet for icmp_seq=508
+[1796542945.372908] no answer yet for icmp_seq=508
+[1796542945.588900] no answer yet for icmp_seq=508
+[1796542945.804907] no answer yet for icmp_seq=508
+[1796542946.020901] no answer yet for icmp_seq=508
+[1796542946.236900] no answer yet for icmp_seq=508
+[1796542946.452906] no answer yet for icmp_seq=508
+[1796542946.668897] no answer yet for icmp_seq=508
+[1796542946.884905] no answer yet for icmp_seq=508
+[1796542946.962909] From 172.24.42.1 icmp_seq=504 Destination Host Unreachable
+[1796542946.962938] From 172.24.42.1 icmp_seq=505 Destination Host Unreachable
+[1796542946.962945] From 172.24.42.1 icmp_seq=506 Destination Host Unreachable
+[1796542946.962951] From 172.24.42.1 icmp_seq=507 Destination Host Unreachable
+[1796542946.962957] From 172.24.42.1 icmp_seq=508 Destination Host Unreachable
+[1796542947.085092] no answer yet for icmp_seq=509
+[1796542947.290842] no answer yet for icmp_seq=510
+[1796542947.498842] no answer yet for icmp_seq=511
+[1796542947.706840] no answer yet for icmp_seq=512
+[1796542947.914843] no answer yet for icmp_seq=513
+[1796542948.132910] no answer yet for icmp_seq=513
+[1796542948.348919] no answer yet for icmp_seq=513
+[1796542948.564918] no answer yet for icmp_seq=513
+[1796542948.780917] no answer yet for icmp_seq=513
+[1796542948.996914] no answer yet for icmp_seq=513
+[1796542949.212952] no answer yet for icmp_seq=513
+[1796542949.428900] no answer yet for icmp_seq=513
+[1796542949.644901] no answer yet for icmp_seq=513
+[1796542949.860905] no answer yet for icmp_seq=513
+[1796542950.034907] From 172.24.42.1 icmp_seq=509 Destination Host Unreachable
+[1796542950.034924] From 172.24.42.1 icmp_seq=510 Destination Host Unreachable
+[1796542950.034931] From 172.24.42.1 icmp_seq=511 Destination Host Unreachable
+[1796542950.034937] From 172.24.42.1 icmp_seq=512 Destination Host Unreachable
+[1796542950.034946] From 172.24.42.1 icmp_seq=513 Destination Host Unreachable
+[1796542950.061009] no answer yet for icmp_seq=514
+[1796542950.266856] no answer yet for icmp_seq=515
+[1796542950.474844] no answer yet for icmp_seq=516
+[1796542950.682843] no answer yet for icmp_seq=517
+[1796542950.890854] no answer yet for icmp_seq=518
+[1796542951.108900] no answer yet for icmp_seq=518
+[1796542951.324932] no answer yet for icmp_seq=518
+[1796542951.540901] no answer yet for icmp_seq=518
+[1796542951.756918] no answer yet for icmp_seq=518
+[1796542951.972921] no answer yet for icmp_seq=518
+[1796542952.188903] no answer yet for icmp_seq=518
+[1796542952.404922] no answer yet for icmp_seq=518
+[1796542952.620896] no answer yet for icmp_seq=518
+[1796542952.836897] no answer yet for icmp_seq=518
+[1796542953.052919] no answer yet for icmp_seq=518
+[1796542953.106891] From 172.24.42.1 icmp_seq=514 Destination Host Unreachable
+[1796542953.106911] From 172.24.42.1 icmp_seq=515 Destination Host Unreachable
+[1796542953.106916] From 172.24.42.1 icmp_seq=516 Destination Host Unreachable
+[1796542953.106922] From 172.24.42.1 icmp_seq=517 Destination Host Unreachable
+[1796542953.106927] From 172.24.42.1 icmp_seq=518 Destination Host Unreachable
+[1796542953.253086] no answer yet for icmp_seq=519
+[1796542953.458854] no answer yet for icmp_seq=520
+[1796542953.666858] no answer yet for icmp_seq=521
+[1796542953.874855] no answer yet for icmp_seq=522
+[1796542954.082854] no answer yet for icmp_seq=523
+[1796542954.300925] no answer yet for icmp_seq=523
+[1796542954.516905] no answer yet for icmp_seq=523
+[1796542954.732927] no answer yet for icmp_seq=523
+[1796542954.948910] no answer yet for icmp_seq=523
+[1796542955.164924] no answer yet for icmp_seq=523
+[1796542955.380928] no answer yet for icmp_seq=523
+[1796542955.596899] no answer yet for icmp_seq=523
+[1796542955.812927] no answer yet for icmp_seq=523
+[1796542956.028901] no answer yet for icmp_seq=523
+[1796542956.178904] From 172.24.42.1 icmp_seq=519 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542956.178947] From 172.24.42.1 icmp_seq=520 Destination Host Unreachable
+[1796542956.178952] From 172.24.42.1 icmp_seq=521 Destination Host Unreachable
+[1796542956.178957] From 172.24.42.1 icmp_seq=522 Destination Host Unreachable
+[1796542956.178962] From 172.24.42.1 icmp_seq=523 Destination Host Unreachable
+[1796542956.229034] no answer yet for icmp_seq=524
+[1796542956.434862] no answer yet for icmp_seq=525
+[1796542956.642845] no answer yet for icmp_seq=526
+[1796542956.850844] no answer yet for icmp_seq=527
+[1796542957.058856] no answer yet for icmp_seq=528
+[1796542957.266872] no answer yet for icmp_seq=529
+[1796542957.484905] no answer yet for icmp_seq=529
+[1796542957.700904] no answer yet for icmp_seq=529
+[1796542957.916902] no answer yet for icmp_seq=529
+[1796542958.132906] no answer yet for icmp_seq=529
+[1796542958.348903] no answer yet for icmp_seq=529
+[1796542958.564930] no answer yet for icmp_seq=529
+[1796542958.780930] no answer yet for icmp_seq=529
+[1796542958.996913] no answer yet for icmp_seq=529
+[1796542959.212912] no answer yet for icmp_seq=529
+[1796542959.314894] From 172.24.42.1 icmp_seq=525 Destination Host Unreachable
+ping: sendmsg: No route to host
+[1796542959.314928] From 172.24.42.1 icmp_seq=526 Destination Host Unreachable
+[1796542959.314933] From 172.24.42.1 icmp_seq=527 Destination Host Unreachable
+[1796542959.314938] From 172.24.42.1 icmp_seq=528 Destination Host Unreachable
+[1796542959.314942] From 172.24.42.1 icmp_seq=529 Destination Host Unreachable
+[1796542959.413056] no answer yet for icmp_seq=530
+[1796542959.618845] no answer yet for icmp_seq=531
+[1796542959.826849] no answer yet for icmp_seq=532
+[1796542960.034848] no answer yet for icmp_seq=533
+[1796542960.242849] no answer yet for icmp_seq=534
+[1796542960.450848] no answer yet for icmp_seq=535
+[1796542960.668902] no answer yet for icmp_seq=535
+[1796542960.884907] no answer yet for icmp_seq=535
+[1796542961.100900] no answer yet for icmp_seq=535
+[1796542961.316917] no answer yet for icmp_seq=535
+[1796542961.532903] no answer yet for icmp_seq=535
+[1796542961.748926] no answer yet for icmp_seq=535
+[1796542961.770624] 64 bytes from 172.24.42.13: icmp_seq=536 ttl=64 time=21.7 ms
+[1796542961.770638] 64 bytes from 172.24.42.13: icmp_seq=531 ttl=64 time=2358 ms
+[1796542961.770644] 64 bytes from 172.24.42.13: icmp_seq=532 ttl=64 time=2152 ms
+[1796542961.770650] 64 bytes from 172.24.42.13: icmp_seq=533 ttl=64 time=1944 ms
+[1796542961.770655] 64 bytes from 172.24.42.13: icmp_seq=534 ttl=64 time=1736 ms
+[1796542961.770660] 64 bytes from 172.24.42.13: icmp_seq=535 ttl=64 time=1528 ms
+[1796542961.949953] 64 bytes from 172.24.42.13: icmp_seq=537 ttl=64 time=0.078 ms
+[1796542962.154943] 64 bytes from 172.24.42.13: icmp_seq=538 ttl=64 time=0.078 ms
+[1796542962.363010] 64 bytes from 172.24.42.13: icmp_seq=539 ttl=64 time=0.126 ms
+[1796542962.570921] 64 bytes from 172.24.42.13: icmp_seq=540 ttl=64 time=0.065 ms
+[1796542962.778950] 64 bytes from 172.24.42.13: icmp_seq=541 ttl=64 time=0.068 ms
+[1796542962.986936] 64 bytes from 172.24.42.13: icmp_seq=542 ttl=64 time=0.075 ms
+[1796542963.194928] 64 bytes from 172.24.42.13: icmp_seq=543 ttl=64 time=0.069 ms
+[1796542963.402972] 64 bytes from 172.24.42.13: icmp_seq=544 ttl=64 time=0.099 ms
+[1796542963.610963] 64 bytes from 172.24.42.13: icmp_seq=545 ttl=64 time=0.088 ms
+[1796542963.818945] 64 bytes from 172.24.42.13: icmp_seq=546 ttl=64 time=0.083 ms
+[1796542964.026998] 64 bytes from 172.24.42.13: icmp_seq=547 ttl=64 time=0.136 ms
+[1796542964.234955] 64 bytes from 172.24.42.13: icmp_seq=548 ttl=64 time=0.084 ms
+[1796542964.442939] 64 bytes from 172.24.42.13: icmp_seq=549 ttl=64 time=0.077 ms
+[1796542964.650935] 64 bytes from 172.24.42.13: icmp_seq=550 ttl=64 time=0.076 ms
+[1796542964.858955] 64 bytes from 172.24.42.13: icmp_seq=551 ttl=64 time=0.065 ms
+[1796542965.066945] 64 bytes from 172.24.42.13: icmp_seq=552 ttl=64 time=0.081 ms
+[1796542965.274931] 64 bytes from 172.24.42.13: icmp_seq=553 ttl=64 time=0.067 ms
+[1796542965.482926] 64 bytes from 172.24.42.13: icmp_seq=554 ttl=64 time=0.062 ms
+[1796542965.690946] 64 bytes from 172.24.42.13: icmp_seq=555 ttl=64 time=0.083 ms
+[1796542965.898938] 64 bytes from 172.24.42.13: icmp_seq=556 ttl=64 time=0.082 ms
+[1796542966.106929] 64 bytes from 172.24.42.13: icmp_seq=557 ttl=64 time=0.075 ms
+[1796542966.314947] 64 bytes from 172.24.42.13: icmp_seq=558 ttl=64 time=0.076 ms
+[1796542966.523006] 64 bytes from 172.24.42.13: icmp_seq=559 ttl=64 time=0.119 ms
+[1796542966.730977] 64 bytes from 172.24.42.13: icmp_seq=560 ttl=64 time=0.079 ms
+[1796542966.938985] 64 bytes from 172.24.42.13: icmp_seq=561 ttl=64 time=0.124 ms
+[1796542967.146946] 64 bytes from 172.24.42.13: icmp_seq=562 ttl=64 time=0.089 ms
+[1796542967.355003] 64 bytes from 172.24.42.13: icmp_seq=563 ttl=64 time=0.117 ms
+[1796542967.562973] 64 bytes from 172.24.42.13: icmp_seq=564 ttl=64 time=0.093 ms
+[1796542967.770943] 64 bytes from 172.24.42.13: icmp_seq=565 ttl=64 time=0.065 ms
+[1796542967.978978] 64 bytes from 172.24.42.13: icmp_seq=566 ttl=64 time=0.117 ms
+[1796542968.186962] 64 bytes from 172.24.42.13: icmp_seq=567 ttl=64 time=0.083 ms
+[1796542968.394961] 64 bytes from 172.24.42.13: icmp_seq=568 ttl=64 time=0.089 ms
+[1796542968.602961] 64 bytes from 172.24.42.13: icmp_seq=569 ttl=64 time=0.076 ms
+[1796542968.810952] 64 bytes from 172.24.42.13: icmp_seq=570 ttl=64 time=0.084 ms
+[1796542969.018925] 64 bytes from 172.24.42.13: icmp_seq=571 ttl=64 time=0.059 ms
+[1796542969.226917] 64 bytes from 172.24.42.13: icmp_seq=572 ttl=64 time=0.058 ms
+[1796542969.434955] 64 bytes from 172.24.42.13: icmp_seq=573 ttl=64 time=0.095 ms
+[1796542969.642977] 64 bytes from 172.24.42.13: icmp_seq=574 ttl=64 time=0.114 ms
+[1796542969.850960] 64 bytes from 172.24.42.13: icmp_seq=575 ttl=64 time=0.105 ms
+[1796542970.058998] 64 bytes from 172.24.42.13: icmp_seq=576 ttl=64 time=0.138 ms
+[1796542970.266947] 64 bytes from 172.24.42.13: icmp_seq=577 ttl=64 time=0.085 ms
+[1796542970.474984] 64 bytes from 172.24.42.13: icmp_seq=578 ttl=64 time=0.122 ms
+[1796542970.682969] 64 bytes from 172.24.42.13: icmp_seq=579 ttl=64 time=0.104 ms
+[1796542970.890988] 64 bytes from 172.24.42.13: icmp_seq=580 ttl=64 time=0.103 ms
+[1796542971.098961] 64 bytes from 172.24.42.13: icmp_seq=581 ttl=64 time=0.086 ms
+[1796542971.306961] 64 bytes from 172.24.42.13: icmp_seq=582 ttl=64 time=0.092 ms
+[1796542971.514979] 64 bytes from 172.24.42.13: icmp_seq=583 ttl=64 time=0.113 ms
+[1796542971.722974] 64 bytes from 172.24.42.13: icmp_seq=584 ttl=64 time=0.117 ms
+[1796542971.930966] 64 bytes from 172.24.42.13: icmp_seq=585 ttl=64 time=0.098 ms
+[1796542972.138934] 64 bytes from 172.24.42.13: icmp_seq=586 ttl=64 time=0.073 ms
+[1796542972.346923] 64 bytes from 172.24.42.13: icmp_seq=587 ttl=64 time=0.062 ms
+[1796542972.554963] 64 bytes from 172.24.42.13: icmp_seq=588 ttl=64 time=0.081 ms
+[1796542972.762905] 64 bytes from 172.24.42.13: icmp_seq=589 ttl=64 time=0.054 ms
+[1796542972.970933] 64 bytes from 172.24.42.13: icmp_seq=590 ttl=64 time=0.073 ms
+[1796542973.178913] 64 bytes from 172.24.42.13: icmp_seq=591 ttl=64 time=0.055 ms
+[1796542973.386939] 64 bytes from 172.24.42.13: icmp_seq=592 ttl=64 time=0.075 ms
+[1796542973.594971] 64 bytes from 172.24.42.13: icmp_seq=593 ttl=64 time=0.102 ms
+[1796542973.802958] 64 bytes from 172.24.42.13: icmp_seq=594 ttl=64 time=0.099 ms
+[1796542974.010938] 64 bytes from 172.24.42.13: icmp_seq=595 ttl=64 time=0.082 ms
+[1796542974.218988] 64 bytes from 172.24.42.13: icmp_seq=596 ttl=64 time=0.126 ms
+[1796542974.426951] 64 bytes from 172.24.42.13: icmp_seq=597 ttl=64 time=0.094 ms
+[1796542974.634947] 64 bytes from 172.24.42.13: icmp_seq=598 ttl=64 time=0.090 ms
+[1796542974.843123] 64 bytes from 172.24.42.13: icmp_seq=599 ttl=64 time=0.245 ms
+[1796542975.051077] 64 bytes from 172.24.42.13: icmp_seq=600 ttl=64 time=0.201 ms
+[1796542975.259144] 64 bytes from 172.24.42.13: icmp_seq=601 ttl=64 time=0.266 ms
+[1796542975.466978] 64 bytes from 172.24.42.13: icmp_seq=602 ttl=64 time=0.096 ms
+[1796542975.675140] 64 bytes from 172.24.42.13: icmp_seq=603 ttl=64 time=0.246 ms
+[1796542975.882952] 64 bytes from 172.24.42.13: icmp_seq=604 ttl=64 time=0.074 ms
+[1796542976.090977] 64 bytes from 172.24.42.13: icmp_seq=605 ttl=64 time=0.099 ms
+[1796542976.298932] 64 bytes from 172.24.42.13: icmp_seq=606 ttl=64 time=0.076 ms
+[1796542976.506971] 64 bytes from 172.24.42.13: icmp_seq=607 ttl=64 time=0.089 ms
+[1796542976.714935] 64 bytes from 172.24.42.13: icmp_seq=608 ttl=64 time=0.078 ms
+[1796542976.923012] 64 bytes from 172.24.42.13: icmp_seq=609 ttl=64 time=0.122 ms
+[1796542977.130958] 64 bytes from 172.24.42.13: icmp_seq=610 ttl=64 time=0.087 ms
+[1796542977.338980] 64 bytes from 172.24.42.13: icmp_seq=611 ttl=64 time=0.101 ms
+[1796542977.547057] 64 bytes from 172.24.42.13: icmp_seq=612 ttl=64 time=0.202 ms
+[1796542977.755072] 64 bytes from 172.24.42.13: icmp_seq=613 ttl=64 time=0.144 ms
+[1796542977.962990] 64 bytes from 172.24.42.13: icmp_seq=614 ttl=64 time=0.105 ms
+[1796542978.170958] 64 bytes from 172.24.42.13: icmp_seq=615 ttl=64 time=0.090 ms
+[1796542978.378960] 64 bytes from 172.24.42.13: icmp_seq=616 ttl=64 time=0.083 ms
+[1796542978.587012] 64 bytes from 172.24.42.13: icmp_seq=617 ttl=64 time=0.131 ms
+[1796542978.794971] 64 bytes from 172.24.42.13: icmp_seq=618 ttl=64 time=0.091 ms
+[1796542979.002957] 64 bytes from 172.24.42.13: icmp_seq=619 ttl=64 time=0.102 ms
+[1796542979.211186] 64 bytes from 172.24.42.13: icmp_seq=620 ttl=64 time=0.124 ms
+[1796542979.418916] 64 bytes from 172.24.42.13: icmp_seq=621 ttl=64 time=0.058 ms
+[1796542979.626943] 64 bytes from 172.24.42.13: icmp_seq=622 ttl=64 time=0.082 ms
+[1796542979.834995] 64 bytes from 172.24.42.13: icmp_seq=623 ttl=64 time=0.134 ms
+[1796542980.042985] 64 bytes from 172.24.42.13: icmp_seq=624 ttl=64 time=0.105 ms
+[1796542980.250974] 64 bytes from 172.24.42.13: icmp_seq=625 ttl=64 time=0.095 ms
+[1796542980.458959] 64 bytes from 172.24.42.13: icmp_seq=626 ttl=64 time=0.070 ms
+[1796542980.666918] 64 bytes from 172.24.42.13: icmp_seq=627 ttl=64 time=0.062 ms
+[1796542980.874980] 64 bytes from 172.24.42.13: icmp_seq=628 ttl=64 time=0.109 ms
+[1796542981.082987] 64 bytes from 172.24.42.13: icmp_seq=629 ttl=64 time=0.115 ms
+[1796542981.291176] 64 bytes from 172.24.42.13: icmp_seq=630 ttl=64 time=0.294 ms
+[1796542981.498946] 64 bytes from 172.24.42.13: icmp_seq=631 ttl=64 time=0.084 ms
+[1796542981.706909] 64 bytes from 172.24.42.13: icmp_seq=632 ttl=64 time=0.057 ms
+[1796542981.914994] 64 bytes from 172.24.42.13: icmp_seq=633 ttl=64 time=0.115 ms
+[1796542982.123113] 64 bytes from 172.24.42.13: icmp_seq=634 ttl=64 time=0.172 ms
+[1796542982.330951] 64 bytes from 172.24.42.13: icmp_seq=635 ttl=64 time=0.072 ms
+[1796542982.539088] 64 bytes from 172.24.42.13: icmp_seq=636 ttl=64 time=0.168 ms
+[1796542982.746945] 64 bytes from 172.24.42.13: icmp_seq=637 ttl=64 time=0.077 ms
+[1796542982.954948] 64 bytes from 172.24.42.13: icmp_seq=638 ttl=64 time=0.091 ms
+[1796542983.162958] 64 bytes from 172.24.42.13: icmp_seq=639 ttl=64 time=0.090 ms
+[1796542983.371072] 64 bytes from 172.24.42.13: icmp_seq=640 ttl=64 time=0.146 ms
+[1796542983.578982] 64 bytes from 172.24.42.13: icmp_seq=641 ttl=64 time=0.115 ms
+[1796542983.786980] 64 bytes from 172.24.42.13: icmp_seq=642 ttl=64 time=0.109 ms
+[1796542983.994932] 64 bytes from 172.24.42.13: icmp_seq=643 ttl=64 time=0.063 ms
+[1796542984.202942] 64 bytes from 172.24.42.13: icmp_seq=644 ttl=64 time=0.075 ms
+[1796542984.411050] 64 bytes from 172.24.42.13: icmp_seq=645 ttl=64 time=0.181 ms
+[1796542984.618958] 64 bytes from 172.24.42.13: icmp_seq=646 ttl=64 time=0.091 ms
+[1796542984.827118] 64 bytes from 172.24.42.13: icmp_seq=647 ttl=64 time=0.249 ms
+[1796542985.035029] 64 bytes from 172.24.42.13: icmp_seq=648 ttl=64 time=0.160 ms
+[1796542985.242982] 64 bytes from 172.24.42.13: icmp_seq=649 ttl=64 time=0.112 ms
+[1796542985.450946] 64 bytes from 172.24.42.13: icmp_seq=650 ttl=64 time=0.085 ms
+[1796542985.658943] 64 bytes from 172.24.42.13: icmp_seq=651 ttl=64 time=0.081 ms
+[1796542985.866980] 64 bytes from 172.24.42.13: icmp_seq=652 ttl=64 time=0.096 ms
+[1796542986.075070] 64 bytes from 172.24.42.13: icmp_seq=653 ttl=64 time=0.141 ms
+[1796542986.283066] 64 bytes from 172.24.42.13: icmp_seq=654 ttl=64 time=0.139 ms
+[1796542986.490982] 64 bytes from 172.24.42.13: icmp_seq=655 ttl=64 time=0.101 ms
+[1796542986.698980] 64 bytes from 172.24.42.13: icmp_seq=656 ttl=64 time=0.101 ms
+[1796542986.907008] 64 bytes from 172.24.42.13: icmp_seq=657 ttl=64 time=0.130 ms
+[1796542987.114995] 64 bytes from 172.24.42.13: icmp_seq=658 ttl=64 time=0.117 ms
+[1796542987.322992] 64 bytes from 172.24.42.13: icmp_seq=659 ttl=64 time=0.129 ms
+[1796542987.530989] 64 bytes from 172.24.42.13: icmp_seq=660 ttl=64 time=0.113 ms
+[1796542987.738968] 64 bytes from 172.24.42.13: icmp_seq=661 ttl=64 time=0.084 ms
+[1796542987.946984] 64 bytes from 172.24.42.13: icmp_seq=662 ttl=64 time=0.101 ms
+[1796542988.154960] 64 bytes from 172.24.42.13: icmp_seq=663 ttl=64 time=0.091 ms
+[1796542988.362991] 64 bytes from 172.24.42.13: icmp_seq=664 ttl=64 time=0.094 ms
+[1796542988.570973] 64 bytes from 172.24.42.13: icmp_seq=665 ttl=64 time=0.113 ms
+[1796542988.778983] 64 bytes from 172.24.42.13: icmp_seq=666 ttl=64 time=0.121 ms
+[1796542988.986918] 64 bytes from 172.24.42.13: icmp_seq=667 ttl=64 time=0.059 ms
+[1796542989.194907] 64 bytes from 172.24.42.13: icmp_seq=668 ttl=64 time=0.051 ms
+[1796542989.402992] 64 bytes from 172.24.42.13: icmp_seq=669 ttl=64 time=0.110 ms
+[1796542989.610994] 64 bytes from 172.24.42.13: icmp_seq=670 ttl=64 time=0.110 ms
+[1796542989.818972] 64 bytes from 172.24.42.13: icmp_seq=671 ttl=64 time=0.090 ms
+[1796542990.026971] 64 bytes from 172.24.42.13: icmp_seq=672 ttl=64 time=0.091 ms
+[1796542990.234960] 64 bytes from 172.24.42.13: icmp_seq=673 ttl=64 time=0.081 ms
+[1796542990.442949] 64 bytes from 172.24.42.13: icmp_seq=674 ttl=64 time=0.070 ms
+[1796542990.650976] 64 bytes from 172.24.42.13: icmp_seq=675 ttl=64 time=0.097 ms
+[1796542990.859133] 64 bytes from 172.24.42.13: icmp_seq=676 ttl=64 time=0.255 ms
+[1796542991.067080] 64 bytes from 172.24.42.13: icmp_seq=677 ttl=64 time=0.155 ms
+[1796542991.274991] 64 bytes from 172.24.42.13: icmp_seq=678 ttl=64 time=0.108 ms
+[1796542991.483101] 64 bytes from 172.24.42.13: icmp_seq=679 ttl=64 time=0.222 ms
+[1796542991.691174] 64 bytes from 172.24.42.13: icmp_seq=680 ttl=64 time=0.119 ms
+[1796542991.898943] 64 bytes from 172.24.42.13: icmp_seq=681 ttl=64 time=0.061 ms
+[1796542992.106965] 64 bytes from 172.24.42.13: icmp_seq=682 ttl=64 time=0.098 ms
+[1796542992.315024] 64 bytes from 172.24.42.13: icmp_seq=683 ttl=64 time=0.137 ms
+[1796542992.523066] 64 bytes from 172.24.42.13: icmp_seq=684 ttl=64 time=0.191 ms
+[1796542992.730945] 64 bytes from 172.24.42.13: icmp_seq=685 ttl=64 time=0.083 ms
+[1796542992.939121] 64 bytes from 172.24.42.13: icmp_seq=686 ttl=64 time=0.076 ms
+[1796542993.146962] 64 bytes from 172.24.42.13: icmp_seq=687 ttl=64 time=0.090 ms
+[1796542993.355052] 64 bytes from 172.24.42.13: icmp_seq=688 ttl=64 time=0.134 ms
+[1796542993.562957] 64 bytes from 172.24.42.13: icmp_seq=689 ttl=64 time=0.096 ms
+[1796542993.770948] 64 bytes from 172.24.42.13: icmp_seq=690 ttl=64 time=0.089 ms
+[1796542993.978961] 64 bytes from 172.24.42.13: icmp_seq=691 ttl=64 time=0.102 ms
+[1796542994.186968] 64 bytes from 172.24.42.13: icmp_seq=692 ttl=64 time=0.098 ms
+[1796542994.395088] 64 bytes from 172.24.42.13: icmp_seq=693 ttl=64 time=0.223 ms
+[1796542994.603074] 64 bytes from 172.24.42.13: icmp_seq=694 ttl=64 time=0.150 ms
+[1796542994.810961] 64 bytes from 172.24.42.13: icmp_seq=695 ttl=64 time=0.088 ms
+[1796542995.018924] 64 bytes from 172.24.42.13: icmp_seq=696 ttl=64 time=0.077 ms
+[1796542995.226953] 64 bytes from 172.24.42.13: icmp_seq=697 ttl=64 time=0.089 ms
+[1796542995.434950] 64 bytes from 172.24.42.13: icmp_seq=698 ttl=64 time=0.084 ms
+[1796542995.642960] 64 bytes from 172.24.42.13: icmp_seq=699 ttl=64 time=0.091 ms
+[1796542995.850976] 64 bytes from 172.24.42.13: icmp_seq=700 ttl=64 time=0.114 ms
+[1796542996.058956] 64 bytes from 172.24.42.13: icmp_seq=701 ttl=64 time=0.097 ms
+[1796542996.266966] 64 bytes from 172.24.42.13: icmp_seq=702 ttl=64 time=0.103 ms
+[1796542996.474965] 64 bytes from 172.24.42.13: icmp_seq=703 ttl=64 time=0.104 ms
+[1796542996.682957] 64 bytes from 172.24.42.13: icmp_seq=704 ttl=64 time=0.084 ms
+[1796542996.890982] 64 bytes from 172.24.42.13: icmp_seq=705 ttl=64 time=0.120 ms
+[1796542997.098942] 64 bytes from 172.24.42.13: icmp_seq=706 ttl=64 time=0.081 ms
+[1796542997.306945] 64 bytes from 172.24.42.13: icmp_seq=707 ttl=64 time=0.086 ms
+[1796542997.514926] 64 bytes from 172.24.42.13: icmp_seq=708 ttl=64 time=0.069 ms
+[1796542997.722960] 64 bytes from 172.24.42.13: icmp_seq=709 ttl=64 time=0.099 ms
+[1796542997.930977] 64 bytes from 172.24.42.13: icmp_seq=710 ttl=64 time=0.104 ms
+[1796542998.139149] 64 bytes from 172.24.42.13: icmp_seq=711 ttl=64 time=0.115 ms
+[1796542998.346925] 64 bytes from 172.24.42.13: icmp_seq=712 ttl=64 time=0.060 ms
+[1796542998.554926] 64 bytes from 172.24.42.13: icmp_seq=713 ttl=64 time=0.066 ms
+[1796542998.762920] 64 bytes from 172.24.42.13: icmp_seq=714 ttl=64 time=0.060 ms
+[1796542998.970922] 64 bytes from 172.24.42.13: icmp_seq=715 ttl=64 time=0.063 ms
+[1796542999.178927] 64 bytes from 172.24.42.13: icmp_seq=716 ttl=64 time=0.068 ms
+[1796542999.386916] 64 bytes from 172.24.42.13: icmp_seq=717 ttl=64 time=0.056 ms
+[1796542999.594982] 64 bytes from 172.24.42.13: icmp_seq=718 ttl=64 time=0.065 ms
+[1796542999.802931] 64 bytes from 172.24.42.13: icmp_seq=719 ttl=64 time=0.070 ms
+[1796543000.010904] 64 bytes from 172.24.42.13: icmp_seq=720 ttl=64 time=0.053 ms
+[1796543000.218907] 64 bytes from 172.24.42.13: icmp_seq=721 ttl=64 time=0.056 ms
+[1796543000.426916] 64 bytes from 172.24.42.13: icmp_seq=722 ttl=64 time=0.064 ms
+[1796543000.635178] 64 bytes from 172.24.42.13: icmp_seq=723 ttl=64 time=0.326 ms
+[1796543000.842928] 64 bytes from 172.24.42.13: icmp_seq=724 ttl=64 time=0.068 ms
+[1796543001.050932] 64 bytes from 172.24.42.13: icmp_seq=725 ttl=64 time=0.074 ms
+[1796543001.258953] 64 bytes from 172.24.42.13: icmp_seq=726 ttl=64 time=0.070 ms
+[1796543001.467048] 64 bytes from 172.24.42.13: icmp_seq=727 ttl=64 time=0.108 ms
+[1796543001.674936] 64 bytes from 172.24.42.13: icmp_seq=728 ttl=64 time=0.075 ms
+[1796543001.882935] 64 bytes from 172.24.42.13: icmp_seq=729 ttl=64 time=0.073 ms
+[1796543002.090946] 64 bytes from 172.24.42.13: icmp_seq=730 ttl=64 time=0.086 ms
+[1796543002.299006] 64 bytes from 172.24.42.13: icmp_seq=731 ttl=64 time=0.134 ms
+[1796543002.506928] 64 bytes from 172.24.42.13: icmp_seq=732 ttl=64 time=0.069 ms
+[1796543002.714937] 64 bytes from 172.24.42.13: icmp_seq=733 ttl=64 time=0.072 ms
+[1796543002.922926] 64 bytes from 172.24.42.13: icmp_seq=734 ttl=64 time=0.066 ms
+[1796543003.131109] 64 bytes from 172.24.42.13: icmp_seq=735 ttl=64 time=0.144 ms
+[1796543003.338996] 64 bytes from 172.24.42.13: icmp_seq=736 ttl=64 time=0.111 ms
+[1796543003.546988] 64 bytes from 172.24.42.13: icmp_seq=737 ttl=64 time=0.099 ms
+[1796543003.754976] 64 bytes from 172.24.42.13: icmp_seq=738 ttl=64 time=0.094 ms
+[1796543003.962998] 64 bytes from 172.24.42.13: icmp_seq=739 ttl=64 time=0.130 ms
+[1796543004.170983] 64 bytes from 172.24.42.13: icmp_seq=740 ttl=64 time=0.101 ms
+[1796543004.378974] 64 bytes from 172.24.42.13: icmp_seq=741 ttl=64 time=0.093 ms
+[1796543004.586987] 64 bytes from 172.24.42.13: icmp_seq=742 ttl=64 time=0.102 ms
+[1796543004.794981] 64 bytes from 172.24.42.13: icmp_seq=743 ttl=64 time=0.101 ms
+[1796543005.002916] 64 bytes from 172.24.42.13: icmp_seq=744 ttl=64 time=0.057 ms
+[1796543005.210902] 64 bytes from 172.24.42.13: icmp_seq=745 ttl=64 time=0.049 ms
+[1796543005.418927] 64 bytes from 172.24.42.13: icmp_seq=746 ttl=64 time=0.055 ms
+[1796543005.626955] 64 bytes from 172.24.42.13: icmp_seq=747 ttl=64 time=0.082 ms
+[1796543005.834991] 64 bytes from 172.24.42.13: icmp_seq=748 ttl=64 time=0.107 ms
+[1796543006.042984] 64 bytes from 172.24.42.13: icmp_seq=749 ttl=64 time=0.120 ms
+[1796543006.250973] 64 bytes from 172.24.42.13: icmp_seq=750 ttl=64 time=0.093 ms
+[1796543006.458975] 64 bytes from 172.24.42.13: icmp_seq=751 ttl=64 time=0.096 ms
+[1796543006.666973] 64 bytes from 172.24.42.13: icmp_seq=752 ttl=64 time=0.101 ms
+[1796543006.874981] 64 bytes from 172.24.42.13: icmp_seq=753 ttl=64 time=0.091 ms
+[1796543007.082909] 64 bytes from 172.24.42.13: icmp_seq=754 ttl=64 time=0.059 ms
+[1796543007.290956] 64 bytes from 172.24.42.13: icmp_seq=755 ttl=64 time=0.097 ms
+[1796543007.499126] 64 bytes from 172.24.42.13: icmp_seq=756 ttl=64 time=0.181 ms
+[1796543007.706971] 64 bytes from 172.24.42.13: icmp_seq=757 ttl=64 time=0.104 ms
+[1796543007.915131] 64 bytes from 172.24.42.13: icmp_seq=758 ttl=64 time=0.234 ms
+[1796543008.122974] 64 bytes from 172.24.42.13: icmp_seq=759 ttl=64 time=0.102 ms
+[1796543008.331091] 64 bytes from 172.24.42.13: icmp_seq=760 ttl=64 time=0.132 ms
+[1796543008.538969] 64 bytes from 172.24.42.13: icmp_seq=761 ttl=64 time=0.099 ms
+[1796543008.746978] 64 bytes from 172.24.42.13: icmp_seq=762 ttl=64 time=0.100 ms
+[1796543008.955124] 64 bytes from 172.24.42.13: icmp_seq=763 ttl=64 time=0.186 ms
+[1796543009.163140] 64 bytes from 172.24.42.13: icmp_seq=764 ttl=64 time=0.188 ms
+[1796543009.370957] 64 bytes from 172.24.42.13: icmp_seq=765 ttl=64 time=0.090 ms
+[1796543009.579026] 64 bytes from 172.24.42.13: icmp_seq=766 ttl=64 time=0.146 ms
+[1796543009.787153] 64 bytes from 172.24.42.13: icmp_seq=767 ttl=64 time=0.153 ms
+[1796543009.994928] 64 bytes from 172.24.42.13: icmp_seq=768 ttl=64 time=0.075 ms
+[1796543010.202978] 64 bytes from 172.24.42.13: icmp_seq=769 ttl=64 time=0.099 ms
+[1796543010.410975] 64 bytes from 172.24.42.13: icmp_seq=770 ttl=64 time=0.105 ms
+[1796543010.618962] 64 bytes from 172.24.42.13: icmp_seq=771 ttl=64 time=0.095 ms
+[1796543010.827111] 64 bytes from 172.24.42.13: icmp_seq=772 ttl=64 time=0.242 ms
+[1796543011.034919] 64 bytes from 172.24.42.13: icmp_seq=773 ttl=64 time=0.060 ms
+[1796543011.242960] 64 bytes from 172.24.42.13: icmp_seq=774 ttl=64 time=0.088 ms
+[1796543011.451134] 64 bytes from 172.24.42.13: icmp_seq=775 ttl=64 time=0.255 ms
+[1796543011.658995] 64 bytes from 172.24.42.13: icmp_seq=776 ttl=64 time=0.117 ms
+[1796543011.866955] 64 bytes from 172.24.42.13: icmp_seq=777 ttl=64 time=0.085 ms
+[1796543012.074961] 64 bytes from 172.24.42.13: icmp_seq=778 ttl=64 time=0.099 ms
+[1796543012.283248] 64 bytes from 172.24.42.13: icmp_seq=779 ttl=64 time=0.120 ms
+[1796543012.491129] 64 bytes from 172.24.42.13: icmp_seq=780 ttl=64 time=0.258 ms
+[1796543012.698943] 64 bytes from 172.24.42.13: icmp_seq=781 ttl=64 time=0.076 ms
+[1796543012.906963] 64 bytes from 172.24.42.13: icmp_seq=782 ttl=64 time=0.105 ms
+[1796543013.114998] 64 bytes from 172.24.42.13: icmp_seq=783 ttl=64 time=0.127 ms
+[1796543013.323007] 64 bytes from 172.24.42.13: icmp_seq=784 ttl=64 time=0.127 ms
+[1796543013.530969] 64 bytes from 172.24.42.13: icmp_seq=785 ttl=64 time=0.089 ms
+[1796543013.738945] 64 bytes from 172.24.42.13: icmp_seq=786 ttl=64 time=0.086 ms
+[1796543013.946934] 64 bytes from 172.24.42.13: icmp_seq=787 ttl=64 time=0.068 ms
+[1796543014.154973] 64 bytes from 172.24.42.13: icmp_seq=788 ttl=64 time=0.096 ms
+[1796543014.362958] 64 bytes from 172.24.42.13: icmp_seq=789 ttl=64 time=0.100 ms
+[1796543014.570978] 64 bytes from 172.24.42.13: icmp_seq=790 ttl=64 time=0.111 ms
+[1796543014.778935] 64 bytes from 172.24.42.13: icmp_seq=791 ttl=64 time=0.071 ms
+[1796543014.987062] 64 bytes from 172.24.42.13: icmp_seq=792 ttl=64 time=0.187 ms
+[1796543015.195005] 64 bytes from 172.24.42.13: icmp_seq=793 ttl=64 time=0.141 ms
+[1796543015.402962] 64 bytes from 172.24.42.13: icmp_seq=794 ttl=64 time=0.094 ms
+[1796543015.610990] 64 bytes from 172.24.42.13: icmp_seq=795 ttl=64 time=0.113 ms
+[1796543015.818957] 64 bytes from 172.24.42.13: icmp_seq=796 ttl=64 time=0.094 ms
+[1796543016.026940] 64 bytes from 172.24.42.13: icmp_seq=797 ttl=64 time=0.082 ms
+[1796543016.234929] 64 bytes from 172.24.42.13: icmp_seq=798 ttl=64 time=0.063 ms
+[1796543016.443158] 64 bytes from 172.24.42.13: icmp_seq=799 ttl=64 time=0.184 ms
+[1796543016.651321] 64 bytes from 172.24.42.13: icmp_seq=800 ttl=64 time=0.115 ms
+[1796543016.859052] 64 bytes from 172.24.42.13: icmp_seq=801 ttl=64 time=0.192 ms
+[1796543017.066965] 64 bytes from 172.24.42.13: icmp_seq=802 ttl=64 time=0.086 ms
+[1796543017.274971] 64 bytes from 172.24.42.13: icmp_seq=803 ttl=64 time=0.100 ms
+[1796543017.483019] 64 bytes from 172.24.42.13: icmp_seq=804 ttl=64 time=0.149 ms
+[1796543017.690935] 64 bytes from 172.24.42.13: icmp_seq=805 ttl=64 time=0.080 ms
+[1796543017.898960] 64 bytes from 172.24.42.13: icmp_seq=806 ttl=64 time=0.082 ms
+[1796543018.107072] 64 bytes from 172.24.42.13: icmp_seq=807 ttl=64 time=0.197 ms
+[1796543018.315195] 64 bytes from 172.24.42.13: icmp_seq=808 ttl=64 time=0.143 ms
+[1796543018.523018] 64 bytes from 172.24.42.13: icmp_seq=809 ttl=64 time=0.095 ms
+[1796543018.731018] 64 bytes from 172.24.42.13: icmp_seq=810 ttl=64 time=0.140 ms
+[1796543018.938915] 64 bytes from 172.24.42.13: icmp_seq=811 ttl=64 time=0.060 ms
+[1796543019.147086] 64 bytes from 172.24.42.13: icmp_seq=812 ttl=64 time=0.150 ms
+[1796543019.355239] 64 bytes from 172.24.42.13: icmp_seq=813 ttl=64 time=0.253 ms
+[1796543019.563022] 64 bytes from 172.24.42.13: icmp_seq=814 ttl=64 time=0.151 ms
+[1796543019.771016] 64 bytes from 172.24.42.13: icmp_seq=815 ttl=64 time=0.147 ms
+[1796543019.978966] 64 bytes from 172.24.42.13: icmp_seq=816 ttl=64 time=0.093 ms
+[1796543020.186996] 64 bytes from 172.24.42.13: icmp_seq=817 ttl=64 time=0.126 ms
+[1796543020.395028] 64 bytes from 172.24.42.13: icmp_seq=818 ttl=64 time=0.145 ms
+[1796543020.602994] 64 bytes from 172.24.42.13: icmp_seq=819 ttl=64 time=0.113 ms
+[1796543020.810995] 64 bytes from 172.24.42.13: icmp_seq=820 ttl=64 time=0.112 ms
+[1796543021.018958] 64 bytes from 172.24.42.13: icmp_seq=821 ttl=64 time=0.091 ms
+[1796543021.226959] 64 bytes from 172.24.42.13: icmp_seq=822 ttl=64 time=0.082 ms
+[1796543021.434981] 64 bytes from 172.24.42.13: icmp_seq=823 ttl=64 time=0.119 ms
+[1796543021.642969] 64 bytes from 172.24.42.13: icmp_seq=824 ttl=64 time=0.090 ms
+[1796543021.851238] 64 bytes from 172.24.42.13: icmp_seq=825 ttl=64 time=0.103 ms
+[1796543022.058929] 64 bytes from 172.24.42.13: icmp_seq=826 ttl=64 time=0.074 ms
+[1796543022.266946] 64 bytes from 172.24.42.13: icmp_seq=827 ttl=64 time=0.077 ms
+[1796543022.474980] 64 bytes from 172.24.42.13: icmp_seq=828 ttl=64 time=0.102 ms
+[1796543022.683004] 64 bytes from 172.24.42.13: icmp_seq=829 ttl=64 time=0.125 ms
+[1796543022.890977] 64 bytes from 172.24.42.13: icmp_seq=830 ttl=64 time=0.099 ms
+[1796543023.098933] 64 bytes from 172.24.42.13: icmp_seq=831 ttl=64 time=0.074 ms
+[1796543023.307075] 64 bytes from 172.24.42.13: icmp_seq=832 ttl=64 time=0.146 ms
+[1796543023.515218] 64 bytes from 172.24.42.13: icmp_seq=833 ttl=64 time=0.081 ms
+[1796543023.722949] 64 bytes from 172.24.42.13: icmp_seq=834 ttl=64 time=0.074 ms
+[1796543023.930940] 64 bytes from 172.24.42.13: icmp_seq=835 ttl=64 time=0.082 ms
+[1796543024.139230] 64 bytes from 172.24.42.13: icmp_seq=836 ttl=64 time=0.089 ms
+[1796543024.346968] 64 bytes from 172.24.42.13: icmp_seq=837 ttl=64 time=0.089 ms
+[1796543024.555113] 64 bytes from 172.24.42.13: icmp_seq=838 ttl=64 time=0.156 ms
+[1796543024.763061] 64 bytes from 172.24.42.13: icmp_seq=839 ttl=64 time=0.137 ms
+[1796543024.970944] 64 bytes from 172.24.42.13: icmp_seq=840 ttl=64 time=0.088 ms
+[1796543025.178964] 64 bytes from 172.24.42.13: icmp_seq=841 ttl=64 time=0.083 ms
+[1796543025.386972] 64 bytes from 172.24.42.13: icmp_seq=842 ttl=64 time=0.093 ms
+[1796543025.595071] 64 bytes from 172.24.42.13: icmp_seq=843 ttl=64 time=0.145 ms
+[1796543025.803068] 64 bytes from 172.24.42.13: icmp_seq=844 ttl=64 time=0.144 ms
+[1796543026.010924] 64 bytes from 172.24.42.13: icmp_seq=845 ttl=64 time=0.066 ms
+[1796543026.218947] 64 bytes from 172.24.42.13: icmp_seq=846 ttl=64 time=0.086 ms
+[1796543026.427162] 64 bytes from 172.24.42.13: icmp_seq=847 ttl=64 time=0.140 ms
+[1796543026.635115] 64 bytes from 172.24.42.13: icmp_seq=848 ttl=64 time=0.138 ms
+[1796543026.843178] 64 bytes from 172.24.42.13: icmp_seq=849 ttl=64 time=0.258 ms
+[1796543027.050912] 64 bytes from 172.24.42.13: icmp_seq=850 ttl=64 time=0.059 ms
+[1796543027.258918] 64 bytes from 172.24.42.13: icmp_seq=851 ttl=64 time=0.062 ms
+[1796543027.467070] 64 bytes from 172.24.42.13: icmp_seq=852 ttl=64 time=0.140 ms
+[1796543027.674928] 64 bytes from 172.24.42.13: icmp_seq=853 ttl=64 time=0.075 ms
+[1796543027.882955] 64 bytes from 172.24.42.13: icmp_seq=854 ttl=64 time=0.094 ms
+[1796543028.090969] 64 bytes from 172.24.42.13: icmp_seq=855 ttl=64 time=0.104 ms
+[1796543028.298980] 64 bytes from 172.24.42.13: icmp_seq=856 ttl=64 time=0.105 ms
+[1796543028.506953] 64 bytes from 172.24.42.13: icmp_seq=857 ttl=64 time=0.085 ms
+[1796543028.714946] 64 bytes from 172.24.42.13: icmp_seq=858 ttl=64 time=0.077 ms
+[1796543028.922952] 64 bytes from 172.24.42.13: icmp_seq=859 ttl=64 time=0.083 ms
+[1796543029.130936] 64 bytes from 172.24.42.13: icmp_seq=860 ttl=64 time=0.079 ms
+[1796543029.338986] 64 bytes from 172.24.42.13: icmp_seq=861 ttl=64 time=0.103 ms
+[1796543029.546947] 64 bytes from 172.24.42.13: icmp_seq=862 ttl=64 time=0.082 ms
+[1796543029.754951] 64 bytes from 172.24.42.13: icmp_seq=863 ttl=64 time=0.082 ms
+[1796543029.962964] 64 bytes from 172.24.42.13: icmp_seq=864 ttl=64 time=0.097 ms
+[1796543030.170950] 64 bytes from 172.24.42.13: icmp_seq=865 ttl=64 time=0.081 ms
+[1796543030.378974] 64 bytes from 172.24.42.13: icmp_seq=866 ttl=64 time=0.075 ms
+[1796543030.586994] 64 bytes from 172.24.42.13: icmp_seq=867 ttl=64 time=0.115 ms
+[1796543030.795006] 64 bytes from 172.24.42.13: icmp_seq=868 ttl=64 time=0.128 ms
+[1796543031.002990] 64 bytes from 172.24.42.13: icmp_seq=869 ttl=64 time=0.112 ms
+[1796543031.210970] 64 bytes from 172.24.42.13: icmp_seq=870 ttl=64 time=0.085 ms
+[1796543031.418949] 64 bytes from 172.24.42.13: icmp_seq=871 ttl=64 time=0.064 ms
+[1796543031.626927] 64 bytes from 172.24.42.13: icmp_seq=872 ttl=64 time=0.064 ms
+[1796543031.835004] 64 bytes from 172.24.42.13: icmp_seq=873 ttl=64 time=0.138 ms
+[1796543032.042937] 64 bytes from 172.24.42.13: icmp_seq=874 ttl=64 time=0.086 ms
+[1796543032.250906] 64 bytes from 172.24.42.13: icmp_seq=875 ttl=64 time=0.052 ms
+[1796543032.459176] 64 bytes from 172.24.42.13: icmp_seq=876 ttl=64 time=0.223 ms
+[1796543032.666920] 64 bytes from 172.24.42.13: icmp_seq=877 ttl=64 time=0.063 ms
+[1796543032.875018] 64 bytes from 172.24.42.13: icmp_seq=878 ttl=64 time=0.166 ms
+[1796543033.082939] 64 bytes from 172.24.42.13: icmp_seq=879 ttl=64 time=0.066 ms
+[1796543033.290941] 64 bytes from 172.24.42.13: icmp_seq=880 ttl=64 time=0.068 ms
+[1796543033.499081] 64 bytes from 172.24.42.13: icmp_seq=881 ttl=64 time=0.153 ms
+[1796543033.707092] 64 bytes from 172.24.42.13: icmp_seq=882 ttl=64 time=0.135 ms
+[1796543033.914982] 64 bytes from 172.24.42.13: icmp_seq=883 ttl=64 time=0.104 ms
+[1796543034.122989] 64 bytes from 172.24.42.13: icmp_seq=884 ttl=64 time=0.099 ms
+[1796543034.331162] 64 bytes from 172.24.42.13: icmp_seq=885 ttl=64 time=0.224 ms
+[1796543034.539130] 64 bytes from 172.24.42.13: icmp_seq=886 ttl=64 time=0.193 ms
+[1796543034.746961] 64 bytes from 172.24.42.13: icmp_seq=887 ttl=64 time=0.082 ms
+[1796543034.954962] 64 bytes from 172.24.42.13: icmp_seq=888 ttl=64 time=0.083 ms
+[1796543035.162936] 64 bytes from 172.24.42.13: icmp_seq=889 ttl=64 time=0.078 ms
+[1796543035.370970] 64 bytes from 172.24.42.13: icmp_seq=890 ttl=64 time=0.091 ms
+[1796543035.578996] 64 bytes from 172.24.42.13: icmp_seq=891 ttl=64 time=0.110 ms
+[1796543035.786965] 64 bytes from 172.24.42.13: icmp_seq=892 ttl=64 time=0.088 ms
+[1796543035.994974] 64 bytes from 172.24.42.13: icmp_seq=893 ttl=64 time=0.096 ms
+[1796543036.203206] 64 bytes from 172.24.42.13: icmp_seq=894 ttl=64 time=0.087 ms
+[1796543036.410973] 64 bytes from 172.24.42.13: icmp_seq=895 ttl=64 time=0.096 ms
+[1796543036.619000] 64 bytes from 172.24.42.13: icmp_seq=896 ttl=64 time=0.121 ms
+[1796543036.826993] 64 bytes from 172.24.42.13: icmp_seq=897 ttl=64 time=0.115 ms
+[1796543037.035003] 64 bytes from 172.24.42.13: icmp_seq=898 ttl=64 time=0.125 ms
+[1796543037.243105] 64 bytes from 172.24.42.13: icmp_seq=899 ttl=64 time=0.145 ms
+[1796543037.450934] 64 bytes from 172.24.42.13: icmp_seq=900 ttl=64 time=0.076 ms
+[1796543037.659016] 64 bytes from 172.24.42.13: icmp_seq=901 ttl=64 time=0.132 ms
+[1796543037.866998] 64 bytes from 172.24.42.13: icmp_seq=902 ttl=64 time=0.116 ms
+[1796543038.074964] 64 bytes from 172.24.42.13: icmp_seq=903 ttl=64 time=0.096 ms
+[1796543038.282960] 64 bytes from 172.24.42.13: icmp_seq=904 ttl=64 time=0.078 ms
+[1796543038.490946] 64 bytes from 172.24.42.13: icmp_seq=905 ttl=64 time=0.087 ms
+[1796543038.698978] 64 bytes from 172.24.42.13: icmp_seq=906 ttl=64 time=0.096 ms
+[1796543038.906978] 64 bytes from 172.24.42.13: icmp_seq=907 ttl=64 time=0.100 ms
+[1796543039.115238] 64 bytes from 172.24.42.13: icmp_seq=908 ttl=64 time=0.107 ms
+[1796543039.322993] 64 bytes from 172.24.42.13: icmp_seq=909 ttl=64 time=0.111 ms
+[1796543039.530916] 64 bytes from 172.24.42.13: icmp_seq=910 ttl=64 time=0.063 ms
+[1796543039.738990] 64 bytes from 172.24.42.13: icmp_seq=911 ttl=64 time=0.109 ms
+[1796543039.947220] 64 bytes from 172.24.42.13: icmp_seq=912 ttl=64 time=0.096 ms
+[1796543040.154979] 64 bytes from 172.24.42.13: icmp_seq=913 ttl=64 time=0.101 ms
+[1796543040.362989] 64 bytes from 172.24.42.13: icmp_seq=914 ttl=64 time=0.109 ms
+[1796543040.570976] 64 bytes from 172.24.42.13: icmp_seq=915 ttl=64 time=0.095 ms
+[1796543040.778953] 64 bytes from 172.24.42.13: icmp_seq=916 ttl=64 time=0.097 ms
+[1796543040.986928] 64 bytes from 172.24.42.13: icmp_seq=917 ttl=64 time=0.065 ms
+[1796543041.195083] 64 bytes from 172.24.42.13: icmp_seq=918 ttl=64 time=0.145 ms
+[1796543041.402963] 64 bytes from 172.24.42.13: icmp_seq=919 ttl=64 time=0.075 ms
+[1796543041.610982] 64 bytes from 172.24.42.13: icmp_seq=920 ttl=64 time=0.098 ms
+[1796543041.819062] 64 bytes from 172.24.42.13: icmp_seq=921 ttl=64 time=0.138 ms
+[1796543042.027052] 64 bytes from 172.24.42.13: icmp_seq=922 ttl=64 time=0.134 ms
+[1796543042.235193] 64 bytes from 172.24.42.13: icmp_seq=923 ttl=64 time=0.074 ms
+[1796543042.442951] 64 bytes from 172.24.42.13: icmp_seq=924 ttl=64 time=0.084 ms
+[1796543042.651176] 64 bytes from 172.24.42.13: icmp_seq=925 ttl=64 time=0.070 ms
+[1796543042.858951] 64 bytes from 172.24.42.13: icmp_seq=926 ttl=64 time=0.082 ms
+[1796543043.066935] 64 bytes from 172.24.42.13: icmp_seq=927 ttl=64 time=0.069 ms
+[1796543043.274930] 64 bytes from 172.24.42.13: icmp_seq=928 ttl=64 time=0.074 ms
+[1796543043.482934] 64 bytes from 172.24.42.13: icmp_seq=929 ttl=64 time=0.080 ms
+[1796543043.690947] 64 bytes from 172.24.42.13: icmp_seq=930 ttl=64 time=0.095 ms
+[1796543043.898950] 64 bytes from 172.24.42.13: icmp_seq=931 ttl=64 time=0.088 ms
+[1796543044.106932] 64 bytes from 172.24.42.13: icmp_seq=932 ttl=64 time=0.077 ms
+[1796543044.314932] 64 bytes from 172.24.42.13: icmp_seq=933 ttl=64 time=0.072 ms
+[1796543044.523163] 64 bytes from 172.24.42.13: icmp_seq=934 ttl=64 time=0.310 ms
+[1796543044.730923] 64 bytes from 172.24.42.13: icmp_seq=935 ttl=64 time=0.070 ms
+[1796543044.938988] 64 bytes from 172.24.42.13: icmp_seq=936 ttl=64 time=0.123 ms
+[1796543045.146994] 64 bytes from 172.24.42.13: icmp_seq=937 ttl=64 time=0.120 ms
+[1796543045.354964] 64 bytes from 172.24.42.13: icmp_seq=938 ttl=64 time=0.081 ms
+[1796543045.562979] 64 bytes from 172.24.42.13: icmp_seq=939 ttl=64 time=0.114 ms
+[1796543045.770984] 64 bytes from 172.24.42.13: icmp_seq=940 ttl=64 time=0.113 ms
+[1796543045.978973] 64 bytes from 172.24.42.13: icmp_seq=941 ttl=64 time=0.117 ms
+[1796543046.186956] 64 bytes from 172.24.42.13: icmp_seq=942 ttl=64 time=0.098 ms
+[1796543046.394979] 64 bytes from 172.24.42.13: icmp_seq=943 ttl=64 time=0.114 ms
+[1796543046.602991] 64 bytes from 172.24.42.13: icmp_seq=944 ttl=64 time=0.113 ms
+[1796543046.810911] 64 bytes from 172.24.42.13: icmp_seq=945 ttl=64 time=0.054 ms
+[1796543047.018973] 64 bytes from 172.24.42.13: icmp_seq=946 ttl=64 time=0.111 ms
+[1796543047.226989] 64 bytes from 172.24.42.13: icmp_seq=947 ttl=64 time=0.107 ms
+[1796543047.435023] 64 bytes from 172.24.42.13: icmp_seq=948 ttl=64 time=0.138 ms
+[1796543047.643003] 64 bytes from 172.24.42.13: icmp_seq=949 ttl=64 time=0.125 ms
+[1796543047.850965] 64 bytes from 172.24.42.13: icmp_seq=950 ttl=64 time=0.096 ms
+[1796543048.058996] 64 bytes from 172.24.42.13: icmp_seq=951 ttl=64 time=0.106 ms
+[1796543048.266912] 64 bytes from 172.24.42.13: icmp_seq=952 ttl=64 time=0.061 ms
+[1796543048.474963] 64 bytes from 172.24.42.13: icmp_seq=953 ttl=64 time=0.074 ms
+[1796543048.682970] 64 bytes from 172.24.42.13: icmp_seq=954 ttl=64 time=0.093 ms
+[1796543048.891066] 64 bytes from 172.24.42.13: icmp_seq=955 ttl=64 time=0.188 ms
+[1796543049.098929] 64 bytes from 172.24.42.13: icmp_seq=956 ttl=64 time=0.074 ms
+[1796543049.307179] 64 bytes from 172.24.42.13: icmp_seq=957 ttl=64 time=0.298 ms
+[1796543049.514977] 64 bytes from 172.24.42.13: icmp_seq=958 ttl=64 time=0.119 ms
+[1796543049.722998] 64 bytes from 172.24.42.13: icmp_seq=959 ttl=64 time=0.109 ms
+[1796543049.931095] 64 bytes from 172.24.42.13: icmp_seq=960 ttl=64 time=0.215 ms
+[1796543050.139067] 64 bytes from 172.24.42.13: icmp_seq=961 ttl=64 time=0.186 ms
+[1796543050.346951] 64 bytes from 172.24.42.13: icmp_seq=962 ttl=64 time=0.075 ms
+[1796543050.555072] 64 bytes from 172.24.42.13: icmp_seq=963 ttl=64 time=0.194 ms
+[1796543050.763075] 64 bytes from 172.24.42.13: icmp_seq=964 ttl=64 time=0.148 ms
+[1796543050.971080] 64 bytes from 172.24.42.13: icmp_seq=965 ttl=64 time=0.202 ms
+[1796543051.179003] 64 bytes from 172.24.42.13: icmp_seq=966 ttl=64 time=0.119 ms
+[1796543051.386956] 64 bytes from 172.24.42.13: icmp_seq=967 ttl=64 time=0.096 ms
+[1796543051.594925] 64 bytes from 172.24.42.13: icmp_seq=968 ttl=64 time=0.070 ms
+[1796543051.802969] 64 bytes from 172.24.42.13: icmp_seq=969 ttl=64 time=0.088 ms
+[1796543052.010976] 64 bytes from 172.24.42.13: icmp_seq=970 ttl=64 time=0.097 ms
+[1796543052.218985] 64 bytes from 172.24.42.13: icmp_seq=971 ttl=64 time=0.103 ms
+[1796543052.426961] 64 bytes from 172.24.42.13: icmp_seq=972 ttl=64 time=0.096 ms
+[1796543052.635078] 64 bytes from 172.24.42.13: icmp_seq=973 ttl=64 time=0.148 ms
+[1796543052.843023] 64 bytes from 172.24.42.13: icmp_seq=974 ttl=64 time=0.144 ms
+[1796543053.050944] 64 bytes from 172.24.42.13: icmp_seq=975 ttl=64 time=0.074 ms
+[1796543053.258970] 64 bytes from 172.24.42.13: icmp_seq=976 ttl=64 time=0.111 ms
+[1796543053.466966] 64 bytes from 172.24.42.13: icmp_seq=977 ttl=64 time=0.097 ms
+[1796543053.674959] 64 bytes from 172.24.42.13: icmp_seq=978 ttl=64 time=0.092 ms
+[1796543053.883135] 64 bytes from 172.24.42.13: icmp_seq=979 ttl=64 time=0.210 ms
+[1796543054.090927] 64 bytes from 172.24.42.13: icmp_seq=980 ttl=64 time=0.070 ms
+[1796543054.298948] 64 bytes from 172.24.42.13: icmp_seq=981 ttl=64 time=0.087 ms
+[1796543054.506996] 64 bytes from 172.24.42.13: icmp_seq=982 ttl=64 time=0.115 ms
+[1796543054.715193] 64 bytes from 172.24.42.13: icmp_seq=983 ttl=64 time=0.312 ms
+[1796543054.922994] 64 bytes from 172.24.42.13: icmp_seq=984 ttl=64 time=0.115 ms
+[1796543055.130990] 64 bytes from 172.24.42.13: icmp_seq=985 ttl=64 time=0.105 ms
+[1796543055.338945] 64 bytes from 172.24.42.13: icmp_seq=986 ttl=64 time=0.068 ms
+[1796543055.546997] 64 bytes from 172.24.42.13: icmp_seq=987 ttl=64 time=0.113 ms
+[1796543055.754978] 64 bytes from 172.24.42.13: icmp_seq=988 ttl=64 time=0.097 ms
+[1796543055.963155] 64 bytes from 172.24.42.13: icmp_seq=989 ttl=64 time=0.251 ms
+[1796543056.170946] 64 bytes from 172.24.42.13: icmp_seq=990 ttl=64 time=0.089 ms
+[1796543056.379138] 64 bytes from 172.24.42.13: icmp_seq=991 ttl=64 time=0.083 ms
+[1796543056.587065] 64 bytes from 172.24.42.13: icmp_seq=992 ttl=64 time=0.136 ms
+[1796543056.794960] 64 bytes from 172.24.42.13: icmp_seq=993 ttl=64 time=0.082 ms
+[1796543057.003065] 64 bytes from 172.24.42.13: icmp_seq=994 ttl=64 time=0.135 ms
+[1796543057.211092] 64 bytes from 172.24.42.13: icmp_seq=995 ttl=64 time=0.213 ms
+[1796543057.418950] 64 bytes from 172.24.42.13: icmp_seq=996 ttl=64 time=0.090 ms
+[1796543057.627025] 64 bytes from 172.24.42.13: icmp_seq=997 ttl=64 time=0.155 ms
+[1796543057.835065] 64 bytes from 172.24.42.13: icmp_seq=998 ttl=64 time=0.193 ms
+[1796543058.043087] 64 bytes from 172.24.42.13: icmp_seq=999 ttl=64 time=0.218 ms
+[1796543058.250956] 64 bytes from 172.24.42.13: icmp_seq=1000 ttl=64 time=0.077 ms
+[1796543058.458996] 64 bytes from 172.24.42.13: icmp_seq=1001 ttl=64 time=0.115 ms
+[1796543058.667110] 64 bytes from 172.24.42.13: icmp_seq=1002 ttl=64 time=0.232 ms
+[1796543058.874954] 64 bytes from 172.24.42.13: icmp_seq=1003 ttl=64 time=0.088 ms
+[1796543059.082905] 64 bytes from 172.24.42.13: icmp_seq=1004 ttl=64 time=0.053 ms
+[1796543059.290915] 64 bytes from 172.24.42.13: icmp_seq=1005 ttl=64 time=0.058 ms
+[1796543059.499121] 64 bytes from 172.24.42.13: icmp_seq=1006 ttl=64 time=0.243 ms
+[1796543059.707106] 64 bytes from 172.24.42.13: icmp_seq=1007 ttl=64 time=0.193 ms
+[1796543059.915036] 64 bytes from 172.24.42.13: icmp_seq=1008 ttl=64 time=0.155 ms
+[1796543060.122962] 64 bytes from 172.24.42.13: icmp_seq=1009 ttl=64 time=0.093 ms
+[1796543060.331118] 64 bytes from 172.24.42.13: icmp_seq=1010 ttl=64 time=0.239 ms
+[1796543060.539136] 64 bytes from 172.24.42.13: icmp_seq=1011 ttl=64 time=0.173 ms
+[1796543060.746953] 64 bytes from 172.24.42.13: icmp_seq=1012 ttl=64 time=0.075 ms
+[1796543060.954963] 64 bytes from 172.24.42.13: icmp_seq=1013 ttl=64 time=0.085 ms
+[1796543061.163253] 64 bytes from 172.24.42.13: icmp_seq=1014 ttl=64 time=0.086 ms
+[1796543061.370986] 64 bytes from 172.24.42.13: icmp_seq=1015 ttl=64 time=0.100 ms
+[1796543061.579023] 64 bytes from 172.24.42.13: icmp_seq=1016 ttl=64 time=0.138 ms
+[1796543061.787000] 64 bytes from 172.24.42.13: icmp_seq=1017 ttl=64 time=0.124 ms
+[1796543061.994969] 64 bytes from 172.24.42.13: icmp_seq=1018 ttl=64 time=0.099 ms
+[1796543062.202963] 64 bytes from 172.24.42.13: icmp_seq=1019 ttl=64 time=0.093 ms
+[1796543062.410966] 64 bytes from 172.24.42.13: icmp_seq=1020 ttl=64 time=0.083 ms
+[1796543062.619014] 64 bytes from 172.24.42.13: icmp_seq=1021 ttl=64 time=0.140 ms
+[1796543062.826989] 64 bytes from 172.24.42.13: icmp_seq=1022 ttl=64 time=0.120 ms
+[1796543063.035247] 64 bytes from 172.24.42.13: icmp_seq=1023 ttl=64 time=0.126 ms
+[1796543063.242962] 64 bytes from 172.24.42.13: icmp_seq=1024 ttl=64 time=0.099 ms
+[1796543063.450951] 64 bytes from 172.24.42.13: icmp_seq=1025 ttl=64 time=0.089 ms
+[1796543063.658973] 64 bytes from 172.24.42.13: icmp_seq=1026 ttl=64 time=0.106 ms
+[1796543063.867002] 64 bytes from 172.24.42.13: icmp_seq=1027 ttl=64 time=0.130 ms
+[1796543064.074915] 64 bytes from 172.24.42.13: icmp_seq=1028 ttl=64 time=0.063 ms
+[1796543064.283021] 64 bytes from 172.24.42.13: icmp_seq=1029 ttl=64 time=0.140 ms
+[1796543064.490932] 64 bytes from 172.24.42.13: icmp_seq=1030 ttl=64 time=0.079 ms
+[1796543064.698990] 64 bytes from 172.24.42.13: icmp_seq=1031 ttl=64 time=0.106 ms
+[1796543064.907158] 64 bytes from 172.24.42.13: icmp_seq=1032 ttl=64 time=0.227 ms
+[1796543065.114961] 64 bytes from 172.24.42.13: icmp_seq=1033 ttl=64 time=0.080 ms
+[1796543065.322940] 64 bytes from 172.24.42.13: icmp_seq=1034 ttl=64 time=0.084 ms
+[1796543065.530928] 64 bytes from 172.24.42.13: icmp_seq=1035 ttl=64 time=0.074 ms
+[1796543065.738987] 64 bytes from 172.24.42.13: icmp_seq=1036 ttl=64 time=0.124 ms
+[1796543065.947061] 64 bytes from 172.24.42.13: icmp_seq=1037 ttl=64 time=0.193 ms
+[1796543066.155050] 64 bytes from 172.24.42.13: icmp_seq=1038 ttl=64 time=0.086 ms
+[1796543066.363166] 64 bytes from 172.24.42.13: icmp_seq=1039 ttl=64 time=0.314 ms
+[1796543066.570976] 64 bytes from 172.24.42.13: icmp_seq=1040 ttl=64 time=0.109 ms
+[1796543066.779158] 64 bytes from 172.24.42.13: icmp_seq=1041 ttl=64 time=0.092 ms
+[1796543066.987907] 64 bytes from 172.24.42.13: icmp_seq=1042 ttl=64 time=0.252 ms
+[1796543067.187262] 64 bytes from 172.24.42.13: icmp_seq=1043 ttl=64 time=0.107 ms
+[1796543067.395081] 64 bytes from 172.24.42.13: icmp_seq=1044 ttl=64 time=0.211 ms
+[1796543067.603008] 64 bytes from 172.24.42.13: icmp_seq=1045 ttl=64 time=0.119 ms
+[1796543067.811094] 64 bytes from 172.24.42.13: icmp_seq=1046 ttl=64 time=0.215 ms
+[1796543068.018985] 64 bytes from 172.24.42.13: icmp_seq=1047 ttl=64 time=0.105 ms
+[1796543068.227085] 64 bytes from 172.24.42.13: icmp_seq=1048 ttl=64 time=0.147 ms
+[1796543068.435017] 64 bytes from 172.24.42.13: icmp_seq=1049 ttl=64 time=0.138 ms
+[1796543068.643110] 64 bytes from 172.24.42.13: icmp_seq=1050 ttl=64 time=0.231 ms
+[1796543068.851101] 64 bytes from 172.24.42.13: icmp_seq=1051 ttl=64 time=0.145 ms
+[1796543069.059075] 64 bytes from 172.24.42.13: icmp_seq=1052 ttl=64 time=0.146 ms
+[1796543069.267116] 64 bytes from 172.24.42.13: icmp_seq=1053 ttl=64 time=0.244 ms
+[1796543069.475021] 64 bytes from 172.24.42.13: icmp_seq=1054 ttl=64 time=0.152 ms
+[1796543069.682985] 64 bytes from 172.24.42.13: icmp_seq=1055 ttl=64 time=0.122 ms
+[1796543069.891018] 64 bytes from 172.24.42.13: icmp_seq=1056 ttl=64 time=0.133 ms
+[1796543070.098940] 64 bytes from 172.24.42.13: icmp_seq=1057 ttl=64 time=0.066 ms
+[1796543070.306925] 64 bytes from 172.24.42.13: icmp_seq=1058 ttl=64 time=0.058 ms
+[1796543070.514981] 64 bytes from 172.24.42.13: icmp_seq=1059 ttl=64 time=0.101 ms
+[1796543070.723017] 64 bytes from 172.24.42.13: icmp_seq=1060 ttl=64 time=0.132 ms
+[1796543070.931006] 64 bytes from 172.24.42.13: icmp_seq=1061 ttl=64 time=0.128 ms
+[1796543071.138952] 64 bytes from 172.24.42.13: icmp_seq=1062 ttl=64 time=0.082 ms
+[1796543071.346992] 64 bytes from 172.24.42.13: icmp_seq=1063 ttl=64 time=0.109 ms
+[1796543071.554993] 64 bytes from 172.24.42.13: icmp_seq=1064 ttl=64 time=0.110 ms
+[1796543071.762965] 64 bytes from 172.24.42.13: icmp_seq=1065 ttl=64 time=0.080 ms
+[1796543071.971005] 64 bytes from 172.24.42.13: icmp_seq=1066 ttl=64 time=0.120 ms
+[1796543072.178986] 64 bytes from 172.24.42.13: icmp_seq=1067 ttl=64 time=0.111 ms
+[1796543072.386969] 64 bytes from 172.24.42.13: icmp_seq=1068 ttl=64 time=0.088 ms
+[1796543072.594931] 64 bytes from 172.24.42.13: icmp_seq=1069 ttl=64 time=0.075 ms
+[1796543072.802928] 64 bytes from 172.24.42.13: icmp_seq=1070 ttl=64 time=0.059 ms
+[1796543073.011013] 64 bytes from 172.24.42.13: icmp_seq=1071 ttl=64 time=0.144 ms
+[1796543073.219102] 64 bytes from 172.24.42.13: icmp_seq=1072 ttl=64 time=0.234 ms
+[1796543073.426933] 64 bytes from 172.24.42.13: icmp_seq=1073 ttl=64 time=0.073 ms
+[1796543073.634985] 64 bytes from 172.24.42.13: icmp_seq=1074 ttl=64 time=0.109 ms
+[1796543073.843017] 64 bytes from 172.24.42.13: icmp_seq=1075 ttl=64 time=0.148 ms
+[1796543074.051036] 64 bytes from 172.24.42.13: icmp_seq=1076 ttl=64 time=0.168 ms
+[1796543074.258952] 64 bytes from 172.24.42.13: icmp_seq=1077 ttl=64 time=0.083 ms
+[1796543074.467098] 64 bytes from 172.24.42.13: icmp_seq=1078 ttl=64 time=0.231 ms
+[1796543074.675017] 64 bytes from 172.24.42.13: icmp_seq=1079 ttl=64 time=0.148 ms
+[1796543074.882972] 64 bytes from 172.24.42.13: icmp_seq=1080 ttl=64 time=0.104 ms
+[1796543075.091089] 64 bytes from 172.24.42.13: icmp_seq=1081 ttl=64 time=0.216 ms
+[1796543075.299126] 64 bytes from 172.24.42.13: icmp_seq=1082 ttl=64 time=0.254 ms
+[1796543075.506922] 64 bytes from 172.24.42.13: icmp_seq=1083 ttl=64 time=0.063 ms
+[1796543075.714921] 64 bytes from 172.24.42.13: icmp_seq=1084 ttl=64 time=0.069 ms
+[1796543075.922994] 64 bytes from 172.24.42.13: icmp_seq=1085 ttl=64 time=0.110 ms
+[1796543076.130996] 64 bytes from 172.24.42.13: icmp_seq=1086 ttl=64 time=0.114 ms
+[1796543076.338953] 64 bytes from 172.24.42.13: icmp_seq=1087 ttl=64 time=0.093 ms
+[1796543076.546957] 64 bytes from 172.24.42.13: icmp_seq=1088 ttl=64 time=0.093 ms
+[1796543076.754995] 64 bytes from 172.24.42.13: icmp_seq=1089 ttl=64 time=0.112 ms
+[1796543076.962958] 64 bytes from 172.24.42.13: icmp_seq=1090 ttl=64 time=0.108 ms
+[1796543077.171073] 64 bytes from 172.24.42.13: icmp_seq=1091 ttl=64 time=0.140 ms
+[1796543077.379053] 64 bytes from 172.24.42.13: icmp_seq=1092 ttl=64 time=0.200 ms
+[1796543077.586942] 64 bytes from 172.24.42.13: icmp_seq=1093 ttl=64 time=0.089 ms
+[1796543077.794974] 64 bytes from 172.24.42.13: icmp_seq=1094 ttl=64 time=0.118 ms
+[1796543078.003050] 64 bytes from 172.24.42.13: icmp_seq=1095 ttl=64 time=0.163 ms
+[1796543078.210992] 64 bytes from 172.24.42.13: icmp_seq=1096 ttl=64 time=0.127 ms
+[1796543078.418992] 64 bytes from 172.24.42.13: icmp_seq=1097 ttl=64 time=0.110 ms
+[1796543078.626985] 64 bytes from 172.24.42.13: icmp_seq=1098 ttl=64 time=0.105 ms
+[1796543078.834976] 64 bytes from 172.24.42.13: icmp_seq=1099 ttl=64 time=0.097 ms
+[1796543079.043341] 64 bytes from 172.24.42.13: icmp_seq=1100 ttl=64 time=0.115 ms
+[1796543079.251014] 64 bytes from 172.24.42.13: icmp_seq=1101 ttl=64 time=0.126 ms
+[1796543079.459271] 64 bytes from 172.24.42.13: icmp_seq=1102 ttl=64 time=0.140 ms
+[1796543079.667006] 64 bytes from 172.24.42.13: icmp_seq=1103 ttl=64 time=0.121 ms
+[1796543079.875005] 64 bytes from 172.24.42.13: icmp_seq=1104 ttl=64 time=0.119 ms
+[1796543080.082965] 64 bytes from 172.24.42.13: icmp_seq=1105 ttl=64 time=0.083 ms
+[1796543080.290986] 64 bytes from 172.24.42.13: icmp_seq=1106 ttl=64 time=0.107 ms
+[1796543080.498955] 64 bytes from 172.24.42.13: icmp_seq=1107 ttl=64 time=0.074 ms
+[1796543080.706952] 64 bytes from 172.24.42.13: icmp_seq=1108 ttl=64 time=0.070 ms
+[1796543080.914965] 64 bytes from 172.24.42.13: icmp_seq=1109 ttl=64 time=0.080 ms
+[1796543081.122920] 64 bytes from 172.24.42.13: icmp_seq=1110 ttl=64 time=0.063 ms
+[1796543081.330914] 64 bytes from 172.24.42.13: icmp_seq=1111 ttl=64 time=0.058 ms
+[1796543081.538969] 64 bytes from 172.24.42.13: icmp_seq=1112 ttl=64 time=0.090 ms
+[1796543081.746979] 64 bytes from 172.24.42.13: icmp_seq=1113 ttl=64 time=0.101 ms
+[1796543081.954992] 64 bytes from 172.24.42.13: icmp_seq=1114 ttl=64 time=0.112 ms
+[1796543082.162978] 64 bytes from 172.24.42.13: icmp_seq=1115 ttl=64 time=0.100 ms
+[1796543082.370981] 64 bytes from 172.24.42.13: icmp_seq=1116 ttl=64 time=0.108 ms
+[1796543082.578965] 64 bytes from 172.24.42.13: icmp_seq=1117 ttl=64 time=0.094 ms
+[1796543082.786996] 64 bytes from 172.24.42.13: icmp_seq=1118 ttl=64 time=0.112 ms
+[1796543082.995132] 64 bytes from 172.24.42.13: icmp_seq=1119 ttl=64 time=0.084 ms
+[1796543083.203092] 64 bytes from 172.24.42.13: icmp_seq=1120 ttl=64 time=0.163 ms
+[1796543083.410995] 64 bytes from 172.24.42.13: icmp_seq=1121 ttl=64 time=0.100 ms
+[1796543083.618976] 64 bytes from 172.24.42.13: icmp_seq=1122 ttl=64 time=0.094 ms
+[1796543083.827090] 64 bytes from 172.24.42.13: icmp_seq=1123 ttl=64 time=0.211 ms
+[1796543084.034958] 64 bytes from 172.24.42.13: icmp_seq=1124 ttl=64 time=0.080 ms
+[1796543084.243053] 64 bytes from 172.24.42.13: icmp_seq=1125 ttl=64 time=0.159 ms
+[1796543084.451053] 64 bytes from 172.24.42.13: icmp_seq=1126 ttl=64 time=0.174 ms
+[1796543084.659071] 64 bytes from 172.24.42.13: icmp_seq=1127 ttl=64 time=0.143 ms
+[1796543084.866981] 64 bytes from 172.24.42.13: icmp_seq=1128 ttl=64 time=0.104 ms
+[1796543085.075070] 64 bytes from 172.24.42.13: icmp_seq=1129 ttl=64 time=0.141 ms
+[1796543085.282979] 64 bytes from 172.24.42.13: icmp_seq=1130 ttl=64 time=0.096 ms
+[1796543085.491069] 64 bytes from 172.24.42.13: icmp_seq=1131 ttl=64 time=0.138 ms
+[1796543085.698918] 64 bytes from 172.24.42.13: icmp_seq=1132 ttl=64 time=0.067 ms
+[1796543085.906966] 64 bytes from 172.24.42.13: icmp_seq=1133 ttl=64 time=0.090 ms
+[1796543086.114970] 64 bytes from 172.24.42.13: icmp_seq=1134 ttl=64 time=0.113 ms
+[1796543086.322911] 64 bytes from 172.24.42.13: icmp_seq=1135 ttl=64 time=0.057 ms
+[1796543086.530980] 64 bytes from 172.24.42.13: icmp_seq=1136 ttl=64 time=0.109 ms
+[1796543086.738982] 64 bytes from 172.24.42.13: icmp_seq=1137 ttl=64 time=0.107 ms
+[1796543086.946970] 64 bytes from 172.24.42.13: icmp_seq=1138 ttl=64 time=0.105 ms
+[1796543087.154925] 64 bytes from 172.24.42.13: icmp_seq=1139 ttl=64 time=0.068 ms
+[1796543087.362955] 64 bytes from 172.24.42.13: icmp_seq=1140 ttl=64 time=0.071 ms
+[1796543087.570975] 64 bytes from 172.24.42.13: icmp_seq=1141 ttl=64 time=0.091 ms
+[1796543087.779014] 64 bytes from 172.24.42.13: icmp_seq=1142 ttl=64 time=0.125 ms
+[1796543087.986949] 64 bytes from 172.24.42.13: icmp_seq=1143 ttl=64 time=0.097 ms
+[1796543088.195002] 64 bytes from 172.24.42.13: icmp_seq=1144 ttl=64 time=0.120 ms
+[1796543088.402951] 64 bytes from 172.24.42.13: icmp_seq=1145 ttl=64 time=0.089 ms
+[1796543088.611266] 64 bytes from 172.24.42.13: icmp_seq=1146 ttl=64 time=0.088 ms
+[1796543088.818988] 64 bytes from 172.24.42.13: icmp_seq=1147 ttl=64 time=0.108 ms
+[1796543089.026971] 64 bytes from 172.24.42.13: icmp_seq=1148 ttl=64 time=0.090 ms
+[1796543089.234977] 64 bytes from 172.24.42.13: icmp_seq=1149 ttl=64 time=0.094 ms
+[1796543089.443132] 64 bytes from 172.24.42.13: icmp_seq=1150 ttl=64 time=0.236 ms
+[1796543089.650939] 64 bytes from 172.24.42.13: icmp_seq=1151 ttl=64 time=0.083 ms
+[1796543089.859051] 64 bytes from 172.24.42.13: icmp_seq=1152 ttl=64 time=0.132 ms
+[1796543090.067072] 64 bytes from 172.24.42.13: icmp_seq=1153 ttl=64 time=0.199 ms
+[1796543090.274914] 64 bytes from 172.24.42.13: icmp_seq=1154 ttl=64 time=0.065 ms
+[1796543090.483095] 64 bytes from 172.24.42.13: icmp_seq=1155 ttl=64 time=0.224 ms
+[1796543090.691050] 64 bytes from 172.24.42.13: icmp_seq=1156 ttl=64 time=0.128 ms
+[1796543090.899088] 64 bytes from 172.24.42.13: icmp_seq=1157 ttl=64 time=0.236 ms
+[1796543091.107048] 64 bytes from 172.24.42.13: icmp_seq=1158 ttl=64 time=0.144 ms
+[1796543091.315070] 64 bytes from 172.24.42.13: icmp_seq=1159 ttl=64 time=0.199 ms
+[1796543091.523081] 64 bytes from 172.24.42.13: icmp_seq=1160 ttl=64 time=0.181 ms
+[1796543091.731094] 64 bytes from 172.24.42.13: icmp_seq=1161 ttl=64 time=0.222 ms
+[1796543091.938915] 64 bytes from 172.24.42.13: icmp_seq=1162 ttl=64 time=0.059 ms
+[1796543092.146956] 64 bytes from 172.24.42.13: icmp_seq=1163 ttl=64 time=0.090 ms
+[1796543092.354928] 64 bytes from 172.24.42.13: icmp_seq=1164 ttl=64 time=0.076 ms
+[1796543092.563001] 64 bytes from 172.24.42.13: icmp_seq=1165 ttl=64 time=0.138 ms
+[1796543092.770959] 64 bytes from 172.24.42.13: icmp_seq=1166 ttl=64 time=0.106 ms
+[1796543092.978914] 64 bytes from 172.24.42.13: icmp_seq=1167 ttl=64 time=0.064 ms
+[1796543093.187063] 64 bytes from 172.24.42.13: icmp_seq=1168 ttl=64 time=0.133 ms
+[1796543093.394923] 64 bytes from 172.24.42.13: icmp_seq=1169 ttl=64 time=0.067 ms
+[1796543093.603027] 64 bytes from 172.24.42.13: icmp_seq=1170 ttl=64 time=0.090 ms
+[1796543093.810961] 64 bytes from 172.24.42.13: icmp_seq=1171 ttl=64 time=0.104 ms
+[1796543094.018948] 64 bytes from 172.24.42.13: icmp_seq=1172 ttl=64 time=0.077 ms
+[1796543094.226937] 64 bytes from 172.24.42.13: icmp_seq=1173 ttl=64 time=0.060 ms
+[1796543094.434955] 64 bytes from 172.24.42.13: icmp_seq=1174 ttl=64 time=0.101 ms
+[1796543094.643000] 64 bytes from 172.24.42.13: icmp_seq=1175 ttl=64 time=0.140 ms
+[1796543094.851002] 64 bytes from 172.24.42.13: icmp_seq=1176 ttl=64 time=0.139 ms
+[1796543095.058984] 64 bytes from 172.24.42.13: icmp_seq=1177 ttl=64 time=0.108 ms
+[1796543095.267012] 64 bytes from 172.24.42.13: icmp_seq=1178 ttl=64 time=0.129 ms
+[1796543095.474976] 64 bytes from 172.24.42.13: icmp_seq=1179 ttl=64 time=0.105 ms
+[1796543095.682983] 64 bytes from 172.24.42.13: icmp_seq=1180 ttl=64 time=0.111 ms
+[1796543095.890982] 64 bytes from 172.24.42.13: icmp_seq=1181 ttl=64 time=0.123 ms
+[1796543096.098955] 64 bytes from 172.24.42.13: icmp_seq=1182 ttl=64 time=0.095 ms
+[1796543096.307280] 64 bytes from 172.24.42.13: icmp_seq=1183 ttl=64 time=0.108 ms
+[1796543096.514948] 64 bytes from 172.24.42.13: icmp_seq=1184 ttl=64 time=0.082 ms
+[1796543096.722971] 64 bytes from 172.24.42.13: icmp_seq=1185 ttl=64 time=0.091 ms
+[1796543096.930966] 64 bytes from 172.24.42.13: icmp_seq=1186 ttl=64 time=0.103 ms
+[1796543097.138951] 64 bytes from 172.24.42.13: icmp_seq=1187 ttl=64 time=0.089 ms
+[1796543097.346941] 64 bytes from 172.24.42.13: icmp_seq=1188 ttl=64 time=0.085 ms
+[1796543097.554997] 64 bytes from 172.24.42.13: icmp_seq=1189 ttl=64 time=0.111 ms
+[1796543097.762952] 64 bytes from 172.24.42.13: icmp_seq=1190 ttl=64 time=0.097 ms
+[1796543097.970976] 64 bytes from 172.24.42.13: icmp_seq=1191 ttl=64 time=0.117 ms
+[1796543098.179074] 64 bytes from 172.24.42.13: icmp_seq=1192 ttl=64 time=0.199 ms
+[1796543098.386961] 64 bytes from 172.24.42.13: icmp_seq=1193 ttl=64 time=0.088 ms
+[1796543098.595057] 64 bytes from 172.24.42.13: icmp_seq=1194 ttl=64 time=0.135 ms
+[1796543098.802947] 64 bytes from 172.24.42.13: icmp_seq=1195 ttl=64 time=0.098 ms
+[1796543099.011074] 64 bytes from 172.24.42.13: icmp_seq=1196 ttl=64 time=0.202 ms
+[1796543099.218915] 64 bytes from 172.24.42.13: icmp_seq=1197 ttl=64 time=0.062 ms
+[1796543099.427153] 64 bytes from 172.24.42.13: icmp_seq=1198 ttl=64 time=0.086 ms
+[1796543099.634944] 64 bytes from 172.24.42.13: icmp_seq=1199 ttl=64 time=0.090 ms
+[1796543099.842945] 64 bytes from 172.24.42.13: icmp_seq=1200 ttl=64 time=0.091 ms
+[1796543100.050930] 64 bytes from 172.24.42.13: icmp_seq=1201 ttl=64 time=0.068 ms
+[1796543100.259058] 64 bytes from 172.24.42.13: icmp_seq=1202 ttl=64 time=0.137 ms
+[1796543100.466908] 64 bytes from 172.24.42.13: icmp_seq=1203 ttl=64 time=0.058 ms
+[1796543100.674953] 64 bytes from 172.24.42.13: icmp_seq=1204 ttl=64 time=0.080 ms
+[1796543100.883306] 64 bytes from 172.24.42.13: icmp_seq=1205 ttl=64 time=0.084 ms
