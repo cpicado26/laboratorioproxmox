@@ -43,3 +43,7 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   partclone.restore de sda1 OK (7,93 GB/min). Al agrandar la partición 1: "FALLO: No aparece la partición /dev/sda14
   después de escribir la tabla" (código 2), cuenta de 120 s → VM apagada. `fdisk -l` (solo lectura): la tabla quedó
   con las entradas renumeradas 14/15/16 → 2/3/4 (mismos sectores); p1 ya agrandada a 39 GB. Causa enviada a Timonel.
+- 2026-12-06 23:48–23:50: segundo montaje en la VM 301 (sede con números de partición conservados). sda1 (9,25 GB/min),
+  agrandada, sda14 (dd), sda15 (fat) restauradas; `fdisk -l` final: p1 39G, p14 BIOS boot, p15 ESP, p16 /boot ✅.
+  Al reiniciar, la sede siguió contestando PXE en BIOS: "Este equipo no tiene ningún trabajo... Reinicio en 5 s" →
+  bucle (y un 502 de la sede). VM apagada a las 23:50:24. Ubuntu desde el disco aún sin probar.
