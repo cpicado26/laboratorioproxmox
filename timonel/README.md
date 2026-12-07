@@ -39,3 +39,7 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   → "Captura terminada: 509 MB en 4 particiones". Al reiniciar, la sede volvió a responder PXE (shim → GRUB →
   "cargando el Linux de clonado"): VM apagada antes de una segunda ejecución. Pendiente en la sede: no contestar PXE
   a una MAC con el trabajo terminado. `revocations.efi` da TFTP Error (shim lo pide; inofensivo).
+- 2026-12-06 23:43–23:44: primer montaje en la VM 301 (BIOS). PXE SeaBIOS/iPXE → core.0 OK, IP 192.168.10.68.
+  partclone.restore de sda1 OK (7,93 GB/min). Al agrandar la partición 1: "FALLO: No aparece la partición /dev/sda14
+  después de escribir la tabla" (código 2), cuenta de 120 s → VM apagada. `fdisk -l` (solo lectura): la tabla quedó
+  con las entradas renumeradas 14/15/16 → 2/3/4 (mismos sectores); p1 ya agrandada a 39 GB. Causa enviada a Timonel.
