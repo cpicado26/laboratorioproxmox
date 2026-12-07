@@ -75,3 +75,4 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - 2026-12-07 14:41–14:47 UTC: montaje en la 301 desde la **sede B** (otra instancia en la 302, puerto 5301) ✅: IP .68,
   disco 42 GB, sda1/15/16 restauradas, "nombre «timonel-clonado-bios», machine-id y claves SSH nuevas". Ubuntu llega a
   "timonel-clonado-bios login:"; `qm shutdown` limpio. 300 y 301 apagadas, 302 encendida.
+- 2026-12-07: Timonel cierra la prueba de la versión 1.4.579 (ya desplegada). 300 y 301 quedan apagadas. Pendientes suyos: mensajes de sfdisk en inglés en pantalla y aviso PXE-E16 tras la captura (normal: el trabajo ya se cerró).
