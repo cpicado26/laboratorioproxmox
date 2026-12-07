@@ -64,3 +64,5 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   pero partclone falla en sda1: "bitmap free count err, partclone get free:198547 but extfs get 200693".
   Causa probable: dos `qm stop` (corte de corriente) con Ubuntu arrancado dejaron el ext4 sucio. Lección: apagar
   Ubuntu con `qm shutdown`, no `qm stop`. Opciones enviadas a Timonel (-I, e2fsck, o arranque + apagado limpio).
+- 2026-12-07 14:11–14:13 UTC: prueba de detección de ext4 sucio en la 300: la sede no contestó PXE (PXE-E16 en v4 y v6,
+  netin 252 KB). VM apagada en el firmware (antes de Ubuntu) para conservar el disco sucio. Aviso a Timonel.
