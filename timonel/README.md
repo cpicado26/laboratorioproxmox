@@ -10,7 +10,7 @@ Solo las VMs `timonel-clonado-*` se pueden borrar o reinstalar.
 
 | VMID | Nombre | Firmware | MAC (E1000) | Red | Disco | Estado |
 |---|---|---|---|---|---|---|
-| 300 | timonel-clonado-uefi | OVMF (UEFI) + Secure Boot, claves Microsoft precargadas (`pre-enrolled-keys=1`, cert 2023) | BC:24:11:54:A2:01 | `vmbr0` (LAN 192.168.10.0/24, sin VLAN) | SATA 40 GB vacío en `local-lvm` | apagada |
+| 300 | timonel-clonado-uefi | OVMF (UEFI) + Secure Boot, claves Microsoft precargadas (`pre-enrolled-keys=1`, cert 2023) | BC:24:11:54:A2:01 | `vmbr0` (LAN 192.168.10.0/24, sin VLAN) | SATA 20 GB con la imagen cloud de Ubuntu 24.04 (GPT: p1 ext4 2,5 GB, p14 BIOS boot, p15 ESP, p16 /boot) | apagada |
 | 301 | timonel-clonado-bios | SeaBIOS | BC:24:11:70:9D:51 | `vmbr0` | SATA 40 GB vacío en `local-lvm` | apagada |
 
 | 302 | timonel-sede-pruebas | SeaBIOS · Ubuntu 24.04.5 (imagen cloud oficial, SHA256 verificado) | BC:24:11:85:0A:E5 | `vmbr0`, **DHCP → 192.168.10.64** | 80 GB virtio-scsi en `local-lvm` | encendida, arranque automático (order=3) |
@@ -29,3 +29,5 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   (apagadas). Proxmox VE 9.3.1.
 - 2026-12-06: el usuario aprueba todas las peticiones de Timonel. Creada VM 302 `timonel-sede-pruebas`
   (Ubuntu 24.04, cloud-init); IP por DHCP 192.168.10.64 (conviene reservarla en el router); SSH responde.
+- 2026-12-06: VM 300: el disco vacío de 40 GB se reemplazó por la imagen `noble-server-cloudimg-amd64.img`
+  importada (`local-lvm:vm-300-disk-2`), ampliada a 20 GB; el disco vacío se borró. Arranque net0 → sata0. Apagada.
