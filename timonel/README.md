@@ -47,3 +47,7 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   agrandada, sda14 (dd), sda15 (fat) restauradas; `fdisk -l` final: p1 39G, p14 BIOS boot, p15 ESP, p16 /boot ✅.
   Al reiniciar, la sede siguió contestando PXE en BIOS: "Este equipo no tiene ningún trabajo... Reinicio en 5 s" →
   bucle (y un 502 de la sede). VM apagada a las 23:50:24. Ubuntu desde el disco aún sin probar.
+- 2026-12-06 23:52–23:53: VM 301 arrancada sin cambiar el orden: iPXE "Nothing to boot" → "Booting from Hard Disk..."
+  y se cuelga (CPU 100 %, diskread 512 B). Causa (comparación de solo lectura): el sector 0 de la 301 tiene los bytes
+  0–445 en cero (sfdisk escribió un MBR protector sin código); en la 300 está el boot.img de GRUB (eb 63 90…).
+  La p14 (core.img) es idéntica. Arreglo propuesto a Timonel: capturar y restaurar los primeros 440 bytes. VM apagada.
