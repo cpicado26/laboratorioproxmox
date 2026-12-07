@@ -70,3 +70,7 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   P5 red de cada nodo (`.link` por MAC, bond LACP, vmbr0, VLAN 42/44, SAN MTU 9000) en tres etapas con
   prueba después de cada una.
 - Pendientes P2 switches, P3 MSA real, P4 servidores HP, P6–P9; pasar la Parte 2 al mismo formato.
+- (cont.) Parte 1 completa: P2 switches (Aruba CX + equivalencia Cisco), P3 HPE MSA (SMU + CLI), P4 iLO/BIOS/RAID/
+  instalación, P6 post-instalación, P7 iSCSI/multipath (con `vendor "HPE"`) y timer, P8 clúster/LVM/hpwdt/HA,
+  P9 pruebas de aceptación con los tiempos del laboratorio. P2, P3, P4 y hpwdt marcados "verificar en el equipo real".
+  Parte 2 con tabla de equivalencias laboratorio → producción.
