@@ -13,7 +13,13 @@ Solo las VMs `timonel-clonado-*` se pueden borrar o reinstalar.
 | 300 | timonel-clonado-uefi | OVMF (UEFI) + Secure Boot, claves Microsoft precargadas (`pre-enrolled-keys=1`, cert 2023) | BC:24:11:54:A2:01 | `vmbr0` (LAN 192.168.10.0/24, sin VLAN) | SATA 40 GB vacío en `local-lvm` | apagada |
 | 301 | timonel-clonado-bios | SeaBIOS | BC:24:11:70:9D:51 | `vmbr0` | SATA 40 GB vacío en `local-lvm` | apagada |
 
-Comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0` → `sata0`, ostype win11.
+| 302 | timonel-sede-pruebas | SeaBIOS · Ubuntu 24.04.5 (imagen cloud oficial, SHA256 verificado) | BC:24:11:85:0A:E5 | `vmbr0`, **DHCP → 192.168.10.64** | 80 GB virtio-scsi en `local-lvm` | encendida, arranque automático (order=3) |
+
+VM 302: 4 vCPU, 4 GB, agente QEMU (instalado por `local:snippets/timonel-sede-vendor.yaml`), usuario
+`timonelsede` solo con la clave SSH `timonel-servidor-pruebas`, sudo sin contraseña. Es la sede PXE
+(proxyDHCP 67/4011, TFTP 69, HTTP 5300) que reemplaza a la 192.168.10.161.
+
+VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0` → `sata0`, ostype win11.
 
 ## Bitácora
 
@@ -21,3 +27,5 @@ Comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0` → `sata0`, o
   laboratorio); no responde al ping desde prox01. Tampoco existe aquí la VM Windows 11 del PXE del
   06-11-2026. El usuario aprobó atender las peticiones de Timonel en esta rama. Creadas VMs 300 y 301
   (apagadas). Proxmox VE 9.3.1.
+- 2026-12-06: el usuario aprueba todas las peticiones de Timonel. Creada VM 302 `timonel-sede-pruebas`
+  (Ubuntu 24.04, cloud-init); IP por DHCP 192.168.10.64 (conviene reservarla en el router); SSH responde.
