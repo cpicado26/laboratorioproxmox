@@ -74,3 +74,11 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   instalación, P6 post-instalación, P7 iSCSI/multipath (con `vendor "HPE"`) y timer, P8 clúster/LVM/hpwdt/HA,
   P9 pruebas de aceptación con los tiempos del laboratorio. P2, P3, P4 y hpwdt marcados "verificar en el equipo real".
   Parte 2 con tabla de equivalencias laboratorio → producción.
+
+## 2026-12-07 — Manual: Parte 2 (laboratorio) en el formato nuevo
+- Capítulos renombrados L1–L10, un comando por paso, con "Qué cambiar en tu entorno", "Debes ver" y "Si falla".
+- Hoja de datos del laboratorio (H-01…H-19 con los valores de prox01) al inicio de la Parte 2.
+- L6–L9 ya no repiten la red, post-instalación, iSCSI y clúster: remiten a P5–P8 y solo agregan lo propio del
+  laboratorio (`link-speed`/`link-duplex`, `ovs-appctl bond/show`, `vendor "LIO-ORG"`, sin hpwdt, VM de prueba 100).
+- L10: lista de verificación y cómo provocar en el laboratorio cada prueba de P9.
+- Inicio actualizado (referencias a L1–L10).
