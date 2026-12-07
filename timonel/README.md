@@ -31,3 +31,6 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   (Ubuntu 24.04, cloud-init); IP por DHCP 192.168.10.64 (conviene reservarla en el router); SSH responde.
 - 2026-12-06: VM 300: el disco vacío de 40 GB se reemplazó por la imagen `noble-server-cloudimg-amd64.img`
   importada (`local-lvm:vm-300-disk-2`), ampliada a 20 GB; el disco vacío se borró. Arranque net0 → sata0. Apagada.
+- 2026-12-06 23:21–23:24: primera captura en la VM 300. PXE IPv4 + Secure Boot (shim, GRUB, núcleo) OK a la primera.
+  El Linux de clonado se detuvo: "No encuentro la tarjeta de red (MAC bc:24:11:54:a2:01): el núcleo no trae su driver."
+  (E1000 de QEMU = Intel 82540EM, 8086:100e, módulo `e1000`). CPU 0 %, disco casi sin leer. VM apagada; disco intacto.
