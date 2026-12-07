@@ -60,3 +60,7 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   302 encendida. Próximas pruebas: montaje UEFI+Secure Boot, varios equipos a la vez, menú de arranque, borrado de discos.
 - 2026-12-07 07:57–08:07: Timonel pide otra captura en la 300. Nadie contestó PXE (netin 496 KB, sin reinicio):
   la 300 arrancó Ubuntu directo; no hubo captura. 302 encendida, puerto 5300 abierto. VM 300 apagada; aviso a Timonel.
+- 2026-12-07 08:08–08:09 (14:08 UTC): reintento de captura en la 300. PXE + Linux de clonado OK (IP 192.168.10.93),
+  pero partclone falla en sda1: "bitmap free count err, partclone get free:198547 but extfs get 200693".
+  Causa probable: dos `qm stop` (corte de corriente) con Ubuntu arrancado dejaron el ext4 sucio. Lección: apagar
+  Ubuntu con `qm shutdown`, no `qm stop`. Opciones enviadas a Timonel (-I, e2fsck, o arranque + apagado limpio).
