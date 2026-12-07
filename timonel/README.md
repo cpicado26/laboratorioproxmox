@@ -66,3 +66,7 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   Ubuntu con `qm shutdown`, no `qm stop`. Opciones enviadas a Timonel (-I, e2fsck, o arranque + apagado limpio).
 - 2026-12-07 14:11–14:13 UTC: prueba de detección de ext4 sucio en la 300: la sede no contestó PXE (PXE-E16 en v4 y v6,
   netin 252 KB). VM apagada en el firmware (antes de Ubuntu) para conservar el disco sucio. Aviso a Timonel.
+- 2026-12-07 14:21–14:27 UTC: detección de ext4 sucio (paso 1) ✅: PXE + Linux de clonado (IP 192.168.10.96),
+  captura de sda1 rechazada con "FALLO: El Linux de /dev/sda1 no se apagó bien ... (código 2)", reinicio en 120 s.
+  Paso 2: arranque desde el disco (order=sata0 temporal), replay del journal ext4, "ubuntu login:" a ~3 min,
+  `qm shutdown 300` limpio en 3 s; orden de arranque restaurado a net0;sata0. 300 apagada; aviso a Timonel.
