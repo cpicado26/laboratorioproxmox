@@ -51,3 +51,7 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   y se cuelga (CPU 100 %, diskread 512 B). Causa (comparación de solo lectura): el sector 0 de la 301 tiene los bytes
   0–445 en cero (sfdisk escribió un MBR protector sin código); en la 300 está el boot.img de GRUB (eb 63 90…).
   La p14 (core.img) es idéntica. Arreglo propuesto a Timonel: capturar y restaurar los primeros 440 bytes. VM apagada.
+- 2026-12-07 00:05–00:15: captura nueva en la 300 (con el arranque del disco) y montaje en la 301 (BIOS).
+  Ambas reinician SIN respuesta PXE y arrancan Ubuntu hasta el login (300: UEFI+Secure Boot, ~2 min probando
+  PXEv4/v6/HTTP antes del disco; 301: "Booting from Hard Disk"). Sector 0 bytes 0–439 idénticos (md5 12e69edb…).
+  Tabla de la 301: 1/14/15/16 conservados. Hostname de la 301 = timonel-clonado-bios. Ambas apagadas. ✅ ciclo completo.
