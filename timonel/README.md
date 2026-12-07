@@ -58,3 +58,5 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - 2026-12-07: Timonel cierra la ronda de pruebas (servidor 1.4.578). El montaje pone el nombre del equipo y borra
   machine-id y claves SSH (por eso la 301 se llama timonel-clonado-bios). Estado acordado: 300 y 301 apagadas,
   302 encendida. Próximas pruebas: montaje UEFI+Secure Boot, varios equipos a la vez, menú de arranque, borrado de discos.
+- 2026-12-07 07:57–08:07: Timonel pide otra captura en la 300. Nadie contestó PXE (netin 496 KB, sin reinicio):
+  la 300 arrancó Ubuntu directo; no hubo captura. 302 encendida, puerto 5300 abierto. VM 300 apagada; aviso a Timonel.
