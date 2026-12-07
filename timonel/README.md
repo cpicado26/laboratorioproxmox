@@ -34,3 +34,8 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - 2026-12-06 23:21–23:24: primera captura en la VM 300. PXE IPv4 + Secure Boot (shim, GRUB, núcleo) OK a la primera.
   El Linux de clonado se detuvo: "No encuentro la tarjeta de red (MAC bc:24:11:54:a2:01): el núcleo no trae su driver."
   (E1000 de QEMU = Intel 82540EM, 8086:100e, módulo `e1000`). CPU 0 %, disco casi sin leer. VM apagada; disco intacto.
+- 2026-12-06 23:31–23:32: segunda captura en la VM 300 (initramfs con módulos descomprimidos). Red e1000 OK
+  (DHCP 192.168.10.66), sede 192.168.10.64:5300. Captura con partclone: sda1 ext4, sda14 (dd), sda15 vfat, sda16 ext4
+  → "Captura terminada: 509 MB en 4 particiones". Al reiniciar, la sede volvió a responder PXE (shim → GRUB →
+  "cargando el Linux de clonado"): VM apagada antes de una segunda ejecución. Pendiente en la sede: no contestar PXE
+  a una MAC con el trabajo terminado. `revocations.efi` da TFTP Error (shim lo pide; inofensivo).
