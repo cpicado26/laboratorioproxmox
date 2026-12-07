@@ -55,3 +55,6 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   Ambas reinician SIN respuesta PXE y arrancan Ubuntu hasta el login (300: UEFI+Secure Boot, ~2 min probando
   PXEv4/v6/HTTP antes del disco; 301: "Booting from Hard Disk"). Sector 0 bytes 0–439 idénticos (md5 12e69edb…).
   Tabla de la 301: 1/14/15/16 conservados. Hostname de la 301 = timonel-clonado-bios. Ambas apagadas. ✅ ciclo completo.
+- 2026-12-07: Timonel cierra la ronda de pruebas (servidor 1.4.578). El montaje pone el nombre del equipo y borra
+  machine-id y claves SSH (por eso la 301 se llama timonel-clonado-bios). Estado acordado: 300 y 301 apagadas,
+  302 encendida. Próximas pruebas: montaje UEFI+Secure Boot, varios equipos a la vez, menú de arranque, borrado de discos.
