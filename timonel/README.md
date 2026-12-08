@@ -116,3 +116,7 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   - 300 (montaje UEFI+SB): "El próximo arranque es su disco (sin pasar por la red)." y reinicio directo a Boot0007 Ubuntu;
     login a ~2 min 10 s.
   - Las tres apagadas. **sata1 de la 301 quitado** (`qm disk unlink 301 --idlist sata1 --force`, volumen borrado).
+- 2026-12-08 03:42–03:47 UTC: cancela-3 en la 301 (entorno 4dff4074): partición 1 escrita en ~13 s (~150 MB/s) hasta
+  1.878.806.528 B (igual que la partición 1 completa); "Terminated" + "El trabajo se canceló en el panel: paro aquí. El disco
+  queda a medias: vuelve a montar la imagen o instala el sistema." a ~03:43:33–35. Reinicio a los 120 s, sede sin respuesta,
+  arranca el disco; `qm shutdown`. `qm config 303` enviado a Timonel (sin watchdog; 1 GB de RAM).
