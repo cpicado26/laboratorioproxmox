@@ -221,3 +221,9 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   tienen finales CRLF en todas sus líneas (`#!/bin/sh\r`). El kernel no puede ejecutar `/init` y cae en el init de busybox
   («can't run '/etc/init.d/rcS'»). Arreglo propuesto: `eol=lf` en .gitattributes o `sed 's/\r$//'` antes del cpio, y que
   la construcción del initrd falle si algún archivo lleva `\r`. Disco de la 305 sin tocar; queda a la espera.
+- 2026-12-08 22:12–23:10 UTC — prueba completa con el entorno 6f50ef2d (CRLF corregido), «pc-sysprep-07» en la 305: **OK**.
+  Linux de clonado arranca y monta el disco; Windows arranca 3 veces (22:31, 22:36, 22:40), alta a las 22:47 antes de la
+  OOBE; OOBE sin red (link_down en Proxmox) con cuenta local; escritorio 22:57, red reconectada. Hostname PC-SYSPREP-07,
+  agente 1.4.144 Running, tarea TimonelRMM-Alta-Clonado borrada sola, UnattendFile = Panther\Timonel-unattend.xml,
+  sin detecciones de Defender. Pendientes menores: codificación del log (sale mal en cp850) y SetupComplete.cmd que
+  llama a un .cmd que ya no existe.
