@@ -216,3 +216,8 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
     sola aunque el agente ya esté: comprobar el servicio primero.
 - Nombre: tras Sysprep Windows no usa el `Panther\unattend.xml` de la instalación; Timonel registrará su propio archivo
   en `HKLM\SYSTEM\Setup\UnattendFile`.
+- 2026-12-08 22:04 UTC — prueba completa con el entorno nuevo (79536e37…, montaje «pc-sysprep-07» en la 305): el Linux
+  de clonado no arranca. El kernel y el initrd bajan bien de la sede (192.168.10.176:5300), pero `/init` y `/clonado.sh`
+  tienen finales CRLF en todas sus líneas (`#!/bin/sh\r`). El kernel no puede ejecutar `/init` y cae en el init de busybox
+  («can't run '/etc/init.d/rcS'»). Arreglo propuesto: `eol=lf` en .gitattributes o `sed 's/\r$//'` antes del cpio, y que
+  la construcción del initrd falle si algún archivo lleva `\r`. Disco de la 305 sin tocar; queda a la espera.
