@@ -95,3 +95,13 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   la sede le llega por NAT (verificado: 5080 abierto, DNS e internet OK).
 - vmbr0, vmbr1, vmbr2 y VMs 200–203 sin cambios.
 - Para deshacer: VMs de vuelta a vmbr0, `systemctl disable --now kiosko-dhcp`, quitar la estrofa vmbr9 e `ifreload -a`.
+
+## 2026-12-08 — Disco del servidor Kiosko (VM 306) ampliado a 128 GB
+
+- Motivo: el clonado de la 310 con la 3.11.296 falló al 90 % con «En el servidor no cabe: hacen falta 17,4 GB libres»
+  (C: tenía 15 GB libres de 64 GB).
+- Hecho: `qm resize 306 sata0 +64G` (local-lvm). Dentro de Windows: `reagentc /disable`, borrar la partición de
+  recuperación (estaba detrás de C:), `Resize-Partition` de C: al máximo y `reagentc /enable` (WinRE queda en
+  C:\Recovery\WindowsRE). C: = 127,9 GB, 82 GB libres. Datos de Kiosko sin tocar.
+- Deshacer: no se puede encoger el disco de la VM de forma segura; si hiciera falta, reducir C: con Resize-Partition y
+  dejarlo así (el espacio sobrante en el thin pool no se usa).
