@@ -156,3 +156,5 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
     reinicio (5 min 05 s desde el encendido). Sin chkdsk ni reparaciones.
   - `reagentc /info` (PowerShell como administrador): Windows RE Enabled en partition4. C: 76,55 GB. hostname WIN-MODELO.
     `qm shutdown`.
+- 2026-12-08: Timonel cierra la prueba de Windows (servidor 1.4.581). Quedan apagadas la 300, 301, 303, 304 y 305 (304 y 305
+  se guardan para la fase siguiente: nombre del equipo y agente al montar Windows). La 302 (sede) sigue encendida.
