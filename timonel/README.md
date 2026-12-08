@@ -176,3 +176,15 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
     la tarea `TimonelRMM-Alta-Clonado` se borró sola y `sc.exe query TimonelAgent` → RUNNING ✅. 305 apagada, orden sata0;net0.
 - 2026-12-08 13:28 UTC: la 302 seguía encendida (el poweroff de Timonel no se aplicó); `qm shutdown 302` (ACPI) para bien.
   Queda apagada mientras dura la sede de pruebas de Kiosko en vmbr0. Antes de encenderla, parar la sede de Kiosko (VM 307).
+- 2026-12-08 16:1x UTC: 302 encendida otra vez para Timonel. El DHCP del router le da **192.168.10.176** (MAC BC:24:11:85:0A:E5);
+  la sede de pruebas de Kiosko (VM 307) se para y su tarea programada se desactiva para que no haya dos proxyDHCP en vmbr0.
+- 2026-12-08 16:18–16:25 UTC: imagen generalizada en la 304 (WIN-MODELO). Orden sata0;net0 para arrancar de su disco sin PXE.
+  `C:\Windows\Panther\unattend.xml` existe (Test-Path → True; es el autounattend de la instalación). Sin setuperr.log previo.
+  `sysprep.exe /generalize /oobe /shutdown` (PowerShell como administrador) a las 16:20:55; se apaga sola a las ~16:25 ✅.
+- 2026-12-08 16:25–16:37 UTC: captura de la 304 generalizada por la red (sede .176):
+  - Para que no arranque de su disco al terminar (deshace Sysprep), antes de encenderla: `qm set 304 --reboot 0`
+    (QEMU -no-reboot: el reinicio del invitado apaga la VM). Orden net0;sata0.
+  - Texto final: "Captura terminada: 5807 MB en 4 particiones." / "El próximo arranque es su disco (sin pasar por la red)." /
+    "Listo." / "Reinicio en 5 segundos." → la VM se para a las 16:36:58 ✅ (~11 min).
+  - ⚠ Queda BootNext apuntando al disco: si se enciende la 304, Windows arranca directo y sale de Sysprep. Se deja apagada,
+    orden sata0;net0 y `reboot: 0`.
