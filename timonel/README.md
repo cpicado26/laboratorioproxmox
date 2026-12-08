@@ -14,6 +14,8 @@ Solo las VMs `timonel-clonado-*` se pueden borrar o reinstalar.
 | 301 | timonel-clonado-bios | SeaBIOS | BC:24:11:70:9D:51 | `vmbr0` | sata0 40 GB en `local-lvm` (Ubuntu montado; sata1 de 48 GB quitado el 2026-12-08) | apagada |
 
 | 303 | timonel-clonado-chica | SeaBIOS, i440fx, 1 GB RAM | BC:24:11:8D:A8:30 | `vmbr0` | SATA 2 GB vacío en `local-lvm` (caso "disco más chico que la imagen") | apagada |
+| 304 | timonel-win-modelo | OVMF + SB (pre-enrolled-keys=1), TPM v2.0, q35, **cpu host**, 2 núcleos, 4 GB | BC:24:11:B6:1D:13 | `vmbr0` | sata0 64 GB con Windows 11 Enterprise LTSC Eval 24H2 (EFI 100 MB, MSR 16 MB, C: 62000 MB, Recuperación ~3,4 GB) | apagada |
+| 305 | timonel-win-destino | igual que la 304 | BC:24:11:F7:0C:AD | `vmbr0` | sata0 80 GB vacío | apagada |
 | 302 | timonel-sede-pruebas | SeaBIOS · Ubuntu 24.04.5 (imagen cloud oficial, SHA256 verificado) | BC:24:11:85:0A:E5 | `vmbr0`, **DHCP → 192.168.10.64** | 80 GB virtio-scsi en `local-lvm` | encendida, arranque automático (order=3) |
 
 VM 302: 4 vCPU, 4 GB, agente QEMU (instalado por `local:snippets/timonel-sede-vendor.yaml`), usuario
@@ -124,3 +126,15 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   después de empezar la partición 1; texto de cancelación sin "Terminated" a ~03:50:21; reinicio a ~120 s (03:52:23).
   `qm shutdown` sin respuesta ACPI (arrancando del disco a medias) → `qm stop`. Timonel cierra la ronda: 300, 301 y 303 apagadas.
 - 2026-12-08: Timonel cierra la ronda; todo publicado en el servidor 1.4.580. 300, 301 y 303 apagadas; 302 (sede) encendida.
+- 2026-12-08 05:19–06:36 UTC: Windows para clonado (con aprobación del usuario a la ISO, vía Timonel):
+  - ISO oficial de evaluación descargada de software-static.download.prss.microsoft.com:
+    `26100.1742.240906-0331.ge_release_svc_refresh_CLIENT_LTSC_EVAL_x64FRE_es-es.iso` (5.113.434.112 B, sha256 765ed38f…6c2f80).
+  - `autounattend-timonel.iso` (genisoimage) con el XML de Timonel + `PreventDeviceEncryption` en specialize.
+  - Problemas y arreglos: (1) "Press any key to boot from CD or DVD" no acepta `qm sendkey` → copia
+    `win11-ltsc-eval-es-es-noprompt.iso` con efisys_noprompt.bin escrito en el sector 555 (imagen El Torito UEFI);
+    (2) con la CPU por defecto el gestor de arranque reiniciaba en bucle → `cpu: host`; (3) sin aviso, al reiniciar
+    vuelve a arrancar el CD → vaciar ide2 en caliente (`qm set 304 --ide2 none,media=cdrom`) en cuanto acaba la copia;
+    (4) primera captura: "FALLO: La partición /dev/sda3 está cifrada con BitLocker" (cifrado automático de 24H2) →
+    reinstalación con PreventDeviceEncryption.
+  - Captura WIN-MODELO ✅: 4 particiones, 5889 MB, ~8 min 40 s; "El próximo arranque es su disco"; vuelve directo a
+    Windows Boot Manager y al escritorio (~2 min 25 s). `qm shutdown`.
