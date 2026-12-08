@@ -188,3 +188,19 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
     "Listo." / "Reinicio en 5 segundos." → la VM se para a las 16:36:58 ✅ (~11 min).
   - ⚠ Queda BootNext apuntando al disco: si se enciende la 304, Windows arranca directo y sale de Sysprep. Se deja apagada,
     orden sata0;net0 y `reboot: 0`.
+
+### 2026-12-08 (tarde) — 305 «pc-sysprep-06»: OOBE y alta del agente
+- Actualizaciones de la OOBE (ZDP) desde ~17:20 UTC; dos reinicios (~17:49 y ~19:43). Con net0 primero, cada uno pasa
+  PXEv4/PXEv6 «PXE-E16: No valid offer received» y HTTPv4/v6 sin respuesta (la sede cierra su proxyDHCP cuando no tiene
+  trabajo: previsto) y luego «Windows Boot Manager» del disco. Lección: con la red como primer arranque permanente cada
+  reinicio pierde los tiempos de espera del firmware; mejor disco primero y red solo cuando haga falta.
+- Escritorio a las 19:58 UTC (cuenta local «prueba»). Diagnóstico como administrador:
+  - hostname **DESKTOP-MEI1JIU**, pero `Panther\unattend.xml` dice `<ComputerName>PC-SYSPREP-06</ComputerName>`: el nombre no se aplicó.
+  - SetupComplete.cmd corrió (setupact 10:56:14 hora de la VM) → `Timonel-Clonado.cmd` creó y lanzó la tarea `TimonelRMM-Alta-Clonado`
+    (SYSTEM, cada 5 min, `cmd /c …\Timonel-Alta.cmd`).
+  - Cada ejecución deja solo «Acceso denegado.» en `C:\Windows\Temp\Timonel-Clonado.log` (33 veces; contador `.n` = 34;
+    último resultado 1). La 302 no recibió ninguna petición: powershell.exe no llega a arrancar desde la tarea.
+  - Desde la sesión de administrador sí hay red: 192.168.10.190, `tnc 192.168.10.176 -Port 8088` OK, `boot.ps1` → 200.
+  - `TimonelAgent` no instalado (ERROR 1060).
+  - El reloj de la VM cambió de zona durante la OOBE (13:51 con 19:51 UTC; luego UTC+1).
+- Pendiente de Timonel: causa del «Acceso denegado» (directiva/permisos sobre powershell.exe como SYSTEM o ruta) y del nombre.
