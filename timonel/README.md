@@ -120,3 +120,6 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   1.878.806.528 B (igual que la partición 1 completa); "Terminated" + "El trabajo se canceló en el panel: paro aquí. El disco
   queda a medias: vuelve a montar la imagen o instala el sistema." a ~03:43:33–35. Reinicio a los 120 s, sede sin respuesta,
   arranca el disco; `qm shutdown`. `qm config 303` enviado a Timonel (sin watchdog; 1 GB de RAM).
+- 2026-12-08 03:49–03:54 UTC: cancela-4 en la 301 (entorno aa1b679b) ✅: escrituras paradas en 1,30 GB (de 1,88) ~8 s
+  después de empezar la partición 1; texto de cancelación sin "Terminated" a ~03:50:21; reinicio a ~120 s (03:52:23).
+  `qm shutdown` sin respuesta ACPI (arrancando del disco a medias) → `qm stop`. Timonel cierra la ronda: 300, 301 y 303 apagadas.
