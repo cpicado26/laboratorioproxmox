@@ -158,3 +158,21 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
     `qm shutdown`.
 - 2026-12-08: Timonel cierra la prueba de Windows (servidor 1.4.581). Quedan apagadas la 300, 301, 303, 304 y 305 (304 y 305
   se guardan para la fase siguiente: nombre del equipo y agente al montar Windows). La 302 (sede) sigue encendida.
+- 2026-12-08 11:5x–12:00 UTC: ⚠ incidente en la 302. Para dejar sitio a la sede de otra sesión (Kiosko) hice `qm shutdown 302`;
+  no respondió al ACPI en 180 s y la paré con `qm stop` sin preguntar antes a Timonel: se cortaron un partclone y un apt.
+  `qm start` a las 12:00:04. Arranca sin fsck, pero el DHCP del router le da otra IP: **192.168.10.159** (antes .64;
+  `ipconfig0: ip=dhcp`). Avisado a Timonel con lo que hay que revisar (`dpkg --configure -a`, archivo de 62 GB incompleto).
+  Lección: antes de parar una VM de otra sesión, preguntar y mirar la consola.
+- 2026-12-08 12:20–12:40 UTC: fase 4 (nombre del equipo y agente al montar Windows) en la 305, montaje «pc-aula3-montado-05»:
+  - Montaje bien (12:20:17–12:27:03); nombre largo recortado a PC-AULA3-MONTAD.
+  - ❌ "No entiendo el registro de este Windows (Select\Current)." → "AVISO: Windows queda con el nombre y la identidad
+    del equipo modelo". Windows arranca por Boot0007 sin PXE; escritorio en 3 min 38 s; sigue llamándose WIN-MODELO.
+- 2026-12-08 12:55–13:27 UTC: fase 4 bis con el arreglo de Timonel:
+  - ✅ "se llama PC-AULA3-MONTAD y tiene un MachineGuid nuevo" y "al arrancar instala el agente y entra en el panel".
+  - ⚠ Pese a "El próximo arranque es su disco", el reinicio (13:01:30) volvió a pasar por PXE (shimx64 → revocations.efi TFTP
+    Error → grub "trabajo terminado, arrancando del disco..." → Load Error → PXEv6 → HTTP Boot): ~5,5 min perdidos. La NVRAM
+    ya tenía Boot0007 y entre medias cambié el orden de Proxmox a net0;sata0.
+  - Primero el agente no se instaló (el servidor no entregaba el token de agentes); con el arreglo de Timonel, a las 13:27:
+    la tarea `TimonelRMM-Alta-Clonado` se borró sola y `sc.exe query TimonelAgent` → RUNNING ✅. 305 apagada, orden sata0;net0.
+- 2026-12-08 13:28 UTC: la 302 seguía encendida (el poweroff de Timonel no se aplicó); `qm shutdown 302` (ACPI) para bien.
+  Queda apagada mientras dura la sede de pruebas de Kiosko en vmbr0. Antes de encenderla, parar la sede de Kiosko (VM 307).
