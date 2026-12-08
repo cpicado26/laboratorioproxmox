@@ -82,3 +82,16 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   laboratorio (`link-speed`/`link-duplex`, `ovs-appctl bond/show`, `vendor "LIO-ORG"`, sin hpwdt, VM de prueba 100).
 - L10: lista de verificación y cómo provocar en el laboratorio cada prueba de P9.
 - Inicio actualizado (referencias a L1–L10).
+
+## 2026-12-08 — Red aislada para las pruebas de Kiosko (vmbr9)
+- Motivo: la sede de Kiosko (307) y la de Timonel (302) hacen proxyDHCP en el mismo segmento (vmbr0) y
+  chocan; había que turnarse. Aprobado por el usuario.
+- `vmbr9` sin puerto físico, 10.99.0.1/24 en el host, NAT de 10.99.0.0/24 por vmbr0 (post-up/pre-down en
+  `/etc/network/interfaces`; copia en `configs/host/kiosko/interfaces-vmbr9`). Respaldo previo en `/root/interfaces.bak-*`.
+- DHCP: `dnsmasq-base` con unidad propia `kiosko-dhcp.service` y `/etc/kiosko-dhcp.conf` (solo vmbr9,
+  `port=0` sin DNS, sin opciones PXE; rango .100–.199; sede 307 reservada en 10.99.0.20).
+  No se instaló el paquete `dnsmasq` para no levantar un DNS en todas las interfaces.
+- VMs movidas a vmbr9: 307 (sede), 308, 309, 310, 311. El servidor 306 sigue en vmbr0 (192.168.10.158);
+  la sede le llega por NAT (verificado: 5080 abierto, DNS e internet OK).
+- vmbr0, vmbr1, vmbr2 y VMs 200–203 sin cambios.
+- Para deshacer: VMs de vuelta a vmbr0, `systemctl disable --now kiosko-dhcp`, quitar la estrofa vmbr9 e `ifreload -a`.

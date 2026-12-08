@@ -1,0 +1,11 @@
+[Unit]
+Description=DHCP de la red aislada Kiosko (vmbr9)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/sbin/dnsmasq --keep-in-foreground --conf-file=/etc/kiosko-dhcp.conf
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
