@@ -100,3 +100,10 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
     "Ubuntu" a ~3 min 24 s ("error: prohibited by secure boot policy." en pantalla, pero arranca con lockdown).
     Login a ~5 min 33 s del reinicio (también con ~2 min de pausa en Ubuntu).
   - Las dos apagadas con `qm shutdown`. net0 de la 301 queda con `link_down=0` explícito; sata1 sigue.
+- 2026-12-08 03:20–03:24 UTC: pruebas 5 y 6, encendidas a la vez desde la sede A:
+  - 5 (300, captura UEFI+SB) ✅: "Captura terminada: 510 MB en 4 particiones." + "El próximo arranque es su disco (sin pasar
+    por la red)." Tras el reinicio va directa a Boot0007 "Ubuntu" (shimx64.efi del disco) sin PXE/HTTP; sigue saliendo
+    "error: prohibited by secure boot policy." pero arranca con lockdown. Login a ~2 min 12 s (wait-online de la imagen).
+  - 6 (301, montaje «timonel-cancelada» a cancelar desde el panel) ⚠: no se vio cancelación; partición 1 duró ~28 s y el
+    montaje terminó completo ("Montaje terminado"), ~2 GB en sda, 0 en sdb. "trabajo terminado" y login a ~2 min 22 s.
+  - Las dos apagadas con `qm shutdown`.
