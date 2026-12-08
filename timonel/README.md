@@ -90,3 +90,13 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
     Tras el reinicio, bucle de ~9 s: "trabajo terminado" → GRUB "error: invalid signature." / "error: you need to load
     the kernel first." → SeaBIOS "Boot failed: not a bootable disk" / "No bootable device. Retrying in 1 seconds." → PXE.
     `qm stop`. sata1 sigue en la 301; boot order sin cambios.
+- 2026-12-08 03:03–03:11 UTC: prueba 4, dos montajes a la vez desde la sede A (300 → timonel-uefi-2, 301 → timonel-bios-2):
+  - 301: escribió solo en sda (sata1: 0 bytes). Enlace cortado 03:04:33–03:06:03 (`qm set 301 --net0 ...,link_down=1/0`):
+    "La red se cortó bajando partición 1 (llevaba 307 MB): reintento en 15 s..." (2 veces), siguió sola hasta
+    "Montaje terminado". "trabajo terminado, arrancando del disco..." a ~7 s; login a ~2 min 19 s (sigue la pausa de 2 min;
+    no salió la línea de cambio de MAC en netplan).
+  - 300: montaje ✅. Tras el reinicio, "trabajo terminado" y el chainloader UEFI falla ("Failed to find fs: Unsupported",
+    "start_image() returned Unsupported", "error: image not loaded."); el OVMF sigue con PXEv6/HTTP y arranca Boot0007
+    "Ubuntu" a ~3 min 24 s ("error: prohibited by secure boot policy." en pantalla, pero arranca con lockdown).
+    Login a ~5 min 33 s del reinicio (también con ~2 min de pausa en Ubuntu).
+  - Las dos apagadas con `qm shutdown`. net0 de la 301 queda con `link_down=0` explícito; sata1 sigue.
