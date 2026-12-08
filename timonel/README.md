@@ -15,7 +15,7 @@ Solo las VMs `timonel-clonado-*` se pueden borrar o reinstalar.
 
 | 303 | timonel-clonado-chica | SeaBIOS, i440fx, 1 GB RAM | BC:24:11:8D:A8:30 | `vmbr0` | SATA 2 GB vacío en `local-lvm` (caso "disco más chico que la imagen") | apagada |
 | 304 | timonel-win-modelo | OVMF + SB (pre-enrolled-keys=1), TPM v2.0, q35, **cpu host**, 2 núcleos, 4 GB | BC:24:11:B6:1D:13 | `vmbr0` | sata0 64 GB con Windows 11 Enterprise LTSC Eval 24H2 (EFI 100 MB, MSR 16 MB, C: 62000 MB, Recuperación ~3,4 GB) | apagada |
-| 305 | timonel-win-destino | igual que la 304 | BC:24:11:F7:0C:AD | `vmbr0` | sata0 80 GB vacío | apagada |
+| 305 | timonel-win-destino | igual que la 304 | BC:24:11:F7:0C:AD | `vmbr0` | sata0 80 GB (WIN-DESTINO montado) | apagada |
 | 302 | timonel-sede-pruebas | SeaBIOS · Ubuntu 24.04.5 (imagen cloud oficial, SHA256 verificado) | BC:24:11:85:0A:E5 | `vmbr0`, **DHCP → 192.168.10.64** | 80 GB virtio-scsi en `local-lvm` | encendida, arranque automático (order=3) |
 
 VM 302: 4 vCPU, 4 GB, agente QEMU (instalado por `local:snippets/timonel-sede-vendor.yaml`), usuario
@@ -138,3 +138,12 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
     reinstalación con PreventDeviceEncryption.
   - Captura WIN-MODELO ✅: 4 particiones, 5889 MB, ~8 min 40 s; "El próximo arranque es su disco"; vuelve directo a
     Windows Boot Manager y al escritorio (~2 min 25 s). `qm shutdown`.
+- 2026-12-08 06:37–07:06 UTC: montaje de «WIN-DESTINO» en la 305 (disco de 80 GB, imagen de 64 GB):
+  - Montaje de ~3 min (06:38:24–06:41:26): "La partición 3 crece hasta llenar el disco; 1 partición(es) de detrás van
+    al final", "Agrandando la partición 3...", "Montaje terminado. Listo." ✅
+  - ❌ Sale `sed: unmatched '#'` después de la partición 4 y no sale "El próximo arranque es su disco". Al reiniciar
+    vuelve a arrancar por PXE: grub dice "trabajo terminado, arrancando del disco..." pero da "Load Error" (antes:
+    TFTP error con revocations.efi). El firmware prueba PXEv6 y HTTP Boot v4/v6 antes de sata0: ~3,5 min perdidos.
+  - Windows arranca sin chkdsk ni reparaciones y entra solo como `tecnico`. Escritorio a 9 min 07 s del encendido.
+  - C: = 76,5 GB (57,4 GB libres). hostname WIN-MODELO. La partición de recuperación (3,34 GB) queda al final del disco.
+    `qm shutdown`. Informe enviado a Timonel.
