@@ -11,7 +11,7 @@ Solo las VMs `timonel-clonado-*` se pueden borrar o reinstalar.
 | VMID | Nombre | Firmware | MAC (E1000) | Red | Disco | Estado |
 |---|---|---|---|---|---|---|
 | 300 | timonel-clonado-uefi | OVMF (UEFI) + Secure Boot, claves Microsoft precargadas (`pre-enrolled-keys=1`, cert 2023) | BC:24:11:54:A2:01 | `vmbr0` (LAN 192.168.10.0/24, sin VLAN) | SATA 20 GB con la imagen cloud de Ubuntu 24.04 (GPT: p1 ext4 2,5 GB, p14 BIOS boot, p15 ESP, p16 /boot) | apagada |
-| 301 | timonel-clonado-bios | SeaBIOS | BC:24:11:70:9D:51 | `vmbr0` | sata0 40 GB en `local-lvm` (Ubuntu montado) + **sata1 48 GB vacío** (temporal, para el caso "dos discos"; se quitará) | apagada |
+| 301 | timonel-clonado-bios | SeaBIOS | BC:24:11:70:9D:51 | `vmbr0` | sata0 40 GB en `local-lvm` (Ubuntu montado; sata1 de 48 GB quitado el 2026-12-08) | apagada |
 
 | 303 | timonel-clonado-chica | SeaBIOS, i440fx, 1 GB RAM | BC:24:11:8D:A8:30 | `vmbr0` | SATA 2 GB vacío en `local-lvm` (caso "disco más chico que la imagen") | apagada |
 | 302 | timonel-sede-pruebas | SeaBIOS · Ubuntu 24.04.5 (imagen cloud oficial, SHA256 verificado) | BC:24:11:85:0A:E5 | `vmbr0`, **DHCP → 192.168.10.64** | 80 GB virtio-scsi en `local-lvm` | encendida, arranque automático (order=3) |
@@ -107,3 +107,12 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   - 6 (301, montaje «timonel-cancelada» a cancelar desde el panel) ⚠: no se vio cancelación; partición 1 duró ~28 s y el
     montaje terminó completo ("Montaje terminado"), ~2 GB en sda, 0 en sdb. "trabajo terminado" y login a ~2 min 22 s.
   - Las dos apagadas con `qm shutdown`.
+- 2026-12-08 03:34–03:40 UTC: ronda con el Linux de clonado 2026.12.08 (301, 303 y 300 seguidas):
+  - 301 (montaje cancelado desde el panel): partición 1 terminó entera (~24 s); a ~30 s salió "El trabajo se canceló en el
+    panel (o caducó): paro aquí." (código 3), sin "El disco queda a medias". Reinicio a los 120 s, la sede ya no contesta
+    ("Nothing to boot"), arranca el Ubuntu a medias: "ubuntu login:" (sin personalizar).
+  - 303 (no cabe): FALLO de tamaño; reinició a ~18 s (no 120). 1–2 "trabajo terminado" y luego la sede deja de contestar;
+    SeaBIOS sigue en bucle "No bootable device. Retrying in 1 seconds." → `qm stop`.
+  - 300 (montaje UEFI+SB): "El próximo arranque es su disco (sin pasar por la red)." y reinicio directo a Boot0007 Ubuntu;
+    login a ~2 min 10 s.
+  - Las tres apagadas. **sata1 de la 301 quitado** (`qm disk unlink 301 --idlist sata1 --force`, volumen borrado).
