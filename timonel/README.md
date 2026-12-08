@@ -123,3 +123,4 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - 2026-12-08 03:49–03:54 UTC: cancela-4 en la 301 (entorno aa1b679b) ✅: escrituras paradas en 1,30 GB (de 1,88) ~8 s
   después de empezar la partición 1; texto de cancelación sin "Terminated" a ~03:50:21; reinicio a ~120 s (03:52:23).
   `qm shutdown` sin respuesta ACPI (arrancando del disco a medias) → `qm stop`. Timonel cierra la ronda: 300, 301 y 303 apagadas.
+- 2026-12-08: Timonel cierra la ronda; todo publicado en el servidor 1.4.580. 300, 301 y 303 apagadas; 302 (sede) encendida.
