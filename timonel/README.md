@@ -227,3 +227,6 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   agente 1.4.144 Running, tarea TimonelRMM-Alta-Clonado borrada sola, UnattendFile = Panther\Timonel-unattend.xml,
   sin detecciones de Defender. Pendientes menores: codificación del log (sale mal en cp850) y SetupComplete.cmd que
   llama a un .cmd que ya no existe.
+- 2026-12-08 23:25 UTC — Timonel da el trabajo por cerrado (registro en cp850 y SetupComplete.cmd arreglados en la
+  1.4.583). Laboratorio de la 302 desmontado por Timonel; la 302 queda libre. 304 y 305 apagadas. Ojo: la 304 conserva
+  BootNext a su disco y `reboot: 0`.
