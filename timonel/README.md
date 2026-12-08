@@ -11,8 +11,9 @@ Solo las VMs `timonel-clonado-*` se pueden borrar o reinstalar.
 | VMID | Nombre | Firmware | MAC (E1000) | Red | Disco | Estado |
 |---|---|---|---|---|---|---|
 | 300 | timonel-clonado-uefi | OVMF (UEFI) + Secure Boot, claves Microsoft precargadas (`pre-enrolled-keys=1`, cert 2023) | BC:24:11:54:A2:01 | `vmbr0` (LAN 192.168.10.0/24, sin VLAN) | SATA 20 GB con la imagen cloud de Ubuntu 24.04 (GPT: p1 ext4 2,5 GB, p14 BIOS boot, p15 ESP, p16 /boot) | apagada |
-| 301 | timonel-clonado-bios | SeaBIOS | BC:24:11:70:9D:51 | `vmbr0` | SATA 40 GB vacío en `local-lvm` | apagada |
+| 301 | timonel-clonado-bios | SeaBIOS | BC:24:11:70:9D:51 | `vmbr0` | sata0 40 GB en `local-lvm` (Ubuntu montado) + **sata1 48 GB vacío** (temporal, para el caso "dos discos"; se quitará) | apagada |
 
+| 303 | timonel-clonado-chica | SeaBIOS, i440fx, 1 GB RAM | BC:24:11:8D:A8:30 | `vmbr0` | SATA 2 GB vacío en `local-lvm` (caso "disco más chico que la imagen") | apagada |
 | 302 | timonel-sede-pruebas | SeaBIOS · Ubuntu 24.04.5 (imagen cloud oficial, SHA256 verificado) | BC:24:11:85:0A:E5 | `vmbr0`, **DHCP → 192.168.10.64** | 80 GB virtio-scsi en `local-lvm` | encendida, arranque automático (order=3) |
 
 VM 302: 4 vCPU, 4 GB, agente QEMU (instalado por `local:snippets/timonel-sede-vendor.yaml`), usuario
@@ -76,3 +77,8 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   disco 42 GB, sda1/15/16 restauradas, "nombre «timonel-clonado-bios», machine-id y claves SSH nuevas". Ubuntu llega a
   "timonel-clonado-bios login:"; `qm shutdown` limpio. 300 y 301 apagadas, 302 encendida.
 - 2026-12-07: Timonel cierra la prueba de la versión 1.4.579 (ya desplegada). 300 y 301 quedan apagadas. Pendientes suyos: mensajes de sfdisk en inglés en pantalla y aviso PXE-E16 tras la captura (normal: el trabajo ya se cerró).
+- 2026-12-08 02:41–02:50 UTC: prueba 1, montaje en la 300 (UEFI + Secure Boot) desde la sede A ✅: IP .130, disco 21 GB,
+  4 particiones + "Agrandando la partición 1". Tras el reinicio el OVMF prueba PXEv4, PXEv6, HTTPv4 y HTTPv6 (~4 min) y
+  arranca del disco: "timonel-uefi-montada login:". mokutil no se pudo (sin credenciales). `qm shutdown` limpio.
+- 2026-12-08 ~03:00 UTC: preparativos pedidos por Timonel: VM 303 `timonel-clonado-chica` (disco 2 GB) y sata1 48 GB en la 301.
+  Ninguna encendida.
