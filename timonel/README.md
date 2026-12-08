@@ -204,3 +204,15 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   - `TimonelAgent` no instalado (ERROR 1060).
   - El reloj de la VM cambió de zona durante la OOBE (13:51 con 19:51 UTC; luego UTC+1).
 - Pendiente de Timonel: causa del «Acceso denegado» (directiva/permisos sobre powershell.exe como SYSTEM o ruta) y del nombre.
+- **Causa del «Acceso denegado»** (pruebas como SYSTEM con tareas de prueba, ya borradas):
+  - PowerShell como SYSTEM arranca bien; descargar `boot.ps1` a archivo funciona (la 302 recibe la petición).
+  - `irm … | iex` → rc=5 «Acceso denegado.»: **Microsoft Defender** lo bloquea como `Trojan:Win32/Commando.B!ml`
+    (CmdLine `powershell.exe -NoProfile -ExecutionPolicy Bypass -Command irm 'http://…/boot.ps1' | iex`, usuario SYSTEM).
+    Smart App Control en «Eval», sin bloqueos de CodeIntegrity, ACL de powershell.exe normales.
+  - Arreglo probado (prueba4): `curl.exe -fsS -o C:\Windows\Setup\Scripts\Timonel-Alta.ps1 http://…/boot.ps1` +
+    `powershell -NoProfile -ExecutionPolicy Bypass -File …\Timonel-Alta.ps1` → agente 1.4.144 instalado, servicio Running,
+    puesto DESKTOP-MEI1JIU dado de alta («Windows reinstalado: reconocido por su hardware, MachineGuid renovado»). Sin detecciones.
+  - Ojo: `Timonel-Alta.cmd` sale por `if errorlevel 1 exit /b 1` antes del `sc query`, así que la tarea vieja no se borra
+    sola aunque el agente ya esté: comprobar el servicio primero.
+- Nombre: tras Sysprep Windows no usa el `Panther\unattend.xml` de la instalación; Timonel registrará su propio archivo
+  en `HKLM\SYSTEM\Setup\UnattendFile`.
