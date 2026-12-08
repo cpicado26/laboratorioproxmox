@@ -80,5 +80,13 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - 2026-12-08 02:41–02:50 UTC: prueba 1, montaje en la 300 (UEFI + Secure Boot) desde la sede A ✅: IP .130, disco 21 GB,
   4 particiones + "Agrandando la partición 1". Tras el reinicio el OVMF prueba PXEv4, PXEv6, HTTPv4 y HTTPv6 (~4 min) y
   arranca del disco: "timonel-uefi-montada login:". mokutil no se pudo (sin credenciales). `qm shutdown` limpio.
-- 2026-12-08 ~03:00 UTC: preparativos pedidos por Timonel: VM 303 `timonel-clonado-chica` (disco 2 GB) y sata1 48 GB en la 301.
+- 2026-12-08 ~02:52 UTC: preparativos pedidos por Timonel: VM 303 `timonel-clonado-chica` (disco 2 GB) y sata1 48 GB en la 301.
   Ninguna encendida.
+- 2026-12-08 02:54–03:00 UTC: pruebas 2 y 3 (deben fallar sin escribir) ✅, sede A, encendidas a la vez:
+  - 301 (2 discos): "FALLO: Hay varios discos donde cabe la imagen (/dev/sda /dev/sdb ) ... no toco ninguno" (código 2).
+    Tras el reinicio: "TimonelRMM: trabajo terminado, arrancando del disco..." a ~10 s, Ubuntu desde sata0,
+    "timonel-clonado-bios login:" a ~2 min 18 s (pausa de ~2 min dentro de Ubuntu). `qm shutdown`.
+  - 303 (disco 2 GB): "FALLO: Ningún disco interno es bastante grande: la imagen necesita 3 GB y el mayor tiene 2 GB."
+    Tras el reinicio, bucle de ~9 s: "trabajo terminado" → GRUB "error: invalid signature." / "error: you need to load
+    the kernel first." → SeaBIOS "Boot failed: not a bootable disk" / "No bootable device. Retrying in 1 seconds." → PXE.
+    `qm stop`. sata1 sigue en la 301; boot order sin cambios.
