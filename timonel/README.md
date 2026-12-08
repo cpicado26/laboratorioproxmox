@@ -147,3 +147,12 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   - Windows arranca sin chkdsk ni reparaciones y entra solo como `tecnico`. Escritorio a 9 min 07 s del encendido.
   - C: = 76,5 GB (57,4 GB libres). hostname WIN-MODELO. La partición de recuperación (3,34 GB) queda al final del disco.
     `qm shutdown`. Informe enviado a Timonel.
+- 2026-12-08 07:07–07:15 UTC: «WIN-DESTINO-2» en la 305 con el arreglo de Timonel (entorno 4bf855fd…), con NVRAM limpia:
+  efidisk0 borrado y creado de nuevo (`qm set 305 --delete efidisk0`, borrar el unused, `--efidisk0
+  local-lvm:1,efitype=4m,pre-enrolled-keys=1,ms-cert=2023k`).
+  - Sin `sed`; salen "Arranque: entrada «Windows» creada en el firmware para /dev/sda." y "El próximo arranque es su
+    disco (sin pasar por la red)." ✅ Montaje ~2,5 min.
+  - Al reiniciar arranca directamente Boot0007 "Windows" (bootmgfw.efi), sin PXE. Escritorio 1 min 13 s después del
+    reinicio (5 min 05 s desde el encendido). Sin chkdsk ni reparaciones.
+  - `reagentc /info` (PowerShell como administrador): Windows RE Enabled en partition4. C: 76,55 GB. hostname WIN-MODELO.
+    `qm shutdown`.
