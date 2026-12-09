@@ -114,3 +114,22 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
 - Revertido y comprobado: FORWARD sin reglas añadidas, MASQUERADE de 10.99.0.0/24 presente, kiosko-dhcp.conf idéntico a
   configs/host/kiosko/kiosko-dhcp.conf; la sede vuelve a llegar a internet y las VMs arrancan desde la sede.
 - Disco de la VM 309 ampliado de 40 a 64 GB (para restaurar una imagen de la 310).
+
+## 2026-12-09 — Servidor de AWS simulado para estudiar certificaciones (VM 312 `aws-sim`)
+
+- Aprobado por el usuario: plan `docs/aws-simulado-plan.md` + MinIO, IP fija 192.168.10.80 (libre: sin respuesta ARP).
+  Prioridad del usuario: **entrenar para certificaciones**. Manual de uso y plan de estudio: `docs/aws-simulado.md`.
+- VM 312: Ubuntu 24.04 cloud image, 4 vCPU, 12 GB, 64 GB en local-lvm, vmbr0, `onboot 0`, usuario `aws` (llave de prox01).
+- Docker + `configs/aws-sim/docker-compose.yml` en `/opt/aws-sim`: LocalStack 4.14 (:4566) y RustFS 1.0.7 (:9000 S3, :9001 consola).
+  Claves de RustFS en `secretos/aws-sim.env` (fuera de git). aws-cli v2, terraform, awslocal, tflocal.
+- Problemas:
+  - `--ciuser admin` no crea el usuario (Ubuntu ya tiene un grupo `admin`) → SSH rechaza la llave. Cambiar `ciuser` después no
+    basta: se recreó la VM con `aws`.
+  - LocalStack `latest` (2026.11) exige auth token → se fija la 4.14, última Community sin cuenta.
+  - MinIO ya no publica imágenes (Docker Hub/quay) → RustFS.
+  - Lambda "timed out during startup" (arranque en frío > 20 s en la VM) → `LAMBDA_RUNTIME_ENVIRONMENT_TIMEOUT=60`.
+  - LocalStack tarda 2–3 min en estar listo tras arrancar la VM.
+- Verificado: S3, IAM, SQS, SNS, DynamoDB, EC2 (simulado), Lambda, CloudFormation, Terraform; prácticas 01–03 en `~/practicas`;
+  RustFS conserva datos tras reiniciar la VM; acceso desde prox01 por la LAN.
+- Sin cambios en red/DHCP del host ni en otras VMs.
+- Deshacer: `qm shutdown 312 && qm destroy 312 --purge`; borrar `/var/lib/vz/template/iso/noble-server-cloudimg-amd64.img`.

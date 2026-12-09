@@ -1,0 +1,29 @@
+# SAA: VPC en 2 zonas con subredes públicas y privadas.
+# Desplegar:  aws cloudformation deploy --stack-name vpc-lab --template-file vpc.yml
+# Ver:        aws cloudformation describe-stacks --stack-name vpc-lab --query "Stacks[0].Outputs"
+# Borrar:     aws cloudformation delete-stack --stack-name vpc-lab
+Parameters:
+  Cidr: { Type: String, Default: 10.0.0.0/16 }
+Resources:
+  Vpc: { Type: AWS::EC2::VPC, Properties: { CidrBlock: !Ref Cidr, EnableDnsHostnames: true, EnableDnsSupport: true } }
+  Igw: { Type: AWS::EC2::InternetGateway }
+  IgwAttach: { Type: AWS::EC2::VPCGatewayAttachment, Properties: { VpcId: !Ref Vpc, InternetGatewayId: !Ref Igw } }
+  PublicA:  { Type: AWS::EC2::Subnet, Properties: { VpcId: !Ref Vpc, CidrBlock: 10.0.1.0/24,  AvailabilityZone: us-east-1a, MapPublicIpOnLaunch: true } }
+  PublicB:  { Type: AWS::EC2::Subnet, Properties: { VpcId: !Ref Vpc, CidrBlock: 10.0.2.0/24,  AvailabilityZone: us-east-1b, MapPublicIpOnLaunch: true } }
+  PrivateA: { Type: AWS::EC2::Subnet, Properties: { VpcId: !Ref Vpc, CidrBlock: 10.0.11.0/24, AvailabilityZone: us-east-1a } }
+  PrivateB: { Type: AWS::EC2::Subnet, Properties: { VpcId: !Ref Vpc, CidrBlock: 10.0.12.0/24, AvailabilityZone: us-east-1b } }
+  PublicRt: { Type: AWS::EC2::RouteTable, Properties: { VpcId: !Ref Vpc } }
+  DefaultRoute: { Type: AWS::EC2::Route, DependsOn: IgwAttach, Properties: { RouteTableId: !Ref PublicRt, DestinationCidrBlock: 0.0.0.0/0, GatewayId: !Ref Igw } }
+  PubAssocA: { Type: AWS::EC2::SubnetRouteTableAssociation, Properties: { SubnetId: !Ref PublicA, RouteTableId: !Ref PublicRt } }
+  PubAssocB: { Type: AWS::EC2::SubnetRouteTableAssociation, Properties: { SubnetId: !Ref PublicB, RouteTableId: !Ref PublicRt } }
+  WebSg:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: HTTP desde internet
+      VpcId: !Ref Vpc
+      SecurityGroupIngress: [ { IpProtocol: tcp, FromPort: 80, ToPort: 80, CidrIp: 0.0.0.0/0 } ]
+Outputs:
+  VpcId: { Value: !Ref Vpc }
+  PublicSubnets: { Value: !Join [",", [!Ref PublicA, !Ref PublicB]] }
+  PrivateSubnets: { Value: !Join [",", [!Ref PrivateA, !Ref PrivateB]] }
+# Ejercicio: añade un NAT Gateway en PublicA y una tabla de rutas privada que lo use.

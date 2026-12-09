@@ -1,0 +1,45 @@
+# VM 312 aws-sim (192.168.10.80) — simulador de AWS para estudiar certificaciones.
+# Va en /opt/aws-sim/docker-compose.yml; las claves de RustFS van en /opt/aws-sim/.env (NO en git).
+#   Arrancar:  cd /opt/aws-sim && docker compose up -d
+#   Ver:       docker compose ps   /   docker compose logs -f localstack
+#   Reiniciar LocalStack desde cero (borra todo lo creado en él): docker compose restart localstack
+services:
+  localstack:
+    # 4.14 = última versión Community que funciona SIN cuenta/token (desde 2026 "latest" exige LOCALSTACK_AUTH_TOKEN).
+    image: localstack/localstack:4.14
+    container_name: localstack
+    restart: unless-stopped
+    ports:
+      - "4566:4566"            # puerta única de todas las APIs de AWS (S3, IAM, EC2, Lambda, SQS...)
+      - "4510-4559:4510-4559"  # puertos que algunos servicios abren aparte (OpenSearch, etc.)
+    environment:
+      - DEBUG=0
+      - LOCALSTACK_HOST=192.168.10.80:4566   # nombre que LocalStack pone en las URLs que devuelve (p. ej. colas SQS)
+      - LAMBDA_DOCKER_NETWORK=aws-sim         # las funciones Lambda corren como contenedores en esta red
+      - LAMBDA_RUNTIME_ENVIRONMENT_TIMEOUT=60 # s para arrancar una Lambda en frío (20 por defecto: no alcanza en la VM)
+    volumes:
+      - ./localstack:/var/lib/localstack
+      - /var/run/docker.sock:/var/run/docker.sock   # necesario para ejecutar Lambdas
+    networks: [aws-sim]
+
+  rustfs:
+    # Reemplazo de MinIO (MinIO dejó de publicar imágenes Docker). S3 compatible y PERSISTENTE, con consola web.
+    image: rustfs/rustfs:1.0.7
+    container_name: rustfs
+    restart: unless-stopped
+    ports:
+      - "9000:9000"   # API S3  (endpoint http://192.168.10.80:9000)
+      - "9001:9001"   # consola web (http://192.168.10.80:9001)
+    environment:
+      - RUSTFS_ACCESS_KEY=${RUSTFS_ACCESS_KEY}
+      - RUSTFS_SECRET_KEY=${RUSTFS_SECRET_KEY}
+      - RUSTFS_CONSOLE_ENABLE=true
+      - RUSTFS_ADDRESS=:9000
+      - RUSTFS_CONSOLE_ADDRESS=:9001
+    volumes:
+      - ./rustfs-data:/data   # dueño uid 10001 (usuario rustfs del contenedor)
+    networks: [aws-sim]
+
+networks:
+  aws-sim:
+    name: aws-sim
