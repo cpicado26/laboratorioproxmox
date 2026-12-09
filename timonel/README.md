@@ -230,3 +230,12 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - 2026-12-08 23:25 UTC — Timonel da el trabajo por cerrado (registro en cp850 y SetupComplete.cmd arreglados en la
   1.4.583). Laboratorio de la 302 desmontado por Timonel; la 302 queda libre. 304 y 305 apagadas. Ojo: la 304 conserva
   BootNext a su disco y `reboot: 0`.
+- 2026-12-09 — Timonel retoma pruebas (captura con BootNext del agente). 305 encendida desde su disco; el servicio
+  TimonelAgent 1.4.144 no arrancaba (SCM 7009/7000: el exe tarda ~2 min en arrancar con el HDD del host saturado, el
+  SCM espera 30–45 s). Arrancado a mano en modo `--console`, se actualizó solo a 1.4.145 (msiexec). Primera captura:
+  Windows Update instaló parches en el reinicio (~65 min); arrancó por red (shimx64.efi desde 192.168.10.176) y la
+  captura falló («No se pudo encoger…» por pipefail y «La sede no aceptó la partición 3 (000)» por espera corta);
+  Timonel lo arregló. La 302 tiene ahora 192.168.10.176.
+- 2026-12-09 20:33 UTC — `qm set 305 --boot order=sata0;net0` (antes `order=net0;sata0`), a pedido de Timonel, para
+  probar que el BootNext del agente arranca por red aunque el disco vaya primero.
+  Deshacer: `qm set 305 --boot 'order=net0;sata0'`.
