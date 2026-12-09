@@ -239,3 +239,11 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - 2026-12-09 20:33 UTC — `qm set 305 --boot order=sata0;net0` (antes `order=net0;sata0`), a pedido de Timonel, para
   probar que el BootNext del agente arranca por red aunque el disco vaya primero.
   Deshacer: `qm set 305 --boot 'order=net0;sata0'`.
+- 2026-12-09 21:28 UTC — Segunda captura de la 305 correcta (BootNext del agente funciona con el disco primero):
+  encoge sda3 a 28146 MB mientras captura (~28 min con el HDD saturado), la devuelve a su tamaño (~5 min), captura
+  sda4 y reinicia a Windows (un Windows sin Sysprep vuelve a su disco; solo el generalizado se apaga).
+- 2026-12-09 21:30 UTC — Montaje en la 300 con disco de 20 GB: se niega sin escribir («FALLO: Ningún disco interno es
+  bastante grande: la imagen necesita 33 GB y el mayor tiene 21 GB.», código 2) y reinicia a los 120 s.
+  Después, a pedido de Timonel, `qm resize 300 sata0 40G` (antes 20G). El disco de la 300 es de pruebas y el
+  montaje lo borra. Deshacer: un LV no se encoge sin riesgo; para volver a 20 GB, `qm set 300 --delete sata0`,
+  borrar el unused y crear uno nuevo `qm set 300 --sata0 local-lvm:20`.
