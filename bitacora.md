@@ -105,3 +105,12 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   C:\Recovery\WindowsRE). C: = 127,9 GB, 82 GB libres. Datos de Kiosko sin tocar.
 - Deshacer: no se puede encoger el disco de la VM de forma segura; si hiciera falta, reducir C: con Resize-Partition y
   dejarlo así (el espacio sobrante en el thin pool no se usa).
+
+## 2026-12-09 — Pruebas de red para Kiosko en vmbr9 (temporales, revertidas)
+
+- 00:28–00:52 UTC: sin internet para 10.99.0.0/24 salvo la LAN (`iptables -I FORWARD 1 -s 10.99.0.0/24 ! -d 192.168.10.0/24 -j REJECT`, comentario KIOSKO-SIN-INTERNET).
+- 00:52–00:55 UTC: NAT cortado del todo (MASQUERADE quitado y `REJECT` de todo 10.99.0.0/24, comentario KIOSKO-SIN-NAT).
+- 00:55–00:58 UTC: `dhcp-boot=pxelinux.0,,10.99.0.1` en /etc/kiosko-dhcp.conf (simula un router con opciones PXE).
+- Revertido y comprobado: FORWARD sin reglas añadidas, MASQUERADE de 10.99.0.0/24 presente, kiosko-dhcp.conf idéntico a
+  configs/host/kiosko/kiosko-dhcp.conf; la sede vuelve a llegar a internet y las VMs arrancan desde la sede.
+- Disco de la VM 309 ampliado de 40 a 64 GB (para restaurar una imagen de la 310).
