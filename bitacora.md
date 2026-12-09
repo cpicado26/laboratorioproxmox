@@ -133,3 +133,12 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   RustFS conserva datos tras reiniciar la VM; acceso desde prox01 por la LAN.
 - Sin cambios en red/DHCP del host ni en otras VMs.
 - Deshacer: `qm shutdown 312 && qm destroy 312 --purge`; borrar `/var/lib/vz/template/iso/noble-server-cloudimg-amd64.img`.
+
+## 2026-12-09 — Kiosko 3.11.301: disco temporal de 40 GB en la VM 309 (prueba B)
+- 309 (Windows UEFI de pruebas de Kiosko) apagada. Su disco `sata0` (`vm-309-disk-1`, 64 GB) se desconecta y queda
+  como `unused0` (no se borra). Nuevo `sata0` vacío de 40 GB (`vm-309-disk-2`) para restaurar en un disco menor.
+  Orden de arranque `net0;sata0` (sin cambios).
+- Deshacer (al acabar las pruebas): `qm set 309 --delete sata0` (deja `vm-309-disk-2` como unused),
+  `qm set 309 --sata0 local-lvm:vm-309-disk-1` y borrar el temporal con `pvesm free local-lvm:vm-309-disk-2`
+  (o `qm set 309 --delete unusedN` según quede numerado).
+- Sin cambios en red/DHCP del host ni en otras VMs.
