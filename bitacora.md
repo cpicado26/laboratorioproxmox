@@ -152,3 +152,25 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   than source(65012 MB)…»). 309 queda con el disco de 40 GB vacío, en la consola de Linux. Avisado a Kiosko.
 - 2026-12-10 ~00:40 UTC: Windows Update reinició solo la 306 (servidor Kiosko) y la API dejó de contestar.
   Pendiente para el usuario: decidir si pausar Windows Update en la 306 mientras duren las pruebas.
+
+## 2026-12-10 — Entorno híbrido para estudiar Azure AZ-104 (VMs 313 `azure-dc` y 314 `azure-tools`)
+
+- Plan aprobado: `docs/azure-practica-plan.md`. Manual y plan de estudio: `docs/azure-practica.md`.
+- **Simulación Proxmox + MSA apagada** para liberar RAM (pedido del usuario): 201 y 203 por ACPI; 202 no respondió en 5 min
+  (sola y sin quórum) → `qm stop 202` (aprobado por el usuario); luego 200. `onboot 0` en 200–203. Antes de apagarlos, los
+  nodos ya no respondían por red (172.24.42.11–13 sin ping): revisar el clúster al volver a encenderlo.
+- VM 314 `azure-tools` (192.168.10.82, Ubuntu 24.04, usuario `azure`): az CLI 2.94, Bicep 0.49, PowerShell 7.7 + Az 17.1,
+  Terraform 1.17, azcopy 10.34, kubectl 1.37.
+- VM 313 `azure-dc` (192.168.10.81): Windows Server 2025 Standard Evaluation (180 días), instalación desatendida
+  (`configs/azure-dc/`), bosque `lab.local` (NetBIOS LAB), DNS con reenviadores 1.1.1.1/8.8.8.8, OU=Empresa con 3 grupos y
+  5 usuarios. Claves en `secretos/azure-dc.txt`. Acceso: `ssh Administrator@192.168.10.81` (llave de prox01).
+- Problemas:
+  - `local-lvm` (sda, HDD SMR compartido, 78 % ocupado) → ~60 ms por escritura; instalación de 3–4 h. Disco movido en caliente
+    a `lab-hdd` (sdb, libre) → ~1 ms. `cache=unsafe` solo durante la instalación, quitado con arranque en frío.
+  - Al recrear el disco se perdió `sata0` del orden de arranque → corregido antes de que avanzara la instalación.
+  - Red identificada como Pública → regla de OpenSSH cerrada; se entró por WinRM desde la 314 (pywinrm en venv) y se arregló.
+  - ADWS tarda unos minutos tras arrancar: el primer intento de `datos-ejemplo.ps1` falló; el segundo bien.
+- Borradas: ISO de respuestas (tenía la contraseña) y la ISO original de Windows; queda `ws2025-eval-en-us-noprompt.iso`.
+- Verificado: dominio y servicios (NTDS, DNS, ADWS, Netlogon) en marcha; SRV `_ldap._tcp.lab.local` resuelve desde la 314;
+  el DC resuelve internet; licencia de evaluación 180 días.
+- Deshacer: `qm destroy 313 --purge`, `qm destroy 314 --purge`; encender 200, esperar 30 s, encender 201–203.
