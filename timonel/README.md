@@ -260,3 +260,8 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - `C:\ProgramData\TimonelRMM\service.log` termina en «TimonelService parando» (07:19 UTC), sin arranque posterior.
 - **Fallo de seguridad**: la acción `user-password` registra en `service.log` el valor de `DefaultPassword` (Winlogon) en texto plano. Hay que enmascarar ese valor en el log y cambiar esa contraseña. Avisado a Timonel; la contraseña no se copió a ningún sitio.
 - Cambios: ninguno salvo cerrar el popup de `\\srv\perfiles` (Esc) y abrir una ventana cmd. Deshacer: cerrar la ventana cmd.
+
+### 2026-12-10 08:01 UTC — 300 y 305: reinicio forzado
+- A petición de Timonel: en 305 `C:\Windows\Temp\Timonel-Agent-install.log` no existe. Cerrado cmd con `exit`.
+- `qm reboot 300/305 --timeout 180` → «VM quit/powerdown failed - got timeout» (no apagaron por ACPI en 3 min) → `qm reset 300` y `qm reset 305` a las 08:01:43 UTC.
+- Sin cambios de configuración (300 sigue `boot: order=net0;sata0`). Deshacer: no aplica.
