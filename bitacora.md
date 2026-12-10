@@ -142,3 +142,13 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   `qm set 309 --sata0 local-lvm:vm-309-disk-1` y borrar el temporal con `pvesm free local-lvm:vm-309-disk-2`
   (o `qm set 309 --delete unusedN` según quede numerado).
 - Sin cambios en red/DHCP del host ni en otras VMs.
+
+## 2026-12-09/10 — Kiosko 3.11.302/303: servidor 306 y sede 307 actualizados; prueba A bien, B falla
+- 306: KioskoServer 3.11.302 (21:15 UTC) y luego 3.11.303 (21:20 UTC) con `Install-Server.ps1 -SkipRuntimeCheck`.
+  Sede 307: 3.11.302 a mano (había que parar los procesos de C:\Kiosko\server para poder descomprimir).
+  Deshacer: volver a instalar el zip anterior (3.11.301) con el mismo script; los zips están en `secretos/kiosko`.
+- A (clonar 310 → imagen «disco-uefi-310-303», 19,99 GB): OK; 310 vuelve a Windows con 62000/3418 MB.
+- B (restaurar en 309 de 40 GB): falla dos veces: partclone se niega («Target partition size(39242 MB) is smaller
+  than source(65012 MB)…»). 309 queda con el disco de 40 GB vacío, en la consola de Linux. Avisado a Kiosko.
+- 2026-12-10 ~00:40 UTC: Windows Update reinició solo la 306 (servidor Kiosko) y la API dejó de contestar.
+  Pendiente para el usuario: decidir si pausar Windows Update en la 306 mientras duren las pruebas.
