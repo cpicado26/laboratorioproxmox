@@ -293,3 +293,10 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   `irm <este enlace> | iex` en PowerShell de administrador. Hecho así → msiexec 1603. Timonel-Agent-install.log: «FALLO: El servidor está en
   http:// … el agente no habla en claro … agrega -AllowInsecureHttp (ALLOWINSECUREHTTP=1 en el MSI)». El script generado no pasa ese parámetro.
 - `qm reboot 315` (13:28 UTC, apagó por ACPI).
+
+### 2026-12-10 16:31–16:42 UTC — 315: alta desde cero con la «Opción 1: un clic» ✅
+- Enlace nuevo de Timonel (válido 48 h). La página ya explica la Opción 1 (Instalar-Timonel.cmd) y la 2 (`irm … | iex`), con aviso de http://.
+- Pasos de técnico en Edge: «Descargar Instalar-Timonel.cmd» → Edge: «Instalar-Timonel.cmd podría dañar el dispositivo. ¿Desea conservarlo de todos modos?» → Conservar →
+  abrir → Windows «Advertencia de seguridad de Abrir archivo · Publicador desconocido» → Ejecutar → UAC (Windows PowerShell) → Sí.
+- Ventana azul: descarga 1.4.147, AVISO http, msiexec /qn, «Servicio TimonelAgent: Running», «OK: el puesto 'PC-LIMPIO-315' está dado de alta y conectado a http://192.168.10.176:5198…».
+- Desde la consola de Proxmox los dos primeros intentos de «Ejecutar» no dieron ventana: el UAC tarda y mis teclas siguientes lo cancelaban; al tercero (sin tocar nada) apareció.
