@@ -265,3 +265,10 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - A petición de Timonel: en 305 `C:\Windows\Temp\Timonel-Agent-install.log` no existe. Cerrado cmd con `exit`.
 - `qm reboot 300/305 --timeout 180` → «VM quit/powerdown failed - got timeout» (no apagaron por ACPI en 3 min) → `qm reset 300` y `qm reset 305` a las 08:01:43 UTC.
 - Sin cambios de configuración (300 sigue `boot: order=net0;sata0`). Deshacer: no aplica.
+
+### 2026-12-10 08:24 UTC — 305: ServicesPipeTimeout = 180 s
+- A petición de Timonel, en un cmd de administrador en 305 (la sesión «prueba» es admin: el UAC solo pide «Sí»):
+  `reg add HKLM\SYSTEM\CurrentControlSet\Control /v ServicesPipeTimeout /t REG_DWORD /d 180000 /f` → OK; `sc start TimonelAgent` → START_PENDING y a los ~40 s RUNNING.
+- El SCM daba el agente por caído a los 30 s con el disco lento; con 180 s arranca. El cambio del timeout surte efecto completo en el próximo reinicio.
+- Deshacer: `reg delete HKLM\SYSTEM\CurrentControlSet\Control /v ServicesPipeTimeout /f` y reiniciar.
+- 300: sin cambios (no hay sesión abierta).
