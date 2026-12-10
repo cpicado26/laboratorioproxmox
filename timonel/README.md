@@ -16,6 +16,7 @@ Solo las VMs `timonel-clonado-*` se pueden borrar o reinstalar.
 | 303 | timonel-clonado-chica | SeaBIOS, i440fx, 1 GB RAM | BC:24:11:8D:A8:30 | `vmbr0` | SATA 2 GB vacío en `local-lvm` (caso "disco más chico que la imagen") | apagada |
 | 304 | timonel-win-modelo | OVMF + SB (pre-enrolled-keys=1), TPM v2.0, q35, **cpu host**, 2 núcleos, 4 GB | BC:24:11:B6:1D:13 | `vmbr0` | sata0 64 GB con Windows 11 Enterprise LTSC Eval 24H2 (EFI 100 MB, MSR 16 MB, C: 62000 MB, Recuperación ~3,4 GB) | apagada |
 | 305 | timonel-win-destino | igual que la 304 | BC:24:11:F7:0C:AD | `vmbr0` | sata0 80 GB (WIN-DESTINO montado) | apagada |
+| 315 | timonel-win-limpio | Win11 LTSC limpio (alta desde cero) | BC:24:11:24:37:D3 | `vmbr0` | sata0 64 GB en lab-hdd | instalando |
 | 302 | timonel-sede-pruebas | SeaBIOS · Ubuntu 24.04.5 (imagen cloud oficial, SHA256 verificado) | BC:24:11:85:0A:E5 | `vmbr0`, **DHCP → 192.168.10.64** | 80 GB virtio-scsi en `local-lvm` | encendida, arranque automático (order=3) |
 
 VM 302: 4 vCPU, 4 GB, agente QEMU (instalado por `local:snippets/timonel-sede-vendor.yaml`), usuario
@@ -272,3 +273,11 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - El SCM daba el agente por caído a los 30 s con el disco lento; con 180 s arranca. El cambio del timeout surte efecto completo en el próximo reinicio.
 - Deshacer: `reg delete HKLM\SYSTEM\CurrentControlSet\Control /v ServicesPipeTimeout /f` y reiniciar.
 - 300: sin cambios (no hay sesión abierta).
+
+### 2026-12-10 12:48 UTC — VM 315 timonel-win-limpio (Windows 11 limpio, sin agente) y reset de la 300
+- Pedido por Timonel como «313», pero la 313 ya es `azure-dc` de otra sesión → se usa la **315**.
+- Creación:
+  `qm create 315 --name timonel-win-limpio --ostype win11 --machine q35 --bios ovmf --cpu host --cores 2 --memory 4096 --balloon 0 --agent 0 --efidisk0 lab-hdd:1,efitype=4m,pre-enrolled-keys=1 --tpmstate0 lab-hdd:1,version=v2.0 --sata0 lab-hdd:60,discard=on,ssd=1 --net0 e1000,bridge=vmbr0 --ide2 local:iso/win11-ltsc-eval-es-es-noprompt.iso,media=cdrom --ide3 local:iso/autounattend-timonel.iso,media=cdrom --boot 'order=sata0;ide2;net0'`
+- Con 60 GB la instalación se paró en «Seleccionar ubicación»: `autounattend-timonel.iso` crea una partición Windows fija de 62000 MB más la de recuperación, y necesita ≥ 64 GB. → `qm stop 315; qm resize 315 sata0 64G; qm start 315` (12:50 UTC).
+- `qm reset 300` a las 12:49 UTC (Timonel: su tarea arranca el servicio a los 3 y 10 min).
+- Deshacer la 315: `qm stop 315 && qm destroy 315 --purge`.
