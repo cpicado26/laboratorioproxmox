@@ -281,3 +281,15 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - Con 60 GB la instalación se paró en «Seleccionar ubicación»: `autounattend-timonel.iso` crea una partición Windows fija de 62000 MB más la de recuperación, y necesita ≥ 64 GB. → `qm stop 315; qm resize 315 sata0 64G; qm start 315` (12:50 UTC).
 - `qm reset 300` a las 12:49 UTC (Timonel: su tarea arranca el servicio a los 3 y 10 min).
 - Deshacer la 315: `qm stop 315 && qm destroy 315 --purge`.
+
+### 2026-12-10 13:08–13:28 UTC — 315: alta del agente desde cero (falla por http sin ALLOWINSECUREHTTP)
+- El autounattend de Timonel (modelo de captura) apagó la 315 al terminar (`shutdown /s /t 60`, nombre WIN-MODELO, autologon «tecnico»).
+  Quitadas las ISOs: `qm set 315 --ide2 none,media=cdrom --delete ide3 --boot 'order=sata0;net0'`. IP DHCP 192.168.10.101.
+- En la 315 (a petición de Timonel): `Rename-Computer PC-LIMPIO-315` (efectivo tras reiniciar).
+- Edge mostró el asistente de primer uso y no se podía saltar con teclado ni con el ratón de `qm monitor`
+  → `reg add HKCU\Software\Policies\Microsoft\Edge /v HideFirstRunExperience /t REG_DWORD /d 1 /f`
+  (deshacer: `reg delete HKCU\Software\Policies\Microsoft\Edge /v HideFirstRunExperience /f`).
+- El enlace `/instalar/<id>` sirve un script de PowerShell en crudo, no una página con descarga de Instalar-Timonel.cmd; su cabecera dice
+  `irm <este enlace> | iex` en PowerShell de administrador. Hecho así → msiexec 1603. Timonel-Agent-install.log: «FALLO: El servidor está en
+  http:// … el agente no habla en claro … agrega -AllowInsecureHttp (ALLOWINSECUREHTTP=1 en el MSI)». El script generado no pasa ese parámetro.
+- `qm reboot 315` (13:28 UTC, apagó por ACPI).
