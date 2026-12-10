@@ -254,3 +254,9 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - 2026-12-09 23:43 UTC — `qm reset 300` para el montaje 2 (borra su disco de pruebas). Montaje OK 00:00:46, pero el
   alta escribe el token en `C:\agent.settings.json` (raíz de C:) en vez de la carpeta del agente; AgentToken vacío y el
   servicio sigue con 7000/7009. Informado a Timonel. No hay nada que deshacer en el host.
+
+### 2026-12-10 07:51 UTC — 305: agente detenido y contraseña en texto plano en el log
+- Consultas de solo lectura en la consola de 305 (cmd en la sesión «prueba»): `TimonelAgent` STOPPED (salida 0), `TimonelService` no existe (1060), la tarea «TimonelRMM-Arranque del servicio» no existe, TCP a 192.168.10.176:5198 = True.
+- `C:\ProgramData\TimonelRMM\service.log` termina en «TimonelService parando» (07:19 UTC), sin arranque posterior.
+- **Fallo de seguridad**: la acción `user-password` registra en `service.log` el valor de `DefaultPassword` (Winlogon) en texto plano. Hay que enmascarar ese valor en el log y cambiar esa contraseña. Avisado a Timonel; la contraseña no se copió a ningún sitio.
+- Cambios: ninguno salvo cerrar el popup de `\\srv\perfiles` (Esc) y abrir una ventana cmd. Deshacer: cerrar la ventana cmd.
