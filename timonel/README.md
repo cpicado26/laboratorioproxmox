@@ -247,3 +247,10 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   Después, a pedido de Timonel, `qm resize 300 sata0 40G` (antes 20G). El disco de la 300 es de pruebas y el
   montaje lo borra. Deshacer: un LV no se encoge sin riesgo; para volver a 20 GB, `qm set 300 --delete sata0`,
   borrar el unused y crear uno nuevo `qm set 300 --sata0 local-lvm:20`.
+- 2026-12-09 22:30–23:30 UTC — 300 (montaje 1): Windows arranca como PC-ENCOGIDA-300 pero el agente no se da de alta:
+  TimonelAgent no arranca por el SCM (7000/7009, 30 s) y, lanzado a mano en `--console`, el servidor lo rechaza
+  («token de agentes inválido o ausente»). Causa (Timonel): el montaje quita la clave y la tarea de alta no la
+  reponía si el agente ya venía en la imagen. Sin cambios en la VM salvo procesos de prueba.
+- 2026-12-09 23:43 UTC — `qm reset 300` para el montaje 2 (borra su disco de pruebas). Montaje OK 00:00:46, pero el
+  alta escribe el token en `C:\agent.settings.json` (raíz de C:) en vez de la carpeta del agente; AgentToken vacío y el
+  servicio sigue con 7000/7009. Informado a Timonel. No hay nada que deshacer en el host.
