@@ -300,3 +300,30 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
   abrir → Windows «Advertencia de seguridad de Abrir archivo · Publicador desconocido» → Ejecutar → UAC (Windows PowerShell) → Sí.
 - Ventana azul: descarga 1.4.147, AVISO http, msiexec /qn, «Servicio TimonelAgent: Running», «OK: el puesto 'PC-LIMPIO-315' está dado de alta y conectado a http://192.168.10.176:5198…».
 - Desde la consola de Proxmox los dos primeros intentos de «Ejecutar» no dieron ventana: el UAC tarda y mis teclas siguientes lo cancelaban; al tercero (sin tocar nada) apareció.
+
+### 2026-12-19 12:15–13:30 UTC — SVM activo, 300/302/305/315 encendidas, baja y alta del agente en la 315, 300 en negro
+- Host reiniciado a las ~12:13 UTC con SVM activado (`/dev/kvm` OK). Solo la 302 arrancó sola.
+- `qm start 315`, `305`, `300` a petición de Timonel (las cuatro running). La 302 pasó a tener 192.168.10.205 por DHCP (la .176 no
+  contestaba); Timonel entró con su llave y le añadió la .176 como IP fija secundaria (netplan `60-timonel-ip-fija.yaml`); la 302 también vio la .208.
+- 315 (`agent: 0`, sin guest agent → todo por `qm monitor` + `screendump` + `sendkey`; teclado español: `\` no se puede teclear, se usa `/`):
+  - Con el agente 1.4.149: `sc.exe query TimonelAgent` → STOPPED (existía); `sc.exe start` → ERROR 2 (falta el .exe); sin entrada en Uninstall;
+    carpeta solo con `agent.settings.json`. `Timonel-Agent-uninstall.log`: baja fallida (`Install-Agent.ps1` línea 803, cuenta del operador como SYSTEM).
+    Reinstalar con `irm … | iex` sobre ese estado funcionó (1.4.149, Running, puesto PC-LIMPIO-315 conectado).
+  - Con el agente 1.4.150: tras la baja desde el panel, error 1060 y carpeta borrada; log «terminado correctamente»; reinstalación OK (Running).
+- 300: pantalla «Personalizando las características por usted. Llevas un 100 %»; reinició (PXE fallido, normal con `order=net0;sata0`) y desde
+  13:12 pantalla negra durante 30 min, con actividad de disco y red (netin 18 → 89 MB). Una pulsación de shift no cambió nada. Se deja encendida
+  y sin tocar (Timonel la apunta como pendiente). Sin guest agent ni IPv4 visible.
+- Cambios de configuración en prox01: ninguno (agent de la 315 sigue a 0). Herramientas auxiliares en `/root/tools` (ppm2png, typeks, runvm), fuera del repo.
+- Deshacer: apagar las VMs con `qm shutdown <id>`.
+
+### 2026-12-24 15:59–16:15 UTC — C-1: VM 316 timonel-autounattend-prueba (disco 60 GB, recuperación delante) ✅
+- Apagadas al cierre de pruebas de Timonel: 302 (`qm shutdown`); 300, 305 y 315 ya estaban apagadas.
+- `autounattend-timonel-c1.iso` = XML de `autounattend-timonel.iso` cambiando solo `<DiskConfiguration>` (EFI 100, MSR 16,
+  Recuperación 1000 MB como partición 3, Windows `Extend` como partición 4) e `<InstallTo>` → PartitionID 4.
+- `qm create 316 --name timonel-autounattend-prueba` igual que la 315 pero `--sata0 lab-hdd:60` (60 GiB = 64.424.509.440 B)
+  e `--ide3 local:iso/autounattend-timonel-c1.iso`. `qm start 316` 15:59:58 UTC.
+- No se paró en «Seleccionar ubicación» (16:04 ya «Instalando Windows 11» 77 %); OOBE, autologon «tecnico», FirstLogonCommands
+  `shutdown /s /t 60` (registrado 10:08:45 hora local de la VM, UTC−6) y apagado solo a las 16:15:13 UTC: ~15 min 15 s.
+- Particiones (parted, disco 61440 MiB): 1 EFI 100 MiB FAT32 · 2 MSR 16 MiB · 3 Recuperación 1000 MiB NTFS (tipo DE94BBA4) ·
+  4 Windows 60322 MiB NTFS (8,8 GB usados).
+- Deshacer: `qm destroy 316 --purge`; `rm /var/lib/vz/template/iso/autounattend-timonel-c1.iso`.
