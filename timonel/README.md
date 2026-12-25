@@ -327,3 +327,10 @@ VMs 300/301 — comunes: máquina q35, 2 vCPU (`host`), 2 GB RAM, arranque `net0
 - Particiones (parted, disco 61440 MiB): 1 EFI 100 MiB FAT32 · 2 MSR 16 MiB · 3 Recuperación 1000 MiB NTFS (tipo DE94BBA4) ·
   4 Windows 60322 MiB NTFS (8,8 GB usados).
 - Deshacer: `qm destroy 316 --purge`; `rm /var/lib/vz/template/iso/autounattend-timonel-c1.iso`.
+
+### 2026-12-25 16:31–16:40 UTC — Prueba «Rechazar» del escritorio remoto en la 305 ✅
+- `qm start 302 305`. La 305 inicia sesión sola como «prueba» (no tecnico); delante, «Error de red: \\srv\perfiles\prueba\Escritorio»
+  y franja «Prueba G1». `sendkey esc`/`tab` no llegan a ese cuadro (no tiene el foco); se deja como está.
+- Ventana «Un técnico pide ver tu pantalla» (TimonelRMM, cuenta atrás 30 s) aparece a las 16:37:19 UTC con el foco en «Rechazar»
+  y se lleva el foco del teclado sola: un solo `qm sendkey 305 ret` a las 16:37:20 → se cierra; servidor: «El operador del puesto no dio permiso.» (16:37:20).
+- Detección automática por diferencia de capturas (script en el scratchpad, fuera del repo). 302 y 305 apagadas con `qm shutdown`; 316 apagada, sin borrar.
