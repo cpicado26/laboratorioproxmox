@@ -174,3 +174,31 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
 - Verificado: dominio y servicios (NTDS, DNS, ADWS, Netlogon) en marcha; SRV `_ldap._tcp.lab.local` resuelve desde la 314;
   el DC resuelve internet; licencia de evaluación 180 días.
 - Deshacer: `qm destroy 313 --purge`, `qm destroy 314 --purge`; encender 200, esperar 30 s, encender 201–203.
+
+## 2026-12-19 — Reinicio del host con SVM activado y VMs de Timonel encendidas
+- El usuario activó **SVM (AMD-V)** en el BIOS (versión 2423, 10/08/2021) y el host reinició. Verificado: `svm npt avic`
+  en `lscpu`, `/dev/kvm` presente, `kvm_amd nested=1`; el IOMMU (AMD-Vi) también aparece activo (25 grupos, remapeo de interrupciones).
+- Tras el reinicio solo arrancó la 302 (inicio automático); 200–203 y el resto siguen apagadas. Sin servicios fallidos.
+- A petición de la sesión «Timonel Server» (el usuario aprueba todo lo de Timonel): encendidas 300, 305 y 315 con `qm start`;
+  la 302 ya estaba encendida. No se tocó 200–203 ni la red de Proxmox. Detalle en la rama `timonel` (`timonel/README.md`).
+- Quedan **encendidas 300, 302, 305 y 315**; Timonel dijo que no hace falta apagarlas. La 300 sigue en pantalla negra con una
+  actualización de Windows (pendiente de Timonel).
+- Deshacer: `qm shutdown 300 302 305 315` (una por una; la 300 puede no responder a ACPI).
+
+## 2026-12-26 00:50–01:25 UTC — VM 317 «frigate» (Frigate de prueba para Home Assistant de la casa)
+- A petición de la sesión «AsistentedeCasa» (HAOS 192.168.10.9); el usuario aprobó en persona todo lo de esa sesión.
+- `qm create 317 --name frigate` desde `debian-13-genericcloud-amd64.qcow2` (sha512 verificado): q35, OVMF, cpu host (AVX2),
+  4 vCPU, 6 GB, disco 100 GB en local-lvm, virtio en vmbr0, `onboot=1`, qemu-guest-agent, cloud-init (usuario `admin`,
+  llave `/root/.ssh/id_ed25519_frigate` de prox01). Sin passthrough.
+- En la VM: Docker CE 29 + compose; `/opt/frigate` (compose.yaml, .env 600 con variables vacías, config/, media/);
+  Frigate `ghcr.io/blakeblackshear/frigate:0.18.4`, red de host, shm 512 MB, restart unless-stopped.
+  Config: OpenVINO CPU (ssdlite_mobilenet_v2), cámara «porton» rtsp 192.168.10.26:554/Streaming/Channels/302 a 5 fps, solo person,
+  sin grabación continua, alertas/detecciones y fotos 7 días, MQTT 192.168.10.9 desactivado, auth en 8971.
+- Usuario `frigate-ha` (grupo docker, sin contraseña, solo la llave pública de Home Assistant).
+- nftables (tabla propia `inet frigatefw`, persistente; sin `flush ruleset` para no romper Docker): 22 desde .9 y .170;
+  5000/8554/8555 solo desde .9; 1984 cerrado; 8971 abierto a 192.168.10.0/24.
+- Prueba con video sintético: arranca, OpenVINO carga; inferencia ~4 ms (p95 5 ms) en el 5900X.
+- IP: cambiaba en cada reinicio (el router da IP nueva tras DHCPRELEASE) → netplan `dhcp-identifier: mac`, networkd
+  `SendRelease=no`, cloud-init sin gestionar la red → estable en 192.168.10.172. Recomendado: reserva DHCP en el router.
+- Pendiente: llenar `.env` (lo hace AsistentedeCasa); hasta entonces Frigate reinicia en bucle (KeyError por variable vacía).
+- Deshacer: `qm stop 317 && qm destroy 317 --purge`; `rm /root/.ssh/id_ed25519_frigate* /root/.ssh/known_hosts_frigate`.
