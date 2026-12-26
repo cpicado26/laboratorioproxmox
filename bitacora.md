@@ -202,3 +202,7 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   `SendRelease=no`, cloud-init sin gestionar la red → estable en 192.168.10.172. Recomendado: reserva DHCP en el router.
 - Pendiente: llenar `.env` (lo hace AsistentedeCasa); hasta entonces Frigate reinicia en bucle (KeyError por variable vacía).
 - Deshacer: `qm stop 317 && qm destroy 317 --purge`; `rm /root/.ssh/id_ed25519_frigate* /root/.ssh/known_hosts_frigate`.
+- (cont. 317) AsistentedeCasa llenó `.env` y activó MQTT; en `config.yml` puso `detect.enabled: true`, zona `frente_porton` y
+  alertas solo de person en esa zona (copia previa `config/config.antes-mqtt.yml`). Funciona con la cámara real (5 fps,
+  persona real detectada hasta 0,92) y Home Assistant conectado. **No apagar ni modificar la 317 sin que el usuario lo pida.**
+  Pendientes: reserva DHCP para bc:24:11:18:b5:a6 y que el usuario lea la clave inicial de admin (`/root/frigate-clave-inicial.txt` en la VM).
