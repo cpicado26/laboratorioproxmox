@@ -206,3 +206,9 @@ red 172.24.0.0/16 (VLAN = tercer octeto), MSA en VLAN 45, sin suscripción, `no_
   alertas solo de person en esa zona (copia previa `config/config.antes-mqtt.yml`). Funciona con la cámara real (5 fps,
   persona real detectada hasta 0,92) y Home Assistant conectado. **No apagar ni modificar la 317 sin que el usuario lo pida.**
   Pendientes: reserva DHCP para bc:24:11:18:b5:a6 y que el usuario lea la clave inicial de admin (`/root/frigate-clave-inicial.txt` en la VM).
+
+## 2026-12-26 — Java en prox01 (pedido por el usuario)
+- `openjdk-21-jre` (Debian 13) y Temurin 25 JDK (repo Adoptium `packages.adoptium.net` trixie, llave 3B04D753…F8F04B);
+  `java` por defecto = Temurin 25. Deshacer: `apt purge temurin-25-jdk openjdk-21-jre openjdk-21-jre-headless`,
+  `rm /etc/apt/sources.list.d/adoptium.list /etc/apt/keyrings/adoptium.gpg`.
+- VM 318 creada en pruebas, parada (Debian 13, 192.168.10.220). Deshacer: `qm destroy 318 --purge`.
